@@ -271,6 +271,11 @@ def scrape_zai_paygo() -> dict:
     return parse_zai_paygo(fetch_text(ZAI_PAYGO_URL))
 
 
+def _num(cell):
+    # cells may hold a struck-through old value, e.g. "~~2.3~~ 1.15"; use the current one
+    return float(re.sub(r"~~.*?~~", "", cell).strip())
+
+
 def parse_zai_devpack(md: str) -> dict:
     """Devpack overview: tiers, credit multipliers, off-peak -> subscription entry.
 
@@ -313,9 +318,9 @@ def parse_zai_devpack(md: str) -> dict:
         models.append(
             {
                 "id": mid,
-                "mult_input": float(cells[-3]),
-                "mult_cached": float(cells[-2]),
-                "mult_output": float(cells[-1]),
+                "mult_input": _num(cells[-3]),
+                "mult_cached": _num(cells[-2]),
+                "mult_output": _num(cells[-1]),
                 "default_visible": True,
             }
         )
