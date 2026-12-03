@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-11-23",
+  "fetchDate": "2026-12-03",
   "summary": [
     {
       "model": "GPT-5.3-Codex",
@@ -108,13 +108,6 @@
     },
     {
       "model": "Claude Opus 4.8",
-      "taskArea": "Deep reasoning and debugging",
-      "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
-      "furtherReadingText": "Claude Opus 4.8 model card",
-      "furtherReadingUrl": "https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf"
-    },
-    {
-      "model": "Claude Opus 4.8 (fast mode) (preview)",
       "taskArea": "Deep reasoning and debugging",
       "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
       "furtherReadingText": "Claude Opus 4.8 model card",

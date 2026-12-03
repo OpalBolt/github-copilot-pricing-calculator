@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-11-23",
+  "fetchDate": "2026-12-03",
   "models": [
     {
       "provider": "OpenAI",
@@ -351,18 +351,6 @@
     },
     {
       "provider": "Anthropic",
-      "Model": "Claude Opus 4.8 (fast mode) (preview)",
-      "Release status": "GA",
-      "Category": "Powerful",
-      "Tier": "Default",
-      "Threshold (input tokens)": "Not applicable",
-      "Input": 10.0,
-      "Cached input": 1.0,
-      "Cache write": 12.5,
-      "Output": 50.0
-    },
-    {
-      "provider": "Anthropic",
       "Model": "Claude Fable 5",
       "Release status": "GA",
       "Category": "Powerful",
@@ -414,30 +402,24 @@
     {
       "provider": "Google",
       "Model": "Gemini 4 Argon",
-      "_footnotes": [
-        "gemini-4-argon-promo"
-      ],
       "Release status": "GA",
       "Category": "Powerful",
       "Tier": "Default",
       "Threshold (input tokens)": "Not applicable",
-      "Input": 2.0,
-      "Cached input": 0.1,
-      "Output": 10.0
+      "Input": 4.0,
+      "Cached input": 0.2,
+      "Output": 20.0
     },
     {
       "provider": "Google",
       "Model": "Gemini 4 Carbon",
-      "_footnotes": [
-        "gemini-4-carbon-promo"
-      ],
       "Release status": "GA",
       "Category": "Powerful",
       "Tier": "Default",
       "Threshold (input tokens)": "Not applicable",
-      "Input": 2.0,
-      "Cached input": 0.1,
-      "Output": 10.0
+      "Input": 4.0,
+      "Cached input": 0.2,
+      "Output": 20.0
     },
     {
       "provider": "Google",
@@ -582,8 +564,6 @@
   ],
   "footnotes": {
     "gemini-flash-promo": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.",
-    "gemini-4-argon-promo": "Gemini 4 Argon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026.",
-    "gemini-4-carbon-promo": "Gemini 4 Carbon is available at the promotional pricing of $2.00 per 1M input tokens, $0.10 per 1M cached input tokens, and $10.00 per 1M output tokens until December 1, 2026. Starting December 1, 2026, pricing is $4.00 per 1M input tokens, $0.20 per 1M cached input tokens, and $20.00 per 1M output tokens.",
     "mai-code-2-promo": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens.",
     "mai-code-2-flash-promo": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens."
   }

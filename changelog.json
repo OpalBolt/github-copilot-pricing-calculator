@@ -76,6 +76,22 @@
         "+ OpenCode Go \u00b7 Hy4 flash Free (input free \u00b7 cached free \u00b7 output free)",
         "+ OpenCode Go \u00b7 Qwen4 Max (input $1.5 \u00b7 cached $0.075 \u00b7 output $4.5)"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "changes": [
+        "\u2212 OpenCode Go \u00b7 Beam Free",
+        "\u2212 OpenCode Go \u00b7 Hy4 flash Free",
+        "\u2212 OpenCode Go \u00b7 Kimi K2.7 Code",
+        "\u2212 OpenCode Go \u00b7 Step 5 Preview",
+        "+ OpenCode Go \u00b7 Beam Contributor (input free \u00b7 cached free \u00b7 output free)",
+        "+ OpenCode Go \u00b7 Hy4 flash (input $0.07 \u00b7 cached $0.003 \u00b7 output $0.281)",
+        "+ OpenCode Go \u00b7 Step 5 (input $1 \u00b7 cached $0.1 \u00b7 output $2.7)",
+        "\u2192 OpenCode Go \u00b7 Gemini 4 Argon \u2014 input $2\u2192$4 \u00b7 cached $0.1\u2192$0.2 \u00b7 output $10\u2192$20 \u00b7 monthly limit $30\u2192$15",
+        "\u2192 OpenCode Go \u00b7 Kimi K3.1 Pro \u2014 monthly limit $15\u2192$60",
+        "+ z.ai \u00b7 glm-5.4 (input $1.4 \u00b7 cached $0.26 \u00b7 output $4.4)",
+        "\u2192 z.ai Devpack \u00b7 glm-5.3-flash \u2014 credit mult in $2.3\u2192$1.15 \u00b7 credit mult cached $0.56\u2192$0.28 \u00b7 credit mult out $8\u2192$4"
+      ]
     }
   ],
   "router": [
@@ -752,6 +768,62 @@
         "\u2192 Cortecs \u00b7 gpt-5 \u2014 input $1.234\u2192$1.281 \u00b7 cached $0.14\u2192$0.13 \u00b7 output $9.838\u2192$10.21",
         "\u2026 and 75 more"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "changes": [
+        "\u2212 Claude API: Claude Sonnet 4.5",
+        "\u2212 EUrouter: Gemma 4 26B A4B",
+        "\u2212 EUrouter: LightOnOCR-3-0.8B",
+        "\u2212 EUrouter: o3-mini",
+        "\u2212 EUrouter: o4-mini",
+        "\u2212 Mistral AI: Codestral",
+        "\u2212 Mistral AI: DeepSeek V4.1 Flash 1017",
+        "\u2212 Mistral AI: Ministral 3 14B",
+        "\u2212 Mistral AI: Ministral 3 3B",
+        "\u2212 Mistral AI: Ministral 3 8B",
+        "\u2212 Mistral AI: Mistral Large 4",
+        "\u2212 Mistral AI: Mistral Moderation 2",
+        "\u2212 Mistral AI: Mistral Small 4",
+        "\u2212 Mistral AI: Voxtral Small",
+        "\u2212 Mistral AI: Z.ai GLM 5.3",
+        "\u2212 Mistral AI: Z.ai GLM 5.3 Flash",
+        "\u2212 OpenRouter: Anthropic: Claude Sonnet 4.5 (batch)",
+        "\u2212 OpenRouter: Dots Studio: Dots3-Note Preview (free)",
+        "\u2212 OpenRouter: Google: Gemini 2.5 Flash",
+        "\u2212 OpenRouter: Google: Gemini 2.5 Pro",
+        "\u2212 OpenRouter: inclusionAI: Ling 3.0 Tiny",
+        "\u2212 OpenRouter: inclusionAI: Ling 3.2 Flash (free)",
+        "\u2212 OpenRouter: Mistral: Mistral Medium 3",
+        "\u2212 OpenRouter: Mistral: Mistral Medium 3.1",
+        "\u2212 OpenRouter: Moondream: Moondream 3 Preview",
+        "\u2212 OpenRouter: Moondream: Moondream 3.1",
+        "\u2212 OpenRouter: MoonshotAI: Kimi K2 0711",
+        "\u2212 OpenRouter: MoonshotAI: Kimi K2 0905",
+        "\u2212 OpenRouter: MoonshotAI: Kimi K2 Thinking",
+        "\u2212 OpenRouter: Nex AGI: Nex-N2.5-Mini",
+        "\u2212 OpenRouter: Nex AGI: Nex-N2.5-Pro",
+        "\u2212 OpenRouter: Nex AGI: Nex-N2.6",
+        "\u2212 OpenRouter: NVIDIA: Nemotron 3.5 Content Safety",
+        "\u2212 OpenRouter: OpenAI: GPT-4 Turbo (batch)",
+        "\u2212 OpenRouter: OpenAI: GPT-4.1 Nano (batch)",
+        "\u2212 OpenRouter: OpenAI: GPT-5 Image Mini",
+        "\u2212 OpenRouter: OpenAI: o3 Mini (batch)",
+        "\u2212 OpenRouter: OpenAI: o4 Mini (batch)",
+        "\u2212 OpenRouter: Qwen: Qwen3 235B A22B Thinking 2507",
+        "\u2212 OpenRouter: Recursive: Flint (free)",
+        "\u2212 OpenRouter: Sao10K: Llama 3.1 Euryale 70B v2.2",
+        "\u2212 OpenRouter: StepFun: Step 5 Preview",
+        "\u2212 OpenRouter: Pareto 26.10",
+        "\u2212 OpenRouter: Pareto 26.10 Preview",
+        "\u2212 OpenRouter: Pareto 26.9",
+        "\u2212 OpenRouter: Upstage: Solar Mini 4",
+        "\u2212 OpenRouter: Xiaomi: MiMo-V2.5",
+        "\u2212 OpenRouter: Xiaomi: MiMo-V2.5-Pro",
+        "\u2212 OpenRouter: Z.ai: GLM 5.2 (batch)",
+        "\u2212 OpenRouter: Pareto Latest",
+        "\u2026 and 188 more"
+      ]
     }
   ],
   "copilot": [
@@ -805,6 +877,14 @@
         "+ Gemini 4 Neon (in $3 \u00b7 out $15)",
         "+ MAI Code 2 (in $0.5 \u00b7 out $2.5)",
         "+ MAI Code 2 Flash (in $0.05 \u00b7 out $0.25)"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "changes": [
+        "\u2212 Claude Opus 4.8 (fast mode) (preview)",
+        "\u2192 Gemini 4 Argon \u2014 input $2\u2192$4 \u00b7 cached input $0.1\u2192$0.2 \u00b7 output $10\u2192$20",
+        "\u2192 Gemini 4 Carbon \u2014 input $2\u2192$4 \u00b7 cached input $0.1\u2192$0.2 \u00b7 output $10\u2192$20"
       ]
     }
   ],
@@ -2012,6 +2092,62 @@
         "\u2212 Eden AI: grok-code-fast-1-0825",
         "\u2212 Empirio Labs: MiniMax M2.7",
         "\u2026 and 630 more"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "changes": [
+        "\u2212 aiand: deepseek-ai/DeepSeek-V4-Pro",
+        "\u2212 aiand: qwen/qwen3.6-27b",
+        "\u2212 AI/ML API: Qwen3 Thinking 2507",
+        "\u2212 AI/ML API: Qwen3 Coder",
+        "\u2212 AI/ML API: Claude 4.5 Sonnet",
+        "\u2212 AI/ML API: ERNIE 5.0",
+        "\u2212 AI/ML API: Ling 3.0 Tiny",
+        "\u2212 AI/ML API: Medium 3",
+        "\u2212 AI/ML API: Medium 3.1",
+        "\u2212 AI/ML API: Moondream 3 Preview",
+        "\u2212 AI/ML API: Kimi K2 Thinking",
+        "\u2212 AI/ML API: Nemotron 3.5 Content Safety",
+        "\u2212 AI/ML API: Sakana Namazu",
+        "\u2212 AI/ML API: Llama 3.1 Euryale 70B v2.2",
+        "\u2212 AI/ML API: Pareto 26.10",
+        "\u2212 AI/ML API: Grok Code Fast 1",
+        "\u2212 AI/ML API: MiMo V2.5 Pro",
+        "\u2212 Ambient: GLM 5.2",
+        "\u2212 Chutes: tencent/Hy4",
+        "\u2212 Claude API: Claude Sonnet 4.5",
+        "\u2212 DeepInfra: ByteDance/Seed-1.8",
+        "\u2212 DeepInfra: ByteDance/Seed-2.0-mini",
+        "\u2212 DeepInfra: Sao10K/L3-8B-Lunaris-v1-Turbo",
+        "\u2212 DeepInfra: Sao10K/L3.1-70B-Euryale-v2.2",
+        "\u2212 DeepInfra: ibm-granite/granite-4.2-8b",
+        "\u2212 DeepInfra: microsoft/phi-4",
+        "\u2212 DeepInfra: nvidia/Nemotron-Content-Safety-3.5",
+        "\u2212 Eden AI: ai21.jamba-1-5-large-v1:0",
+        "\u2212 Eden AI: ai21.jamba-1-5-mini-v1:0",
+        "\u2212 Eden AI: amazon.nova-2-lite-v1:0",
+        "\u2212 Eden AI: amazon.nova-lite-v1:0",
+        "\u2212 Eden AI: amazon.nova-micro-v1:0",
+        "\u2212 Eden AI: amazon.nova-pro-v1:0",
+        "\u2212 Eden AI: anthropic.claude-haiku-4-5-20251001-v1:0",
+        "\u2212 Eden AI: anthropic.claude-haiku-4-5-20251001-v1:0",
+        "\u2212 Eden AI: anthropic.claude-haiku-5-5",
+        "\u2212 Eden AI: anthropic.claude-haiku-5-5",
+        "\u2212 Eden AI: anthropic.claude-opus-4-1-20250805-v1:0",
+        "\u2212 Eden AI: anthropic.claude-opus-4-5-20251101-v1:0",
+        "\u2212 Eden AI: anthropic.claude-opus-4-5-20251101-v1:0",
+        "\u2212 Eden AI: anthropic.claude-opus-4-6-v1",
+        "\u2212 Eden AI: anthropic.claude-opus-4-6-v1",
+        "\u2212 Eden AI: anthropic.claude-opus-4-7",
+        "\u2212 Eden AI: anthropic.claude-opus-4-7",
+        "\u2212 Eden AI: anthropic.claude-opus-4-8",
+        "\u2212 Eden AI: anthropic.claude-opus-4-8",
+        "\u2212 Eden AI: anthropic.claude-opus-5",
+        "\u2212 Eden AI: anthropic.claude-opus-5-5",
+        "\u2212 Eden AI: anthropic.claude-opus-5-5",
+        "\u2212 Eden AI: anthropic.claude-opus-5",
+        "\u2026 and 2392 more"
       ]
     }
   ]

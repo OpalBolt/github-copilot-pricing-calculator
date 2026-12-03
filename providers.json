@@ -39,6 +39,13 @@
       "currency": "USD",
       "models": [
         {
+          "id": "glm-5.4",
+          "input": 1.4,
+          "input_cache": 0.26,
+          "output": 4.4,
+          "default_visible": false
+        },
+        {
           "id": "glm-5.3",
           "input": 1.4,
           "input_cache": 0.26,
@@ -137,9 +144,9 @@
         },
         {
           "id": "glm-5.3-flash",
-          "mult_input": 2.3,
-          "mult_cached": 0.56,
-          "mult_output": 8.0,
+          "mult_input": 1.15,
+          "mult_cached": 0.28,
+          "mult_output": 4.0,
           "default_visible": true
         }
       ]
@@ -260,15 +267,6 @@
           "default_visible": false
         },
         {
-          "id": "kimi-k2-7-code",
-          "name": "Kimi K2.7 Code",
-          "input": 0.95,
-          "input_cache": 0.19,
-          "output": 4,
-          "monthly_limit_usd": 60.0,
-          "default_visible": true
-        },
-        {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "input": 3,
@@ -314,24 +312,6 @@
           "default_visible": false
         },
         {
-          "id": "step-5-preview",
-          "name": "Step 5 Preview",
-          "input": 1,
-          "input_cache": 0.1,
-          "output": 2.7,
-          "monthly_limit_usd": 15.0,
-          "default_visible": false
-        },
-        {
-          "id": "beam-free",
-          "name": "Beam Free",
-          "input": 0,
-          "input_cache": 0,
-          "output": 0,
-          "monthly_limit_usd": null,
-          "default_visible": false
-        },
-        {
           "id": "qwen3-8-max",
           "name": "Qwen3.8 Max",
           "input": 2,
@@ -364,7 +344,7 @@
           "input": 2,
           "input_cache": 0.2,
           "output": 10,
-          "monthly_limit_usd": 15.0,
+          "monthly_limit_usd": 60.0,
           "default_visible": false
         },
         {
@@ -379,10 +359,10 @@
         {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
-          "input": 2,
-          "input_cache": 0.1,
-          "output": 10,
-          "monthly_limit_usd": 30.0,
+          "input": 4,
+          "input_cache": 0.2,
+          "output": 20,
+          "monthly_limit_usd": 15.0,
           "default_visible": false
         },
         {
@@ -392,15 +372,6 @@
           "input_cache": 0.042,
           "output": 2.501,
           "monthly_limit_usd": 60.0,
-          "default_visible": false
-        },
-        {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "input": 0,
-          "input_cache": 0,
-          "output": 0,
-          "monthly_limit_usd": null,
           "default_visible": false
         },
         {
@@ -419,6 +390,33 @@
           "input_cache": 0.006,
           "output": 1.2,
           "monthly_limit_usd": 60.0,
+          "default_visible": false
+        },
+        {
+          "id": "step-5",
+          "name": "Step 5",
+          "input": 1,
+          "input_cache": 0.1,
+          "output": 2.7,
+          "monthly_limit_usd": 15.0,
+          "default_visible": false
+        },
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "input": 0.07,
+          "input_cache": 0.003,
+          "output": 0.281,
+          "monthly_limit_usd": 100.0,
+          "default_visible": false
+        },
+        {
+          "id": "beam-contributor",
+          "name": "Beam Contributor",
+          "input": 0,
+          "input_cache": 0,
+          "output": 0,
+          "monthly_limit_usd": null,
           "default_visible": false
         }
       ]
