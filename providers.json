@@ -418,6 +418,24 @@
           "output": 0,
           "monthly_limit_usd": null,
           "default_visible": false
+        },
+        {
+          "id": "glm-5-4",
+          "name": "GLM-5.4",
+          "input": 1.4,
+          "input_cache": 0.26,
+          "output": 4.4,
+          "monthly_limit_usd": 15.0,
+          "default_visible": false
+        },
+        {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "input": 0.8,
+          "input_cache": 0.05,
+          "output": 3.1,
+          "monthly_limit_usd": 15.0,
+          "default_visible": false
         }
       ]
     }

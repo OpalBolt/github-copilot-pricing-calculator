@@ -92,6 +92,13 @@
         "+ z.ai \u00b7 glm-5.4 (input $1.4 \u00b7 cached $0.26 \u00b7 output $4.4)",
         "\u2192 z.ai Devpack \u00b7 glm-5.3-flash \u2014 credit mult in $2.3\u2192$1.15 \u00b7 credit mult cached $0.56\u2192$0.28 \u00b7 credit mult out $8\u2192$4"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "changes": [
+        "+ OpenCode Go \u00b7 GLM-5.4 (input $1.4 \u00b7 cached $0.26 \u00b7 output $4.4)",
+        "+ OpenCode Go \u00b7 MiniMax M4 (input $0.8 \u00b7 cached $0.05 \u00b7 output $3.1)"
+      ]
     }
   ],
   "router": [
@@ -823,6 +830,35 @@
         "\u2212 OpenRouter: Z.ai: GLM 5.2 (batch)",
         "\u2212 OpenRouter: Pareto Latest",
         "\u2026 and 188 more"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "changes": [
+        "+ Cortecs: glm-5.4",
+        "+ OpenRouter: MiniMax: MiniMax M4",
+        "+ OpenRouter: Qwen: Qwen4 35B A3B",
+        "\u2192 Cortecs \u00b7 glm-5:latest \u2014 input $0.459\u2192$1.445 \u00b7 cached $0.138\u2192$0.145 \u00b7 output $1.836\u2192$4.542 \u00b7 eu input $0.459\u2192$1.445 \u00b7 eu cached $0.138\u2192$0.145 \u00b7 eu output $1.836\u2192$4.542",
+        "\u2192 EUrouter \u00b7 Kimi K2.6 \u2014 input $0.663\u2192$0.741 \u00b7 output $3.33\u2192$3.6 \u00b7 eu input $0.663\u2192$0.741 \u00b7 eu output $3.33\u2192$3.6",
+        "\u2192 EUrouter \u00b7 Kimi K3.1 Pro \u2014 input $1.79\u2192$1.7 \u00b7 cached $0.18\u2192$0.171 \u00b7 output $8.95\u2192$8.502 \u00b7 eu input $1.79\u2192$1.7 \u00b7 eu cached $0.18\u2192$0.171 \u00b7 eu output $8.95\u2192$8.502",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V3.2 \u2014 input $0.26\u2192$0.259 \u00b7 cached $0.13\u2192$0.14 \u00b7 output $0.38\u2192$0.8",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Flash 0731 \u2014 input $0.13\u2192$0.0458 \u00b7 cached $0.125\u2192$0.035 \u00b7 output $0.23\u2192$0.27",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Pro 0423 \u2014 input $0.8882\u2192$0.8688 \u00b7 output $1.508\u2192$1.522",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Pro 0813 \u2014 input $0.2475\u2192$0.2245 \u00b7 cached $0.25\u2192$0.22",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash \u2014 input $0.051\u2192$0.0503",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash 1017 \u2014 eu input $0.12\u2192$0.2 \u00b7 eu output $0.5\u2192$0.8",
+        "\u2192 OpenRouter \u00b7 inclusionAI: Ling 3.1 Flash \u2014 input $0.075\u2192$0.3 \u00b7 cached $0.015\u2192$0.06 \u00b7 output $0.225\u2192$0.9",
+        "\u2192 OpenRouter \u00b7 Meta: Muse Glimmer 30B \u2014 input $0.25\u2192$0.3 \u00b7 cached $0.03\u2192$0.04 \u00b7 output $1.1\u2192$1.2",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K2.6 \u2014 eu input $0.663\u2192$0.741 \u00b7 eu output $3.33\u2192$3.6",
+        "\u2192 OpenRouter \u00b7 NVIDIA: Nemotron 3.5 Lightning \u2014 input $0.05\u2192$0.06 \u00b7 cached $0.01\u2192$0.03",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.5-9B \u2014 input $0.082\u2192$0.085 \u00b7 cached $0.074\u2192$0.0765 \u00b7 output $0.121\u2192$0.125",
+        "\u2192 OpenRouter \u00b7 Reflection: Beam 1.0 501B A23B \u2014 input $0.25\u2192$0.3 \u00b7 cached $0.05\u2192$0.04",
+        "\u2192 OpenRouter \u00b7 Ricursive: Ripple 65B Preview \u2014 input $0.1\u2192$0.2 \u00b7 cached $0.025\u2192$0.02 \u00b7 output $0.3\u2192$0.6",
+        "\u2192 OpenRouter \u00b7 Sakana: Sakana Namazu \u2014 input $0.95\u2192$1.9 \u00b7 cached $0.15\u2192$0.3 \u00b7 output $4\u2192$6",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 \u2014 eu cached $0.0928\u2192$0.0953 \u00b7 eu output $2.961\u2192$2.82",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 Flash \u2014 eu input $0.14\u2192$0.15 \u00b7 eu cached $0.04\u2192$0.045",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Pro Latest \u2014 input $0.2475\u2192$0.2245 \u00b7 cached $0.25\u2192$0.22",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM Latest \u2014 cached $0.1\u2192$0.22"
       ]
     }
   ],
@@ -2148,6 +2184,62 @@
         "\u2212 Eden AI: anthropic.claude-opus-5-5",
         "\u2212 Eden AI: anthropic.claude-opus-5",
         "\u2026 and 2392 more"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "changes": [
+        "\u2212 AI/ML API: Crouton Alpha",
+        "\u2212 AI/ML API: Step 5 Preview",
+        "\u2212 AI/ML API: DeepSeek V4.1 Flash Uncensored",
+        "\u2212 Ambient: Gemma 4 26B A4B",
+        "\u2212 Ambient: Qwen3 30B A3B Instruct 2507",
+        "\u2212 Ambient: Qwen3.6 27B",
+        "\u2212 Ambient: Qwen3.8 27B",
+        "\u2212 Eden AI: gemma-2b-it-lora",
+        "\u2212 Eden AI: glm-5-latest",
+        "\u2212 Eden AI: glm-latest",
+        "\u2212 LLM Gateway: Grok Build 0.1",
+        "\u2212 LLM Gateway: Llama 3.1 70B Instruct",
+        "\u2212 LLM Gateway: Llama 3.2 11B Instruct",
+        "\u2212 LLM Gateway: Llama 4 Maverick 17B Instruct",
+        "\u2212 LLM Gateway: Llama 4 Scout 17B Instruct",
+        "\u2212 LLM Gateway: MiniMax Text 01",
+        "\u2212 nano-gpt: Qwen3.5 27B BlueStar v3 Derestricted",
+        "\u2212 nano-gpt: TheDrummer/Artemis v1.1",
+        "\u2212 nano-gpt: MiniMax M2.7 Turbo",
+        "\u2212 nano-gpt: Solar Mini 4",
+        "\u2212 nano-gpt: Solar Mini 4 Thinking",
+        "\u2212 Novita: DeepSeek V4 Pro 0813",
+        "\u2212 OfoxAI: Doubao Seed 2.0 Code",
+        "+ AI/ML API: DeepSeek V4.1 Flash Uncensored",
+        "+ AI/ML API: Inkling 2 Mini Uncensored",
+        "+ AI/ML API: Qwen4 35B A3B Uncensored",
+        "+ AI/ML API: MiniMax M4",
+        "+ Ambient: Qwen3.6 35B A3B",
+        "+ Chutes: zai-org/GLM-5.2-TEE-H200",
+        "+ Cortecs: glm-5.4",
+        "+ Eden AI: minimax-m4",
+        "+ Eden AI: qwen4-35b-a3b",
+        "+ Empirio Labs: Gemini 4 Live",
+        "+ Empirio Labs: GLM 5.4",
+        "+ Empirio Labs: MiniMax M4",
+        "+ Empirio Labs: Qwen4 35B-A3B",
+        "+ Kilo: MiniMax: MiniMax M4",
+        "+ Kilo: Qwen: Qwen4 35B A3B",
+        "+ LLM Gateway: Step 5",
+        "+ nano-gpt: DeepSeek V4.1 Flash 1017 TEE",
+        "+ nano-gpt: Amazon Ergo 1.0 TEE",
+        "+ nano-gpt: Amazon Ergo 1.0",
+        "+ nano-gpt: Qwen4 35B A3B",
+        "+ nano-gpt: Qwen4 35B A3B Uncensored",
+        "+ nano-gpt: Step 5",
+        "+ nano-gpt: GLM 5.4",
+        "+ nano-gpt: GLM 5.4 Thinking",
+        "+ Novita: DeepSeek V4 Pro 0813",
+        "+ Novita: GLM 5.3 Flash Z Ai",
+        "+ OfoxAI: Z.ai: GLM-5.4",
+        "\u2026 and 78 more"
       ]
     }
   ]
