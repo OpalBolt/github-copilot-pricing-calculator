@@ -99,6 +99,12 @@
         "+ OpenCode Go \u00b7 GLM-5.4 (input $1.4 \u00b7 cached $0.26 \u00b7 output $4.4)",
         "+ OpenCode Go \u00b7 MiniMax M4 (input $0.8 \u00b7 cached $0.05 \u00b7 output $3.1)"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "changes": [
+        "+ OpenCode Go \u00b7 SubQ Savant 1.4 Free (input free \u00b7 cached free \u00b7 output free)"
+      ]
     }
   ],
   "router": [
@@ -897,6 +903,28 @@
         "\u2192 OpenRouter \u00b7 Tencent: Hy4 \u2014 input $0.417\u2192$0.834 \u00b7 cached $0.021\u2192$0.042 \u00b7 output $1.25\u2192$2.501",
         "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Pro Latest \u2014 input $0.2245\u2192$0.1307 \u00b7 cached $0.22\u2192$0.13",
         "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Flash Latest \u2014 input $0.0456\u2192$0.0458"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "changes": [
+        "\u2212 OpenRouter: Mistral: Devstral 2 2512",
+        "\u2212 OpenRouter: Mistral Large",
+        "\u2212 OpenRouter: Mistral Large 2407",
+        "\u2212 OpenRouter: Mistral: Saba",
+        "\u2212 OpenRouter: Mistral: Mixtral 8x22B Instruct",
+        "\u2212 OpenRouter: OpenAI: GPT-3.5 Turbo (older v0613)",
+        "\u2212 OpenRouter: OpenAI: GPT-3.5 Turbo 16k",
+        "\u2212 OpenRouter: OpenAI: GPT-4",
+        "+ Cortecs: inkling-2-mini",
+        "+ Cortecs: inkling-2-mini:latest",
+        "+ Cortecs: qwen-4-35b:latest",
+        "+ Cortecs: qwen4-35b-a3b",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V3 \u2014 input $0.2574\u2192$0.32 \u00b7 cached $0.2574\u2192$0.32 \u00b7 output $1.029\u2192$0.89",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Flash 0731 \u2014 input $0.0458\u2192$0.06 \u00b7 cached $0.035\u2192$0.015 \u00b7 output $0.27\u2192$0.18",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K3.1 Pro \u2014 output $8.8\u2192$8.1",
+        "\u2192 OpenRouter \u00b7 OpenAI: gpt-oss-20b \u2014 input $0.17\u2192$0.03 \u00b7 cached $0.09\u2192$0.03 \u00b7 output $0.36\u2192$0.13",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.6 35B A3B \u2014 input $0.102\u2192$0.12 \u00b7 cached $0.092\u2192$0.108 \u00b7 output $0.765\u2192$0.9"
       ]
     }
   ],
@@ -2334,6 +2362,62 @@
         "+ Requesty: ergo-1.0",
         "+ Requesty: ergo-1.0",
         "\u2026 and 63 more"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "changes": [
+        "\u2212 Chutes: deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+        "\u2212 Kilo: Mistral: Devstral 2 2512",
+        "\u2212 Kilo: Mistral Large",
+        "\u2212 Kilo: Mistral Large 2407",
+        "\u2212 Kilo: Mistral: Saba",
+        "\u2212 Kilo: Mistral: Mixtral 8x22B Instruct",
+        "\u2212 Kilo: OpenAI: GPT-3.5 Turbo (older v0613)",
+        "\u2212 Kilo: OpenAI: GPT-3.5 Turbo 16k",
+        "\u2212 Kilo: OpenAI: GPT-4",
+        "\u2212 nano-gpt: Ling 3.0 Tiny",
+        "\u2212 nano-gpt: Ling 3.0 Tiny Thinking",
+        "\u2212 nano-gpt: Tencent Hy4 Preview",
+        "\u2212 OpenRouter: Mistral: Devstral 2 2512",
+        "\u2212 OpenRouter: Mistral Large",
+        "\u2212 OpenRouter: Mistral Large 2407",
+        "\u2212 OpenRouter: Mistral: Saba",
+        "\u2212 OpenRouter: Mistral: Mixtral 8x22B Instruct",
+        "\u2212 OpenRouter: OpenAI: GPT-3.5 Turbo (older v0613)",
+        "\u2212 OpenRouter: OpenAI: GPT-3.5 Turbo 16k",
+        "\u2212 OpenRouter: OpenAI: GPT-4",
+        "+ Chutes: Qwen/Qwen4-35B-A3B-TEE",
+        "+ Chutes: google/gemma-4-26B-A4B-it-TEE",
+        "+ Chutes: thinkingmachines/Inkling-2-Mini-TEE",
+        "+ Cortecs: inkling-2-mini",
+        "+ Cortecs: inkling-2-mini:latest",
+        "+ Cortecs: qwen-4-35b:latest",
+        "+ Cortecs: qwen4-35b-a3b",
+        "+ LLM Gateway: DeepSeek V4.1 Flash Abliterated",
+        "+ LLM Gateway: Amazon Ergo Abliterated",
+        "+ LLM Gateway: Kimi K3.1 Pro Abliterated",
+        "+ nano-gpt: Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+        "+ nano-gpt: OrcaCyber Ergo 1.0",
+        "+ Requesty: glm-5.4",
+        "\u2192 Chutes \u00b7 Amazon-FMR/Ergo-TEE \u2014 cached $0.085\u2192$0.03",
+        "\u2192 Chutes \u00b7 moonshotai/Kimi-K3-TEE \u2014 cached $0.185\u2192$0.14",
+        "\u2192 Eden AI \u00b7 mistral-large-latest \u2014 input $2\u2192$0.7 \u00b7 cached $0.2\u2192$0.07 \u00b7 output $6\u2192$2.1",
+        "\u2192 Kilo \u00b7 Amazon Ergo \u2014 input $0.8\u2192$0.85 \u00b7 cached $0.03\u2192$0.04286 \u00b7 output $2.5\u2192$2.65",
+        "\u2192 Kilo \u00b7 DeepSeek: DeepSeek V3 \u2014 input $0.2574\u2192$0.32 \u00b7 cached $0.2574\u2192$0.32 \u00b7 output $1.029\u2192$0.89",
+        "\u2192 Kilo \u00b7 DeepSeek: DeepSeek V4 Flash 0731 \u2014 input $0.0458\u2192$0.06 \u00b7 cached $0.035\u2192$0.015 \u00b7 output $0.27\u2192$0.18",
+        "\u2192 Kilo \u00b7 Google: Gemma 4 26B A4B \u2014 input $0.04704\u2192$0.046 \u00b7 cached $0.0125\u2192$0.023 \u00b7 output $0.1695\u2192$0.164",
+        "\u2192 Kilo \u00b7 Google: Gemma 4 31B \u2014 input $0.1\u2192$0.12 \u00b7 cached $0.1\u2192$0.012 \u00b7 output $0.34\u2192$0.37",
+        "\u2192 Kilo \u00b7 Qwen: Qwen3.5-9B \u2014 input $0.024\u2192$0.0425 \u00b7 cached $0.021\u2192$0.03825 \u00b7 output $0.035\u2192$0.0625",
+        "\u2192 Kilo \u00b7 Qwen: Qwen3.8 27B \u2014 input $0.035\u2192$0.039 \u00b7 cached $0.0175\u2192$0.0039 \u00b7 output $1.5\u2192$1.25",
+        "\u2192 Kilo \u00b7 DeepSeek: DeepSeek V4 Flash Latest \u2014 input $0.0458\u2192$0.06 \u00b7 cached $0.035\u2192$0.015 \u00b7 output $0.27\u2192$0.18",
+        "\u2192 nano-gpt \u00b7 Qwen3.8 27B \u2014 input $0.15\u2192$0.0234 \u00b7 cached $0.04\u2192$0.00234 \u00b7 output $0.7\u2192$0.75",
+        "\u2192 nano-gpt \u00b7 Qwen3.8 27B Thinking \u2014 input $0.15\u2192$0.0234 \u00b7 cached $0.04\u2192$0.00234 \u00b7 output $0.7\u2192$0.75",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V3 \u2014 input $0.2574\u2192$0.32 \u00b7 cached $0.2574\u2192$0.32 \u00b7 output $1.029\u2192$0.89",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Flash 0731 \u2014 input $0.0458\u2192$0.06 \u00b7 cached $0.035\u2192$0.015 \u00b7 output $0.27\u2192$0.18",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K3.1 Pro \u2014 output $8.8\u2192$8.1",
+        "\u2192 OpenRouter \u00b7 OpenAI: gpt-oss-20b \u2014 input $0.17\u2192$0.03 \u00b7 cached $0.09\u2192$0.03 \u00b7 output $0.36\u2192$0.13",
+        "\u2026 and 1 more"
       ]
     }
   ]

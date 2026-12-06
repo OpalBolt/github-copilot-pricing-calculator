@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:08:24.805653+00:00",
+  "generatedAt": "2026-12-06T15:09:07.218763+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-21",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-22",
     "observationDate": "2026-12-04",
     "usdPerEur": 1.0801
   },
@@ -14,7 +14,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "euClaim": "EU catalog: providers based and regulated within the EU.",
       "id": "cortecs",
-      "fetchedAt": "2026-12-05T15:08:24.805653+00:00",
+      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
       "stale": false
     },
     {
@@ -22,7 +22,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "euClaim": "EU handling is EUrouter's baseline routing guarantee.",
       "id": "eurouter",
-      "fetchedAt": "2026-12-05T15:08:24.805653+00:00",
+      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "euClaim": "EU regional routing; Business or Enterprise plan required.",
       "id": "openrouter",
-      "fetchedAt": "2026-12-05T15:08:24.805653+00:00",
+      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
       "stale": false
     },
     {
@@ -39,7 +39,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "deepseek-direct",
-      "fetchedAt": "2026-12-05T15:08:24.805653+00:00",
+      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
       "stale": false
     },
     {
@@ -48,7 +48,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "zai-direct",
-      "fetchedAt": "2026-12-05T15:08:24.805653+00:00",
+      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
       "stale": false
     },
     {
@@ -58,7 +58,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "claude-direct",
-      "fetchedAt": "2026-12-05T15:08:24.805653+00:00",
+      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
       "stale": false
     },
     {
@@ -68,7 +68,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "openai-direct",
-      "fetchedAt": "2026-12-05T15:08:24.805653+00:00",
+      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
       "stale": false
     }
   ],
@@ -4409,6 +4409,84 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
+      "key": "cortecs:inkling-2-mini",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "inkling-2-mini",
+      "name": "inkling-2-mini",
+      "owner": "Thinking Machines Lab",
+      "description": "Inkling 2 Mini is Thinking Machines Lab\u2019s compact, open-weight multimodal model, combining a looped transformer architecture with efficient reasoning for coding, tool use, and visual tasks.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [
+        "arkane"
+      ],
+      "euProviders": [
+        "arkane"
+      ],
+      "default": {
+        "input": 0.0,
+        "cached": 0.0,
+        "output": 0.0,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 0.0,
+        "cached": 0.0,
+        "output": 0.0,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
+      "key": "cortecs:inkling-2-mini:latest",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "inkling-2-mini:latest",
+      "name": "inkling-2-mini:latest",
+      "owner": "Thinking Machines Lab",
+      "description": "Inkling 2 Mini is Thinking Machines Lab\u2019s compact, open-weight multimodal model, combining a looped transformer architecture with efficient reasoning for coding, tool use, and visual tasks.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [
+        "arkane"
+      ],
+      "euProviders": [
+        "arkane"
+      ],
+      "default": {
+        "input": 0.0,
+        "cached": 0.0,
+        "output": 0.0,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 0.0,
+        "cached": 0.0,
+        "output": 0.0,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
       "key": "cortecs:inkling-2-small",
       "router": "cortecs",
       "routerName": "Cortecs",
@@ -7143,6 +7221,47 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
+      "key": "cortecs:qwen-4-35b:latest",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "qwen-4-35b:latest",
+      "name": "qwen-4-35b:latest",
+      "owner": "Alibaba",
+      "description": "Qwen4 35B A3B is a Mixture-of-Experts model from Alibaba's Qwen series activating approximately 3 billion parameters per token from a 35-billion-parameter architecture for efficient, capable inference.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [
+        "Tensorix",
+        "arkane"
+      ],
+      "euProviders": [
+        "Tensorix",
+        "arkane"
+      ],
+      "default": {
+        "input": 0.055,
+        "cached": 0.003,
+        "output": 0.33,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 0.055,
+        "cached": 0.003,
+        "output": 0.33,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
       "key": "cortecs:qwen2.5-vl-72b-instruct",
       "router": "cortecs",
       "routerName": "Cortecs",
@@ -7722,6 +7841,47 @@
         "cached": 0.0,
         "output": 0.0,
         "cachedFallback": true,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
+      "key": "cortecs:qwen4-35b-a3b",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "qwen4-35b-a3b",
+      "name": "qwen4-35b-a3b",
+      "owner": "Alibaba",
+      "description": "Qwen4 35B A3B is a Mixture-of-Experts model from Alibaba's Qwen series activating approximately 3 billion parameters per token from a 35-billion-parameter architecture for efficient, capable inference.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [
+        "Tensorix",
+        "arkane"
+      ],
+      "euProviders": [
+        "Tensorix",
+        "arkane"
+      ],
+      "default": {
+        "input": 0.055,
+        "cached": 0.003,
+        "output": 0.33,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 0.055,
+        "cached": 0.003,
+        "output": 0.33,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "quantization": null,
@@ -16795,15 +16955,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.2383112674752338,
-        "cached": 0.2383112674752338,
-        "output": 0.9524118137209516,
+        "input": 0.2962688639940746,
+        "cached": 0.2962688639940746,
+        "output": 0.82399777798352,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.2574,
-          "cached": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "cached": 0.32,
+          "output": 0.89
         }
       },
       "eu": null,
@@ -17075,15 +17235,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.04240348115915193,
-        "cached": 0.03240440699935191,
-        "output": 0.24997685399500047,
+        "input": 0.055550411998888986,
+        "cached": 0.013887602999722247,
+        "output": 0.16665123599666695,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.0458,
-          "cached": 0.035,
-          "output": 0.27
+          "input": 0.06,
+          "cached": 0.015,
+          "output": 0.18
         }
       },
       "eu": {
@@ -20575,52 +20735,6 @@
       "priceNote": "USD Router Price converted with the listed ECB rate."
     },
     {
-      "key": "openrouter:mistralai/devstral-2512",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "owner": "Mistral AI",
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-      "releaseDate": null,
-      "contextSize": 262144,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 0.37033607999259327,
-        "cached": 0.037033607999259324,
-        "output": 1.8516803999629663,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.4,
-          "cached": 0.04,
-          "output": 2.0
-        }
-      },
-      "eu": {
-        "input": 0.37033607999259327,
-        "cached": 0.037033607999259324,
-        "output": 1.8516803999629663,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.4,
-          "cached": 0.04,
-          "output": 2.0
-        }
-      },
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
       "key": "openrouter:mistralai/ministral-14b-2512",
       "router": "openrouter",
       "routerName": "OpenRouter",
@@ -20789,98 +20903,6 @@
         }
       },
       "eu": null,
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:mistralai/mistral-large",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "owner": "Mistral AI",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "releaseDate": null,
-      "contextSize": 128000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
-        }
-      },
-      "eu": {
-        "input": 2.0368484399592632,
-        "cached": 0.2036848439959263,
-        "output": 6.110545319877788,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.2,
-          "cached": 0.22,
-          "output": 6.6
-        }
-      },
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:mistralai/mistral-large-2407",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "owner": "Mistral AI",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "releaseDate": null,
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
-        }
-      },
-      "eu": {
-        "input": 2.0368484399592632,
-        "cached": 0.2036848439959263,
-        "output": 6.110545319877788,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.2,
-          "cached": 0.22,
-          "output": 6.6
-        }
-      },
       "quantization": null,
       "euPlan": "Business or Enterprise",
       "priceNote": "USD Router Price converted with the listed ECB rate."
@@ -21123,64 +21145,7 @@
           "output": 0.03
         }
       },
-      "eu": {
-        "input": 0.13887602999722246,
-        "cached": 0.013887602999722247,
-        "output": 0.13887602999722246,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.15,
-          "cached": 0.015,
-          "output": 0.15
-        }
-      },
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:mistralai/mistral-saba",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "owner": "Mistral AI",
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-      "releaseDate": null,
-      "contextSize": 32768,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 0.18516803999629664,
-        "cached": 0.018516803999629662,
-        "output": 0.5555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.2,
-          "cached": 0.02,
-          "output": 0.6
-        }
-      },
-      "eu": {
-        "input": 0.2036848439959263,
-        "cached": 0.02036848439959263,
-        "output": 0.6110545319877789,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.22,
-          "cached": 0.022,
-          "output": 0.66
-        }
-      },
+      "eu": null,
       "quantization": null,
       "euPlan": "Business or Enterprise",
       "priceNote": "USD Router Price converted with the listed ECB rate."
@@ -21367,52 +21332,6 @@
         }
       },
       "eu": null,
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:mistralai/mixtral-8x22b-instruct",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "owner": "Mistral AI",
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-      "releaseDate": null,
-      "contextSize": 65536,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
-        }
-      },
-      "eu": {
-        "input": 2.0368484399592632,
-        "cached": 0.2036848439959263,
-        "output": 6.110545319877788,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.2,
-          "cached": 0.22,
-          "output": 6.6
-        }
-      },
       "quantization": null,
       "euPlan": "Business or Enterprise",
       "priceNote": "USD Router Price converted with the listed ECB rate."
@@ -21681,13 +21600,13 @@
       "default": {
         "input": 0.23423757059531525,
         "cached": 0.16665123599666695,
-        "output": 8.147393759837053,
+        "output": 7.499305619850013,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.253,
           "cached": 0.18,
-          "output": 8.8
+          "output": 8.1
         }
       },
       "eu": null,
@@ -22283,111 +22202,6 @@
           "input": 0.0,
           "cached": 0.0,
           "output": 0.0
-        }
-      },
-      "eu": null,
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:openai/gpt-3.5-turbo-0613",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "owner": "OpenAI",
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
-      "releaseDate": null,
-      "contextSize": 4095,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 0.9258401999814831,
-        "cached": 0.9258401999814831,
-        "output": 1.8516803999629663,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.0,
-          "cached": 1.0,
-          "output": 2.0
-        }
-      },
-      "eu": null,
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:openai/gpt-3.5-turbo-16k",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "owner": "OpenAI",
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-      "releaseDate": null,
-      "contextSize": 16385,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 2.777520599944449,
-        "cached": 2.777520599944449,
-        "output": 3.7033607999259326,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 3.0,
-          "cached": 3.0,
-          "output": 4.0
-        }
-      },
-      "eu": null,
-      "quantization": null,
-      "euPlan": "Business or Enterprise",
-      "priceNote": "USD Router Price converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:openai/gpt-4",
-      "router": "openrouter",
-      "routerName": "OpenRouter",
-      "modelId": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "owner": "OpenAI",
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-      "releaseDate": null,
-      "contextSize": 8191,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [],
-      "euProviders": [],
-      "default": {
-        "input": 27.775205999444495,
-        "cached": 27.775205999444495,
-        "output": 55.55041199888899,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 30.0,
-          "cached": 30.0,
-          "output": 60.0
         }
       },
       "eu": null,
@@ -25988,15 +25802,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.15739283399685214,
-        "cached": 0.08332561799833348,
-        "output": 0.3333024719933339,
+        "input": 0.027775205999444493,
+        "cached": 0.027775205999444493,
+        "output": 0.12035922599759281,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.17,
-          "cached": 0.09,
-          "output": 0.36
+          "input": 0.03,
+          "cached": 0.03,
+          "output": 0.13
         }
       },
       "eu": {
@@ -27539,15 +27353,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.09443570039811128,
-        "cached": 0.08517729839829645,
-        "output": 0.7082677529858347,
+        "input": 0.11110082399777797,
+        "cached": 0.09999074159800019,
+        "output": 0.8332561799833349,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.102,
-          "cached": 0.092,
-          "output": 0.765
+          "input": 0.12,
+          "cached": 0.108,
+          "output": 0.9
         }
       },
       "eu": null,

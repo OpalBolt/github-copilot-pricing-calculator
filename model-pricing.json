@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:08:31.769592+00:00",
+  "generatedAt": "2026-12-06T15:09:15.438937+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-21",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-22",
     "observationDate": "2026-12-04",
     "usdPerEur": 1.0801
   },
@@ -15,7 +15,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "id": "cortecs",
       "nativeCurrency": "EUR",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -24,7 +24,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "id": "eurouter",
       "nativeCurrency": "mixed",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -33,7 +33,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "id": "openrouter",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "source": "https://opencode.ai/zen/v1/models",
       "id": "opencode",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -51,7 +51,7 @@
       "source": "https://api.deepinfra.com/v1/models",
       "nativeCurrency": "USD",
       "id": "deepinfra",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -60,7 +60,7 @@
       "source": "https://api.novita.ai/v3/openai/models",
       "nativeCurrency": "USD",
       "id": "novita",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -69,7 +69,7 @@
       "source": "https://router.requesty.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "requesty",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "source": "https://ai-gateway.vercel.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "vercel-gateway",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -87,7 +87,7 @@
       "source": "https://api.kilo.ai/api/gateway/models",
       "nativeCurrency": "USD",
       "id": "kilo",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -96,7 +96,7 @@
       "source": "https://nano-gpt.com/api/v1/models?detailed=true",
       "nativeCurrency": "USD",
       "id": "nano-gpt",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -105,7 +105,7 @@
       "source": "https://llm.chutes.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "chutes",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -114,7 +114,7 @@
       "source": "https://api.llmgateway.io/v1/models",
       "nativeCurrency": "USD",
       "id": "llmgateway",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -123,7 +123,7 @@
       "source": "https://api.aiand.com/v1/models",
       "nativeCurrency": "USD",
       "id": "aiand",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -132,7 +132,7 @@
       "source": "https://api.aimlapi.com/v1/models?include=pricing,modalities",
       "nativeCurrency": "USD",
       "id": "aimlapi",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -141,7 +141,7 @@
       "source": "https://api.ambient.xyz/v1/models",
       "nativeCurrency": "USD",
       "id": "ambient",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "source": "https://www.crossmodel.ai/api/models",
       "nativeCurrency": "USD",
       "id": "crossmodel",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -159,7 +159,7 @@
       "source": "https://api.edenai.run/v3/models",
       "nativeCurrency": "USD",
       "id": "edenai",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -168,7 +168,7 @@
       "source": "https://api.empiriolabs.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "empiriolabs",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -177,7 +177,7 @@
       "source": "https://api.engy.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "engy",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -186,7 +186,7 @@
       "source": "https://api.friendli.ai/serverless/v1/models",
       "nativeCurrency": "USD",
       "id": "friendli",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -195,7 +195,7 @@
       "source": "https://hyper.charm.land/v1/models",
       "nativeCurrency": "USD",
       "id": "hyper",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -204,7 +204,7 @@
       "source": "https://api.inceptron.io/v1/models",
       "nativeCurrency": "USD",
       "id": "inceptron",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -213,7 +213,7 @@
       "source": "https://cloud-api.near.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "nearai",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "source": "https://api.ofox.ai/v2/models/catalog?include=provider_price&limit=500",
       "nativeCurrency": "USD",
       "id": "ofox",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -231,7 +231,7 @@
       "source": "https://api.fastino.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "pioneer",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -240,7 +240,7 @@
       "source": "https://api.pinference.ai/api/v1/models",
       "nativeCurrency": "USD",
       "id": "prime",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -249,7 +249,7 @@
       "source": "https://inference.tinfoil.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "tinfoil",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -258,7 +258,7 @@
       "source": "https://api.venice.ai/api/v1/models?type=text",
       "nativeCurrency": "USD",
       "id": "venice",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -267,7 +267,7 @@
       "sellerKind": "first-party",
       "id": "deepseek-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -276,7 +276,7 @@
       "sellerKind": "first-party",
       "id": "zai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -285,7 +285,7 @@
       "sellerKind": "first-party",
       "id": "claude-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "sellerKind": "first-party",
       "id": "openai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -303,7 +303,7 @@
       "source": "https://docs.x.ai/developers/pricing.md",
       "nativeCurrency": "USD",
       "id": "xai",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     },
     {
@@ -312,7 +312,7 @@
       "source": "https://dev.meta.ai/docs/pricing-rate-limits.md",
       "nativeCurrency": "USD",
       "id": "meta",
-      "fetchedAt": "2026-12-05T15:08:31.769592+00:00",
+      "fetchedAt": "2026-12-06T15:09:15.438937+00:00",
       "stale": false
     }
   ],
@@ -11036,13 +11036,13 @@
       },
       "rates": {
         "input": 0.7869641699842607,
-        "cached": 0.07869641699842604,
+        "cached": 0.0277798352004444,
         "output": 2.4534765299509305,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.85,
-          "cached": 0.08499999999999998,
+          "cached": 0.030004999999999997,
           "output": 2.65
         }
       },
@@ -11261,6 +11261,37 @@
           "input": 2.0,
           "cached": 0.25,
           "output": 6.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in the Chutes model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "chutes:Qwen/Qwen4-35B-A3B-TEE",
+      "seller": "chutes",
+      "sellerName": "Chutes",
+      "modelId": "Qwen/Qwen4-35B-A3B-TEE",
+      "name": "Qwen/Qwen4-35B-A3B-TEE",
+      "creator": "Alibaba",
+      "description": "",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.037033607999259324,
+        "cached": 0.0027775205999444478,
+        "output": 0.2314600499953708,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.04,
+          "cached": 0.0029999999999999983,
+          "output": 0.25
         }
       },
       "pricingTiers": [],
@@ -11515,15 +11546,15 @@
       "priceNote": "USD price published in the Chutes model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "chutes:deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+      "key": "chutes:google/gemma-4-26B-A4B-it-TEE",
       "seller": "chutes",
       "sellerName": "Chutes",
-      "modelId": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-      "creator": "DeepSeek",
+      "modelId": "google/gemma-4-26B-A4B-it-TEE",
+      "name": "google/gemma-4-26B-A4B-it-TEE",
+      "creator": "Google",
       "description": "",
       "releaseDate": null,
-      "contextSize": 1048576,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -11531,15 +11562,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2314600499953708,
-        "cached": 0.023146004999537072,
-        "output": 0.990649013980187,
+        "input": 0.037033607999259324,
+        "cached": 0.0037033607999259316,
+        "output": 0.13887602999722246,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.25,
-          "cached": 0.024999999999999994,
-          "output": 1.07
+          "input": 0.04,
+          "cached": 0.003999999999999999,
+          "output": 0.15
         }
       },
       "pricingTiers": [],
@@ -11656,13 +11687,13 @@
       },
       "rates": {
         "input": 1.7128043699657438,
-        "cached": 0.17128043699657436,
+        "cached": 0.12965929080640679,
         "output": 8.79548189982409,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 1.85,
-          "cached": 0.18499999999999997,
+          "cached": 0.14004499999999998,
           "output": 9.5
         }
       },
@@ -11695,6 +11726,37 @@
           "input": 0.039,
           "cached": 0.003899999999999999,
           "output": 1.25
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in the Chutes model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "chutes:thinkingmachines/Inkling-2-Mini-TEE",
+      "seller": "chutes",
+      "sellerName": "Chutes",
+      "modelId": "thinkingmachines/Inkling-2-Mini-TEE",
+      "name": "thinkingmachines/Inkling-2-Mini-TEE",
+      "creator": "thinkingmachines",
+      "description": "",
+      "releaseDate": null,
+      "contextSize": 262144,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.02314600499953708,
+        "cached": 0.0023146004999537073,
+        "output": 0.09258401999814832,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.025,
+          "cached": 0.0024999999999999996,
+          "output": 0.1
         }
       },
       "pricingTiers": [],
@@ -15700,6 +15762,68 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
+      "key": "cortecs:inkling-2-mini",
+      "seller": "cortecs",
+      "sellerName": "Cortecs",
+      "modelId": "inkling-2-mini",
+      "name": "inkling-2-mini",
+      "creator": "Thinking Machines Lab",
+      "description": "Inkling 2 Mini is Thinking Machines Lab\u2019s compact, open-weight multimodal model, combining a looped transformer architecture with efficient reasoning for coding, tool use, and visual tasks.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.0,
+        "cached": 0.0,
+        "output": 0.0,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR",
+        "native": {
+          "input": 0.0,
+          "cached": 0.0,
+          "output": 0.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
+      "key": "cortecs:inkling-2-mini:latest",
+      "seller": "cortecs",
+      "sellerName": "Cortecs",
+      "modelId": "inkling-2-mini:latest",
+      "name": "inkling-2-mini:latest",
+      "creator": "Thinking Machines Lab",
+      "description": "Inkling 2 Mini is Thinking Machines Lab\u2019s compact, open-weight multimodal model, combining a looped transformer architecture with efficient reasoning for coding, tool use, and visual tasks.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.0,
+        "cached": 0.0,
+        "output": 0.0,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR",
+        "native": {
+          "input": 0.0,
+          "cached": 0.0,
+          "output": 0.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
       "key": "cortecs:inkling-2-small",
       "seller": "cortecs",
       "sellerName": "Cortecs",
@@ -17963,6 +18087,37 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
+      "key": "cortecs:qwen-4-35b:latest",
+      "seller": "cortecs",
+      "sellerName": "Cortecs",
+      "modelId": "qwen-4-35b:latest",
+      "name": "qwen-4-35b:latest",
+      "creator": "Alibaba",
+      "description": "Qwen4 35B A3B is a Mixture-of-Experts model from Alibaba's Qwen series activating approximately 3 billion parameters per token from a 35-billion-parameter architecture for efficient, capable inference.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.055,
+        "cached": 0.003,
+        "output": 0.33,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR",
+        "native": {
+          "input": 0.055,
+          "cached": 0.003,
+          "output": 0.33
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
       "key": "cortecs:qwen2.5-vl-72b-instruct",
       "seller": "cortecs",
       "sellerName": "Cortecs",
@@ -18422,6 +18577,37 @@
           "input": 0.0,
           "cached": 0.0,
           "output": 0.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
+      "key": "cortecs:qwen4-35b-a3b",
+      "seller": "cortecs",
+      "sellerName": "Cortecs",
+      "modelId": "qwen4-35b-a3b",
+      "name": "qwen4-35b-a3b",
+      "creator": "Alibaba",
+      "description": "Qwen4 35B A3B is a Mixture-of-Experts model from Alibaba's Qwen series activating approximately 3 billion parameters per token from a 35-billion-parameter architecture for efficient, capable inference.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.055,
+        "cached": 0.003,
+        "output": 0.33,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR",
+        "native": {
+          "input": 0.055,
+          "cached": 0.003,
+          "output": 0.33
         }
       },
       "pricingTiers": [],
@@ -35338,15 +35524,15 @@
         "audio": false
       },
       "rates": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
+        "input": 0.6480881399870382,
+        "cached": 0.06480881399870382,
+        "output": 1.9442644199611148,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
+          "input": 0.7,
+          "cached": 0.07,
+          "output": 2.1
         }
       },
       "pricingTiers": [],
@@ -51085,15 +51271,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.7406721599851865,
-        "cached": 0.027775205999444493,
-        "output": 2.3146004999537078,
+        "input": 0.7869641699842607,
+        "cached": 0.03967873345060642,
+        "output": 2.4534765299509305,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.8,
-          "cached": 0.03,
-          "output": 2.5
+          "input": 0.85,
+          "cached": 0.042857,
+          "output": 2.65
         }
       },
       "pricingTiers": [],
@@ -52356,15 +52542,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2383112674752338,
-        "cached": 0.2383112674752338,
-        "output": 0.9524118137209516,
+        "input": 0.2962688639940746,
+        "cached": 0.2962688639940746,
+        "output": 0.82399777798352,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.2574,
-          "cached": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "cached": 0.32,
+          "output": 0.89
         }
       },
       "pricingTiers": [],
@@ -52666,15 +52852,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.04240348115915193,
-        "cached": 0.03240440699935191,
-        "output": 0.24997685399500047,
+        "input": 0.055550411998888986,
+        "cached": 0.013887602999722247,
+        "output": 0.16665123599666695,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.0458,
-          "cached": 0.035,
-          "output": 0.27
+          "input": 0.06,
+          "cached": 0.015,
+          "output": 0.18
         }
       },
       "pricingTiers": [],
@@ -54092,15 +54278,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.043551523007128966,
-        "cached": 0.01157300249976854,
-        "output": 0.15696694750486065,
+        "input": 0.042588649199148225,
+        "cached": 0.021294324599574112,
+        "output": 0.15183779279696324,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.04704,
-          "cached": 0.0125,
-          "output": 0.16954
+          "input": 0.046,
+          "cached": 0.023,
+          "output": 0.164
         }
       },
       "pricingTiers": [],
@@ -54123,15 +54309,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09258401999814832,
-        "cached": 0.09258401999814832,
-        "output": 0.3147856679937043,
+        "input": 0.11110082399777797,
+        "cached": 0.011110082399777798,
+        "output": 0.3425608739931488,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.1,
-          "cached": 0.1,
-          "output": 0.34
+          "input": 0.12,
+          "cached": 0.012,
+          "output": 0.37
         }
       },
       "pricingTiers": [],
@@ -55626,37 +55812,6 @@
       "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "kilo:mistralai/devstral-2512",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "creator": "Mistral AI",
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-      "releaseDate": null,
-      "contextSize": 262144,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.37033607999259327,
-        "cached": 0.037033607999259324,
-        "output": 1.8516803999629663,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.4,
-          "cached": 0.04,
-          "output": 2.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "kilo:mistralai/ministral-14b",
       "seller": "kilo",
       "sellerName": "Kilo",
@@ -55843,68 +55998,6 @@
       "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "kilo:mistralai/mistral-large",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "creator": "Mistral AI",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "releaseDate": null,
-      "contextSize": 128000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "kilo:mistralai/mistral-large-2407",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "creator": "Mistral AI",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "releaseDate": null,
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "kilo:mistralai/mistral-large-2512",
       "seller": "kilo",
       "sellerName": "Kilo",
@@ -56023,37 +56116,6 @@
           "input": 0.023,
           "cached": 0.015,
           "output": 0.03
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "kilo:mistralai/mistral-saba",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "creator": "Mistral AI",
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-      "releaseDate": null,
-      "contextSize": 32768,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.18516803999629664,
-        "cached": 0.018516803999629662,
-        "output": 0.5555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.2,
-          "cached": 0.02,
-          "output": 0.6
         }
       },
       "pricingTiers": [],
@@ -56209,37 +56271,6 @@
           "input": 0.06,
           "cached": 0.06,
           "output": 0.16
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "kilo:mistralai/mixtral-8x22b-instruct",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "creator": "Mistral AI",
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-      "releaseDate": null,
-      "contextSize": 65536,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
         }
       },
       "pricingTiers": [],
@@ -57077,99 +57108,6 @@
           "input": 0.06,
           "cached": 0.06,
           "output": 0.23
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "kilo:openai/gpt-3.5-turbo-0613",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "creator": "OpenAI",
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
-      "releaseDate": null,
-      "contextSize": 4095,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.9258401999814831,
-        "cached": 0.9258401999814831,
-        "output": 1.8516803999629663,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.0,
-          "cached": 1.0,
-          "output": 2.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "kilo:openai/gpt-3.5-turbo-16k",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "creator": "OpenAI",
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-      "releaseDate": null,
-      "contextSize": 16385,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 2.777520599944449,
-        "cached": 2.777520599944449,
-        "output": 3.7033607999259326,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 3.0,
-          "cached": 3.0,
-          "output": 4.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "kilo:openai/gpt-4",
-      "seller": "kilo",
-      "sellerName": "Kilo",
-      "modelId": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "creator": "OpenAI",
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-      "releaseDate": null,
-      "contextSize": 8191,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 27.775205999444495,
-        "cached": 27.775205999444495,
-        "output": 55.55041199888899,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 30.0,
-          "cached": 30.0,
-          "output": 60.0
         }
       },
       "pricingTiers": [],
@@ -61005,15 +60943,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.022220164799555596,
-        "cached": 0.019442644199611146,
-        "output": 0.03240440699935191,
+        "input": 0.039348208499213035,
+        "cached": 0.03541338764929173,
+        "output": 0.0578650124988427,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.024,
-          "cached": 0.021,
-          "output": 0.035
+          "input": 0.0425,
+          "cached": 0.03825,
+          "output": 0.0625
         }
       },
       "pricingTiers": [],
@@ -61439,15 +61377,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.03240440699935191,
-        "cached": 0.016202203499675955,
-        "output": 1.3887602999722246,
+        "input": 0.036107767799277844,
+        "cached": 0.0036107767799277843,
+        "output": 1.1573002499768539,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.035,
-          "cached": 0.0175,
-          "output": 1.5
+          "input": 0.039,
+          "cached": 0.0039,
+          "output": 1.25
         }
       },
       "pricingTiers": [],
@@ -64570,15 +64508,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.04240348115915193,
-        "cached": 0.03240440699935191,
-        "output": 0.24997685399500047,
+        "input": 0.055550411998888986,
+        "cached": 0.013887602999722247,
+        "output": 0.16665123599666695,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.0458,
-          "cached": 0.035,
-          "output": 0.27
+          "input": 0.06,
+          "cached": 0.015,
+          "output": 0.18
         }
       },
       "pricingTiers": [],
@@ -66042,6 +65980,37 @@
       "priceNote": "USD price published in LLM Gateway's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "llmgateway:deepseek-v4.1-flash-abliterated",
+      "seller": "llmgateway",
+      "sellerName": "LLM Gateway",
+      "modelId": "deepseek-v4.1-flash-abliterated",
+      "name": "DeepSeek V4.1 Flash Abliterated",
+      "creator": "DeepSeek",
+      "description": "DeepSeek V4.1 Flash 1017 with its refusal directions ablated, served by Morph with prefix reuse. 1M context window.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.2777520599944449,
+        "cached": 0.027775205999444493,
+        "output": 1.1110082399777796,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.03,
+          "output": 1.2
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in LLM Gateway's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "llmgateway:deepseek-v4.1-flash-cyber",
       "seller": "llmgateway",
       "sellerName": "LLM Gateway",
@@ -66191,6 +66160,37 @@
           "input": 0.9,
           "cached": 0.027,
           "output": 2.7
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in LLM Gateway's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "llmgateway:ergo-1.0-abliterated",
+      "seller": "llmgateway",
+      "sellerName": "LLM Gateway",
+      "modelId": "ergo-1.0-abliterated",
+      "name": "Amazon Ergo Abliterated",
+      "creator": "Amazon",
+      "description": "Amazon Ergo with its refusal directions ablated, served by Morph with prefix reuse. 1M context window.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": false,
+        "audio": false
+      },
+      "rates": {
+        "input": 1.8516803999629663,
+        "cached": 0.055550411998888986,
+        "output": 5.555041199888898,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 2.0,
+          "cached": 0.06,
+          "output": 6.0
         }
       },
       "pricingTiers": [],
@@ -69942,6 +69942,37 @@
           "input": 2.0,
           "cached": 0.2,
           "output": 10.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in LLM Gateway's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "llmgateway:kimi-k3.1-pro-abliterated",
+      "seller": "llmgateway",
+      "sellerName": "LLM Gateway",
+      "modelId": "kimi-k3.1-pro-abliterated",
+      "name": "Kimi K3.1 Pro Abliterated",
+      "creator": "Moonshot AI",
+      "description": "Kimi K3.1 Pro with its refusal directions ablated, served by Morph with prefix reuse. 1M context window.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": false,
+        "audio": false
+      },
+      "rates": {
+        "input": 4.6292009999074155,
+        "cached": 0.5369873159892602,
+        "output": 25.92352559948153,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 5.0,
+          "cached": 0.58,
+          "output": 28.0
         }
       },
       "pricingTiers": [],
@@ -76675,6 +76706,37 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "nano-gpt:astorias/kimi-k3.1-pro-uncensored:non-zdr",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+      "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+      "creator": "Moonshot AI",
+      "description": "The non-zero-retention option for Astorias' uncensored Kimi K3.1 Pro checkpoint. It is separate from the zero-retention offering and cannot serve requests that require zero data retention. It always reasons, with low to max effort, and supports tool calling, structured output and image input. Context and output limits are supplier-stated: supplier email + ZDR row (same model per supplier). This non-ZDR deployment passed a test with 899,107 input tokens; the full 1M context and maximum output were not tested.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 1.6665123599666698,
+        "cached": 0.2777520599944449,
+        "output": 11.110082399777797,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 1.8,
+          "cached": 0.3,
+          "output": 12.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "nano-gpt:auto-model",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -80674,68 +80736,6 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "nano-gpt:inclusionai/ling-3.0-tiny",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "inclusionai/ling-3.0-tiny",
-      "name": "Ling 3.0 Tiny",
-      "creator": "inclusionai",
-      "description": "Ling 3.0 Tiny is a compact 7.9B-parameter Mixture-of-Experts model with 1.3B parameters active per token. It is designed for responsive agents, reliable instruction following, natural multi-turn conversations, long-context work, and function calling at low inference cost.",
-      "releaseDate": null,
-      "contextSize": 262144,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.013887602999722247,
-        "cached": 0.0027775205999444495,
-        "output": 0.04166280899916674,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.015,
-          "cached": 0.003,
-          "output": 0.045
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:inclusionai/ling-3.0-tiny:thinking",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "inclusionai/ling-3.0-tiny:thinking",
-      "name": "Ling 3.0 Tiny Thinking",
-      "creator": "inclusionai",
-      "description": "Ling 3.0 Tiny Thinking enables visible reasoning on inclusionAI's compact 7.9B-parameter Mixture-of-Experts model for harder agent tasks, coding, planning, function calling, and long-context workflows.",
-      "releaseDate": null,
-      "contextSize": 262144,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.013887602999722247,
-        "cached": 0.0027775205999444495,
-        "output": 0.04166280899916674,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.015,
-          "cached": 0.003,
-          "output": 0.045
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "nano-gpt:inclusionai/ling-3.1-flash",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -83100,7 +83100,7 @@
       "creator": "Moonshot AI",
       "description": "Kimi K2.6 is an open-source, native multimodal agentic model built for long-horizon coding, coding-driven design, and large-scale task orchestration. It can turn simple prompts and visual inputs into production-ready interfaces and full-stack workflows, and is designed to coordinate complex multi-agent plans with thousands of steps across code, documents, and spreadsheets.",
       "releaseDate": null,
-      "contextSize": 262144,
+      "contextSize": 256000,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -83131,7 +83131,7 @@
       "creator": "Moonshot AI",
       "description": "Kimi K2.6 Thinking is the reasoning-optimized K2.6 variant for deeper multi-step planning and execution. It is tuned for long-horizon coding and design workflows, including complex orchestration across many specialized sub-agents and autonomous end-to-end output generation.",
       "releaseDate": null,
-      "contextSize": 262144,
+      "contextSize": 256000,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -85603,6 +85603,37 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "nano-gpt:orca/orcacyber-ergo-1.0",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "orca/orcacyber-ergo-1.0",
+      "name": "OrcaCyber Ergo 1.0",
+      "creator": "orcarouter",
+      "description": "An OrcaCyber model built on Amazon Ergo 1.0 for authorized security research, vulnerability analysis, code auditing, and tool use. Accepts text input, with reasoning kept enabled. Supports a 1,048,576-token context window and up to 131,072 output tokens. Offensive work is permitted only within an authorized security engagement.",
+      "releaseDate": null,
+      "contextSize": 1048064,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": false,
+        "audio": false
+      },
+      "rates": {
+        "input": 1.3887602999722246,
+        "cached": 0.04999537079900009,
+        "output": 4.166280899916674,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 1.5,
+          "cached": 0.054,
+          "output": 4.5
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "nano-gpt:orca/orcacyber-flash-1.0",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -87944,15 +87975,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.13887602999722246,
-        "cached": 0.037033607999259324,
-        "output": 0.6480881399870382,
+        "input": 0.021664660679566707,
+        "cached": 0.002166466067956671,
+        "output": 0.6943801499861123,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.15,
-          "cached": 0.04,
-          "output": 0.7
+          "input": 0.0234,
+          "cached": 0.00234,
+          "output": 0.75
         }
       },
       "pricingTiers": [],
@@ -88378,15 +88409,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.13887602999722246,
-        "cached": 0.037033607999259324,
-        "output": 0.6480881399870382,
+        "input": 0.021664660679566707,
+        "cached": 0.002166466067956671,
+        "output": 0.6943801499861123,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.15,
-          "cached": 0.04,
-          "output": 0.7
+          "input": 0.0234,
+          "cached": 0.00234,
+          "output": 0.75
         }
       },
       "pricingTiers": [],
@@ -89472,37 +89503,6 @@
           "input": 0.07,
           "cached": 0.003,
           "output": 0.281
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:tencent/hy4-preview",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "tencent/hy4-preview",
-      "name": "Tencent Hy4 Preview",
-      "creator": "tencent",
-      "description": "Hy4 Preview is Tencent's 770B-parameter mixture-of-experts model with 49B active parameters. It is designed for coding agents, complex tool-use workflows, and productivity tasks, with a 1M-token context window and configurable reasoning effort.",
-      "releaseDate": null,
-      "contextSize": 1048576,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.7721507267845569,
-        "cached": 0.03888528839922229,
-        "output": 2.3155263401536894,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.834,
-          "cached": 0.041999999999999996,
-          "output": 2.501
         }
       },
       "pricingTiers": [],
@@ -103087,15 +103087,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2383112674752338,
-        "cached": 0.2383112674752338,
-        "output": 0.9524118137209516,
+        "input": 0.2962688639940746,
+        "cached": 0.2962688639940746,
+        "output": 0.82399777798352,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.2574,
-          "cached": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "cached": 0.32,
+          "output": 0.89
         }
       },
       "pricingTiers": [],
@@ -103335,15 +103335,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.04240348115915193,
-        "cached": 0.03240440699935191,
-        "output": 0.24997685399500047,
+        "input": 0.055550411998888986,
+        "cached": 0.013887602999722247,
+        "output": 0.16665123599666695,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.0458,
-          "cached": 0.035,
-          "output": 0.27
+          "input": 0.06,
+          "cached": 0.015,
+          "output": 0.18
         }
       },
       "pricingTiers": [],
@@ -106357,37 +106357,6 @@
       "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "openrouter:mistralai/devstral-2512",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "creator": "Mistral AI",
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-      "releaseDate": null,
-      "contextSize": 262144,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.37033607999259327,
-        "cached": 0.037033607999259324,
-        "output": 1.8516803999629663,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.4,
-          "cached": 0.04,
-          "output": 2.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "openrouter:mistralai/ministral-14b-2512",
       "seller": "openrouter",
       "sellerName": "OpenRouter",
@@ -106506,68 +106475,6 @@
           "input": 0.075,
           "cached": 0.0075,
           "output": 0.075
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:mistralai/mistral-large",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "creator": "Mistral AI",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "releaseDate": null,
-      "contextSize": 128000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:mistralai/mistral-large-2407",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "creator": "Mistral AI",
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "releaseDate": null,
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
         }
       },
       "pricingTiers": [],
@@ -106760,37 +106667,6 @@
       "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "openrouter:mistralai/mistral-saba",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "creator": "Mistral AI",
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-      "releaseDate": null,
-      "contextSize": 32768,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.18516803999629664,
-        "cached": 0.018516803999629662,
-        "output": 0.5555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.2,
-          "cached": 0.02,
-          "output": 0.6
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "openrouter:mistralai/mistral-small-24b-instruct-2501",
       "seller": "openrouter",
       "sellerName": "OpenRouter",
@@ -106940,37 +106816,6 @@
           "input": 0.075,
           "cached": 0.075,
           "output": 0.2
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:mistralai/mixtral-8x22b-instruct",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "creator": "Mistral AI",
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-      "releaseDate": null,
-      "contextSize": 65536,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8516803999629663,
-        "cached": 0.18516803999629664,
-        "output": 5.555041199888898,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
         }
       },
       "pricingTiers": [],
@@ -107181,13 +107026,13 @@
       "rates": {
         "input": 0.23423757059531525,
         "cached": 0.16665123599666695,
-        "output": 8.147393759837053,
+        "output": 7.499305619850013,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.253,
           "cached": 0.18,
-          "output": 8.8
+          "output": 8.1
         }
       },
       "pricingTiers": [],
@@ -107715,99 +107560,6 @@
           "input": 0.0,
           "cached": 0.0,
           "output": 0.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:openai/gpt-3.5-turbo-0613",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "creator": "OpenAI",
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
-      "releaseDate": null,
-      "contextSize": 4095,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.9258401999814831,
-        "cached": 0.9258401999814831,
-        "output": 1.8516803999629663,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.0,
-          "cached": 1.0,
-          "output": 2.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:openai/gpt-3.5-turbo-16k",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "creator": "OpenAI",
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-      "releaseDate": null,
-      "contextSize": 16385,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 2.777520599944449,
-        "cached": 2.777520599944449,
-        "output": 3.7033607999259326,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 3.0,
-          "cached": 3.0,
-          "output": 4.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "openrouter:openai/gpt-4",
-      "seller": "openrouter",
-      "sellerName": "OpenRouter",
-      "modelId": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "creator": "OpenAI",
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-      "releaseDate": null,
-      "contextSize": 8191,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 27.775205999444495,
-        "cached": 27.775205999444495,
-        "output": 55.55041199888899,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 30.0,
-          "cached": 30.0,
-          "output": 60.0
         }
       },
       "pricingTiers": [],
@@ -110713,15 +110465,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.15739283399685214,
-        "cached": 0.08332561799833348,
-        "output": 0.3333024719933339,
+        "input": 0.027775205999444493,
+        "cached": 0.027775205999444493,
+        "output": 0.12035922599759281,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.17,
-          "cached": 0.09,
-          "output": 0.36
+          "input": 0.03,
+          "cached": 0.03,
+          "output": 0.13
         }
       },
       "pricingTiers": [],
@@ -112077,15 +111829,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09443570039811128,
-        "cached": 0.08517729839829645,
-        "output": 0.7082677529858347,
+        "input": 0.11110082399777797,
+        "cached": 0.09999074159800019,
+        "output": 0.8332561799833349,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.102,
-          "cached": 0.092,
-          "output": 0.765
+          "input": 0.12,
+          "cached": 0.108,
+          "output": 0.9
         }
       },
       "pricingTiers": [],
@@ -122781,6 +122533,37 @@
           "input": 1.848,
           "cached": 0.3432,
           "output": 5.808
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Requesty's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "requesty:bedrock/glm-5.4@us-west-2",
+      "seller": "requesty",
+      "sellerName": "Requesty",
+      "modelId": "bedrock/glm-5.4@us-west-2",
+      "name": "glm-5.4",
+      "creator": "Z.ai",
+      "description": "Z.ai GLM 5.4 on Amazon Bedrock with US cross-Region inference. Supports reasoning, inline images, tool calling, and structured outputs.",
+      "releaseDate": null,
+      "contextSize": 1000000,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 1.425793907971484,
+        "cached": 0.26479029719470415,
+        "output": 4.4810665679103785,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 1.54,
+          "cached": 0.286,
+          "output": 4.84
         }
       },
       "pricingTiers": [],
@@ -150298,7 +150081,6 @@
       "requesty:tencent/hy4-preview",
       "vercel-gateway:tencent/hy4-preview",
       "kilo:tencent/hy4-preview",
-      "nano-gpt:tencent/hy4-preview",
       "llmgateway:hy4-preview",
       "aimlapi:tencent/hy4-preview",
       "edenai:hy4-preview",
