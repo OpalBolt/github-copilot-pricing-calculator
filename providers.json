@@ -249,24 +249,6 @@
           "default_visible": false
         },
         {
-          "id": "hy3",
-          "name": "Hy3",
-          "input": 0.14,
-          "input_cache": 0.035,
-          "output": 0.58,
-          "monthly_limit_usd": 60.0,
-          "default_visible": false
-        },
-        {
-          "id": "hy4-preview",
-          "name": "Hy4 preview",
-          "input": 0.834,
-          "input_cache": 0.042,
-          "output": 2.501,
-          "monthly_limit_usd": 30.0,
-          "default_visible": false
-        },
-        {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "input": 3,
@@ -398,7 +380,7 @@
           "input": 1,
           "input_cache": 0.1,
           "output": 2.7,
-          "monthly_limit_usd": 15.0,
+          "monthly_limit_usd": 60.0,
           "default_visible": false
         },
         {

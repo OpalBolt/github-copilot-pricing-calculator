@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T15:09:07.218763+00:00",
+  "generatedAt": "2026-12-07T18:19:34.918505+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
@@ -14,7 +14,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "euClaim": "EU catalog: providers based and regulated within the EU.",
       "id": "cortecs",
-      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
+      "fetchedAt": "2026-12-07T18:19:34.918505+00:00",
       "stale": false
     },
     {
@@ -22,7 +22,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "euClaim": "EU handling is EUrouter's baseline routing guarantee.",
       "id": "eurouter",
-      "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
+      "fetchedAt": "2026-12-07T18:19:34.918505+00:00",
       "stale": false
     },
     {
@@ -31,7 +31,9 @@
       "euClaim": "EU regional routing; Business or Enterprise plan required.",
       "id": "openrouter",
       "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: HTTP Error 503: Service Temporarily Unavailable",
+      "fallbackAttemptedAt": "2026-12-07T18:19:34.918505+00:00"
     },
     {
       "name": "DeepSeek API",
@@ -40,7 +42,9 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "deepseek-direct",
       "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: HTTP Error 503: Service Temporarily Unavailable",
+      "fallbackAttemptedAt": "2026-12-07T18:19:34.918505+00:00"
     },
     {
       "name": "z.ai API",
@@ -49,7 +53,9 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "zai-direct",
       "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: HTTP Error 503: Service Temporarily Unavailable",
+      "fallbackAttemptedAt": "2026-12-07T18:19:34.918505+00:00"
     },
     {
       "name": "Claude API",
@@ -59,7 +65,9 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "claude-direct",
       "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: HTTP Error 503: Service Temporarily Unavailable",
+      "fallbackAttemptedAt": "2026-12-07T18:19:34.918505+00:00"
     },
     {
       "name": "OpenAI API",
@@ -69,13 +77,15 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "openai-direct",
       "fetchedAt": "2026-12-06T15:09:07.218763+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: HTTP Error 503: Service Temporarily Unavailable",
+      "fallbackAttemptedAt": "2026-12-07T18:19:34.918505+00:00"
     }
   ],
   "omittedRouters": [
     {
       "id": "mistral",
-      "reason": "Mistral pricing page has no usable text models"
+      "reason": "ECB: HTTP Error 503: Service Temporarily Unavailable"
     }
   ],
   "offers": [
@@ -8052,12 +8062,12 @@
         "audio": false
       },
       "providers": [
-        "AKI.IO",
-        "Hetzner"
+        "Hetzner",
+        "AKI.IO"
       ],
       "euProviders": [
-        "AKI.IO",
-        "Hetzner"
+        "Hetzner",
+        "AKI.IO"
       ],
       "default": {
         "input": 0.07,
@@ -9059,9 +9069,9 @@
         "Tensorix",
         "Scaleway",
         "Melious",
+        "Sference",
         "Inceptron",
         "GreenPT",
-        "Sference",
         "FlexAI"
       ],
       "euProviders": [
@@ -9069,9 +9079,9 @@
         "Tensorix",
         "Scaleway",
         "Melious",
+        "Sference",
         "Inceptron",
         "GreenPT",
-        "Sference",
         "FlexAI"
       ],
       "default": {
@@ -9211,9 +9221,9 @@
         "Regolo",
         "Mistral AI",
         "Melious",
+        "Sference",
         "AKI.IO",
         "Lyceum Technology GmbH",
-        "Sference",
         "GreenPT",
         "Tensorix",
         "Verda"
@@ -9224,9 +9234,9 @@
         "Regolo",
         "Mistral AI",
         "Melious",
+        "Sference",
         "AKI.IO",
         "Lyceum Technology GmbH",
-        "Sference",
         "GreenPT",
         "Tensorix",
         "Verda"
@@ -10086,8 +10096,8 @@
         "Sference",
         "Scaleway",
         "GreenPT",
-        "Hetzner",
         "Inceptron",
+        "Hetzner",
         "Regolo"
       ],
       "euProviders": [
@@ -10100,8 +10110,8 @@
         "Sference",
         "Scaleway",
         "GreenPT",
-        "Hetzner",
         "Inceptron",
+        "Hetzner",
         "Regolo"
       ],
       "default": {
@@ -10151,25 +10161,25 @@
         "Entrim",
         "Melious",
         "Mistral AI",
+        "Hetzner",
         "Berget AI AB",
         "Sference",
         "Lyceum Technology GmbH",
         "GreenPT",
         "Tensorix",
-        "Inceptron",
-        "Hetzner"
+        "Inceptron"
       ],
       "euProviders": [
         "Entrim",
         "Melious",
         "Mistral AI",
+        "Hetzner",
         "Berget AI AB",
         "Sference",
         "Lyceum Technology GmbH",
         "GreenPT",
         "Tensorix",
-        "Inceptron",
-        "Hetzner"
+        "Inceptron"
       ],
       "default": {
         "input": 0.09258401999814832,
@@ -11238,7 +11248,7 @@
       "owner": "OpenAI",
       "description": "GPT-OSS 20B is OpenAI's smaller open-weight reasoning model for efficient chat, coding, and agentic workloads.",
       "releaseDate": "2025-08-05",
-      "contextSize": 131000,
+      "contextSize": 131072,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -11248,41 +11258,29 @@
       "providers": [
         "AWS Bedrock",
         "OVHcloud",
-        "FlexAI",
         "Regolo"
       ],
       "euProviders": [
         "AWS Bedrock",
         "OVHcloud",
-        "FlexAI",
         "Regolo"
       ],
       "default": {
-        "input": 0.016665123599666695,
-        "cached": 0.0024997685399500047,
-        "output": 0.08332561799833348,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.018,
-          "cached": 0.0027,
-          "output": 0.09
-        }
+        "input": 0.04,
+        "cached": 0.04,
+        "output": 0.15,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.016665123599666695,
-        "cached": 0.0024997685399500047,
-        "output": 0.08332561799833348,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.018,
-          "cached": 0.0027,
-          "output": 0.09
-        }
+        "input": 0.04,
+        "cached": 0.04,
+        "output": 0.15,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
       },
       "quantization": null,
-      "priceNote": "USD Router Price published by EUrouter and converted with the listed ECB rate."
+      "priceNote": "EUR Router Price published by EUrouter."
     },
     {
       "key": "eurouter:green-l",
@@ -11514,31 +11512,21 @@
         "GreenPT"
       ],
       "default": {
-        "input": 0.686047588186279,
-        "cached": 0.1481344319970373,
-        "output": 3.3330247199333396,
+        "input": 0.66,
+        "cached": 0.22,
+        "output": 3.75,
         "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.741,
-          "cached": 0.16,
-          "output": 3.6
-        }
+        "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.686047588186279,
-        "cached": 0.1481344319970373,
-        "output": 3.3330247199333396,
+        "input": 0.66,
+        "cached": 0.22,
+        "output": 3.75,
         "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.741,
-          "cached": 0.16,
-          "output": 3.6
-        }
+        "nativeCurrency": "EUR"
       },
       "quantization": null,
-      "priceNote": "USD Router Price published by EUrouter and converted with the listed ECB rate."
+      "priceNote": "EUR Router Price published by EUrouter."
     },
     {
       "key": "eurouter:kimi-k2.7-code",
@@ -13778,15 +13766,15 @@
       "providers": [
         "Regolo",
         "IONOS Cloud",
-        "OVHcloud",
         "FlexAI",
+        "OVHcloud",
         "Tensorix"
       ],
       "euProviders": [
         "Regolo",
         "IONOS Cloud",
-        "OVHcloud",
         "FlexAI",
+        "OVHcloud",
         "Tensorix"
       ],
       "default": {
@@ -13942,8 +13930,8 @@
         "Entrim",
         "Melious",
         "Scaleway",
-        "IONOS Cloud",
-        "FlexAI"
+        "FlexAI",
+        "IONOS Cloud"
       ],
       "euProviders": [
         "Tensorix",
@@ -13953,8 +13941,8 @@
         "Entrim",
         "Melious",
         "Scaleway",
-        "IONOS Cloud",
-        "FlexAI"
+        "FlexAI",
+        "IONOS Cloud"
       ],
       "default": {
         "input": 0.09258401999814832,

@@ -105,6 +105,14 @@
       "changes": [
         "+ OpenCode Go \u00b7 SubQ Savant 1.4 Free (input free \u00b7 cached free \u00b7 output free)"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "changes": [
+        "\u2212 OpenCode Go \u00b7 Hy3",
+        "\u2212 OpenCode Go \u00b7 Hy4 preview",
+        "\u2192 OpenCode Go \u00b7 Step 5 \u2014 monthly limit $15\u2192$60"
+      ]
     }
   ],
   "router": [
@@ -925,6 +933,13 @@
         "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K3.1 Pro \u2014 output $8.8\u2192$8.1",
         "\u2192 OpenRouter \u00b7 OpenAI: gpt-oss-20b \u2014 input $0.17\u2192$0.03 \u00b7 cached $0.09\u2192$0.03 \u00b7 output $0.36\u2192$0.13",
         "\u2192 OpenRouter \u00b7 Qwen: Qwen3.6 35B A3B \u2014 input $0.102\u2192$0.12 \u00b7 cached $0.092\u2192$0.108 \u00b7 output $0.765\u2192$0.9"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "changes": [
+        "\u2192 EUrouter \u00b7 GPT-OSS 20B \u2014 input $0.018\u2192$0.04 \u00b7 cached $0.0027\u2192$0.04 \u00b7 output $0.09\u2192$0.15 \u00b7 eu input $0.018\u2192$0.04 \u00b7 eu cached $0.0027\u2192$0.04 \u00b7 eu output $0.09\u2192$0.15",
+        "\u2192 EUrouter \u00b7 Kimi K2.6 \u2014 input $0.741\u2192$0.66 \u00b7 cached $0.16\u2192$0.22 \u00b7 output $3.6\u2192$3.75 \u00b7 eu input $0.741\u2192$0.66 \u00b7 eu cached $0.16\u2192$0.22 \u00b7 eu output $3.6\u2192$3.75"
       ]
     }
   ],
@@ -2418,6 +2433,62 @@
         "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K3.1 Pro \u2014 output $8.8\u2192$8.1",
         "\u2192 OpenRouter \u00b7 OpenAI: gpt-oss-20b \u2014 input $0.17\u2192$0.03 \u00b7 cached $0.09\u2192$0.03 \u00b7 output $0.36\u2192$0.13",
         "\u2026 and 1 more"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "changes": [
+        "\u2212 AI/ML API: Magnum v4 72B",
+        "\u2212 AI/ML API: Mixtral 8x22B Instruct",
+        "\u2212 AI/ML API: GPT-3.5 Turbo",
+        "\u2212 AI/ML API: ReMM SLERP 13B",
+        "\u2212 AI/ML API: MiMo V2.6 Flash MOPD",
+        "\u2212 Chutes: OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
+        "\u2212 Kilo: Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "\u2212 nano-gpt: Inkling 2 Mini Uncensored TEE",
+        "\u2212 nano-gpt: Sillying Beta",
+        "\u2212 nano-gpt: Sillying Beta Thinking",
+        "\u2212 Novita: Qwen3 VL 30B A3B Instruct",
+        "\u2212 OpenRouter: Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "+ Crossmodel: MiniMax-M4",
+        "+ Crossmodel: GLM-5.4",
+        "+ DeepInfra: inclusionAI/Ling-3.2-flash",
+        "+ Eden AI: ling-3.2-flash",
+        "+ Hyper: GLM 5.4",
+        "+ Kilo: Anthropic: Claude Fable 5.2 (Fast)",
+        "+ Kilo: Anthropic: Claude Opus 4.8 (Fast)",
+        "+ Kilo: Anthropic: Claude Opus 5 (Fast)",
+        "+ Kilo: Anthropic: Claude Opus 5.5 (Fast)",
+        "+ Kilo: Baidu: ERNIE-5.5-Flash-Preview",
+        "+ Kilo: inclusionAI: Ling 3.2 Flash",
+        "+ nano-gpt: Qwen4 35B A3B Uncensored TEE",
+        "+ nano-gpt: Qwen Flash",
+        "+ nano-gpt: Qwen4 35B A3B Uncensored Fast by Heabsy",
+        "+ nano-gpt: Gemma 4 26B Uncensored (RouterHub)",
+        "+ nano-gpt: GLM 5.3 Flash Uncensored Roleplay (RouterHub)",
+        "+ nano-gpt: Qwen4 Abliterated (RouterHub)",
+        "+ nano-gpt: Qwen4 Uncensored Roleplay (RouterHub)",
+        "+ nano-gpt: ScaleDown Toolcall",
+        "+ Novita: Qwen4 35B A3B",
+        "+ Novita: Step 5",
+        "+ OfoxAI: MiniMax M4",
+        "+ OpenCode Zen: DeepSeek V4.1 Flash Ultra Fast",
+        "+ OpenRouter: Baidu: ERNIE-5.5-Flash-Preview",
+        "+ OpenRouter: inclusionAI: Ling 3.2 Flash",
+        "\u2192 AI/ML API \u00b7 GLM 5.3 Flash \u2014 input $0.12\u2192$0.15 \u00b7 cached $0.024\u2192$0.03 \u00b7 output $0.4\u2192$0.5",
+        "\u2192 AI/ML API \u00b7 GLM 5.3 \u2014 input $1.12\u2192$1.4 \u00b7 cached $0.208\u2192$0.26 \u00b7 output $3.52\u2192$4.4",
+        "\u2192 AI/ML API \u00b7 GLM 5.4 \u2014 input $1.19\u2192$1.4 \u00b7 cached $0.221\u2192$0.26 \u00b7 output $3.74\u2192$4.4",
+        "\u2192 Chutes \u00b7 Qwen/Qwen3.5-27B-TEE \u2014 input $0.2\u2192$0.18 \u00b7 cached $0.02\u2192$0.018 \u00b7 output $1.75\u2192$1.5",
+        "\u2192 Chutes \u00b7 Qwen/Qwen3.6-27B-TEE \u2014 output $2\u2192$2.43",
+        "\u2192 Chutes \u00b7 Qwen/Qwen3.8-27B-TEE \u2014 input $0.039\u2192$0.034 \u00b7 cached $0.0039\u2192$0.0034",
+        "\u2192 Chutes \u00b7 Qwen/Qwen4-35B-A3B-TEE \u2014 input $0.04\u2192$0.039 \u00b7 cached $0.003\u2192$0.002925 \u00b7 output $0.25\u2192$0.29",
+        "\u2192 Chutes \u00b7 google/gemma-4-26B-A4B-it-TEE \u2014 input $0.04\u2192$0.045 \u00b7 cached $0.004\u2192$0.0045 \u00b7 output $0.15\u2192$0.165",
+        "\u2192 Chutes \u00b7 moonshotai/Kimi-K2.6-TEE \u2014 input $0.39\u2192$0.54 \u00b7 cached $0.039\u2192$0.054 \u00b7 output $1.8\u2192$2.28",
+        "\u2192 Chutes \u00b7 zai-org/GLM-5.1-TEE \u2014 input $0.9\u2192$0.85 \u00b7 cached $0.09\u2192$0.085 \u00b7 output $2.9\u2192$2.75",
+        "\u2192 Chutes \u00b7 zai-org/GLM-5.2-W4AFP8-TEE \u2014 input $1.05\u2192$0.55 \u00b7 cached $0.105\u2192$0.055 \u00b7 output $3.35\u2192$1.75",
+        "\u2192 DeepInfra \u00b7 inclusionAI/LingSante-3.1-air-VL \u2014 input $0.06\u2192$0.12 \u00b7 cached $0.012\u2192$0.024 \u00b7 output $0.18\u2192$0.36",
+        "\u2192 Eden AI \u00b7 lingsante-3.1-air-vl \u2014 input $0.06\u2192$0.12 \u00b7 cached $0.012\u2192$0.024 \u00b7 output $0.18\u2192$0.36",
+        "\u2026 and 47 more"
       ]
     }
   ]
