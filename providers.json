@@ -427,6 +427,15 @@
           "output": 0,
           "monthly_limit_usd": null,
           "default_visible": false
+        },
+        {
+          "id": "muse-ember-1-1-free",
+          "name": "Muse Ember 1.1 Free",
+          "input": 0,
+          "input_cache": 0,
+          "output": 0,
+          "monthly_limit_usd": null,
+          "default_visible": false
         }
       ]
     }
