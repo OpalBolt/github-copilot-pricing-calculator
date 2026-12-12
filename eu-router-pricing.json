@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T22:48:26.829778+00:00",
+  "generatedAt": "2026-12-12T21:29:32.734462+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-27",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-28",
     "observationDate": "2026-12-11",
     "usdPerEur": 1.082
   },
@@ -14,7 +14,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "euClaim": "EU catalog: providers based and regulated within the EU.",
       "id": "cortecs",
-      "fetchedAt": "2026-12-11T22:48:26.829778+00:00",
+      "fetchedAt": "2026-12-12T21:29:32.734462+00:00",
       "stale": false
     },
     {
@@ -22,7 +22,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "euClaim": "EU handling is EUrouter's baseline routing guarantee.",
       "id": "eurouter",
-      "fetchedAt": "2026-12-11T22:48:26.829778+00:00",
+      "fetchedAt": "2026-12-12T21:29:32.734462+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "euClaim": "EU regional routing; Business or Enterprise plan required.",
       "id": "openrouter",
-      "fetchedAt": "2026-12-11T22:48:26.829778+00:00",
+      "fetchedAt": "2026-12-12T21:29:32.734462+00:00",
       "stale": false
     },
     {
@@ -39,7 +39,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "deepseek-direct",
-      "fetchedAt": "2026-12-11T22:48:26.829778+00:00",
+      "fetchedAt": "2026-12-12T21:29:32.734462+00:00",
       "stale": false
     },
     {
@@ -48,7 +48,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "zai-direct",
-      "fetchedAt": "2026-12-11T22:48:26.829778+00:00",
+      "fetchedAt": "2026-12-12T21:29:32.734462+00:00",
       "stale": false
     },
     {
@@ -58,7 +58,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "claude-direct",
-      "fetchedAt": "2026-12-11T22:48:26.829778+00:00",
+      "fetchedAt": "2026-12-12T21:29:32.734462+00:00",
       "stale": false
     },
     {
@@ -68,7 +68,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "openai-direct",
-      "fetchedAt": "2026-12-11T22:48:26.829778+00:00",
+      "fetchedAt": "2026-12-12T21:29:32.734462+00:00",
       "stale": false
     }
   ],
@@ -15232,15 +15232,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.7070240295748613,
-        "cached": 0.023685304990757855,
-        "output": 2.2042513863216264,
+        "input": 0.5891866913123844,
+        "cached": 0.01973775415896488,
+        "output": 1.8368761552680222,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.765,
-          "cached": 0.0256275,
-          "output": 2.385
+          "input": 0.6375,
+          "cached": 0.02135625,
+          "output": 1.9875
         }
       },
       "eu": null,
@@ -17589,15 +17589,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.4546487985212569,
-        "cached": 0.21256931608133087,
-        "output": 1.4659889094269871,
+        "input": 0.822550831792976,
+        "cached": 0.18484288354898337,
+        "output": 1.392698706099815,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.49193,
-          "cached": 0.23,
-          "output": 1.5862
+          "input": 0.89,
+          "cached": 0.2,
+          "output": 1.5069
         }
       },
       "eu": null,
@@ -17659,15 +17659,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.04621072088724584,
-        "cached": 0.0166358595194085,
-        "output": 0.44362292051756,
+        "input": 0.1386321626617375,
+        "cached": 0.018484288354898334,
+        "output": 0.18484288354898337,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.05,
-          "cached": 0.018,
-          "output": 0.48
+          "input": 0.15,
+          "cached": 0.02,
+          "output": 0.2
         }
       },
       "eu": null,
@@ -17694,15 +17694,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.041589648798521256,
-        "cached": 0.002310536044362292,
-        "output": 0.2310536044362292,
+        "input": 0.1386321626617375,
+        "cached": 0.0027726432532347504,
+        "output": 0.55452865064695,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.045,
-          "cached": 0.0025,
-          "output": 0.25
+          "input": 0.15,
+          "cached": 0.003,
+          "output": 0.6
         }
       },
       "eu": {
@@ -22046,15 +22046,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.17744916820702403,
-        "cached": 0.16820702402957485,
-        "output": 14.695009242144177,
+        "input": 1.3863216266173752,
+        "cached": 0.1386321626617375,
+        "output": 6.9316081330868755,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.192,
-          "cached": 0.182,
-          "output": 15.9
+          "input": 1.5,
+          "cached": 0.15,
+          "output": 7.5
         }
       },
       "eu": null,
@@ -27626,15 +27626,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.10720887245841035,
-        "cached": 0.09704251386321626,
-        "output": 0.8059149722735675,
+        "input": 0.11090573012939,
+        "cached": 0.099815157116451,
+        "output": 0.8317929759704251,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.116,
-          "cached": 0.105,
-          "output": 0.872
+          "input": 0.12,
+          "cached": 0.108,
+          "output": 0.9
         }
       },
       "eu": null,
@@ -27906,15 +27906,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.03696857670979667,
-        "cached": 0.0166358595194085,
-        "output": 1.2476894639556377,
+        "input": 0.055452865064695,
+        "cached": 0.05452865064695009,
+        "output": 1.8114602587800368,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.04,
-          "cached": 0.018,
-          "output": 1.35
+          "input": 0.06,
+          "cached": 0.059,
+          "output": 1.96
         }
       },
       "eu": null,
@@ -28011,15 +28011,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.10443622920517559,
-        "cached": 0.012939001848428834,
-        "output": 0.3530499075785582,
+        "input": 0.1386321626617375,
+        "cached": 0.014787430683918669,
+        "output": 0.43438077634011085,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.113,
-          "cached": 0.014,
-          "output": 0.382
+          "input": 0.15,
+          "cached": 0.016,
+          "output": 0.47
         }
       },
       "eu": null,
@@ -28221,15 +28221,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.036044362292051754,
-        "cached": 0.0027033271719038815,
-        "output": 0.26802218114602583,
+        "input": 0.026802218114602587,
+        "cached": 0.0013401109057301292,
+        "output": 0.1617375231053604,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.039,
-          "cached": 0.002925,
-          "output": 0.29
+          "input": 0.029,
+          "cached": 0.00145,
+          "output": 0.175
         }
       },
       "eu": null,
@@ -29201,15 +29201,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 1.155268022181146,
-        "cached": 0.1963955637707948,
-        "output": 4.6788354898336415,
+        "input": 1.1090573012939,
+        "cached": 0.24953789279112754,
+        "output": 4.621072088724584,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 1.25,
-          "cached": 0.2125,
-          "output": 5.0625
+          "input": 1.2,
+          "cached": 0.27,
+          "output": 5.0
         }
       },
       "eu": null,
@@ -30507,15 +30507,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.09704251386321626,
+        "input": 0.06839186691312384,
         "cached": 0.018484288354898334,
-        "output": 0.3142329020332717,
+        "output": 0.22181146025878,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.105,
+          "input": 0.074,
           "cached": 0.02,
-          "output": 0.34
+          "output": 0.24
         }
       },
       "eu": {

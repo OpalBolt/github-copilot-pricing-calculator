@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-11",
+  "fetchDate": "2026-12-12",
   "models": [
     {
       "provider": "OpenAI",
@@ -240,6 +240,30 @@
       "Cached input": 0.2,
       "Cache write": 5.0,
       "Output": 15.0
+    },
+    {
+      "provider": "OpenAI",
+      "Model": "GPT-6.3 Astra",
+      "Release status": "GA",
+      "Category": "Powerful",
+      "Tier": "Default",
+      "Threshold (input tokens)": "\u2264 272K",
+      "Input": 8.0,
+      "Cached input": 0.4,
+      "Cache write": 10.0,
+      "Output": 40.0
+    },
+    {
+      "provider": "OpenAI",
+      "Model": "GPT-6.3 Astra",
+      "Release status": "GA",
+      "Category": "Powerful",
+      "Tier": "Long context",
+      "Threshold (input tokens)": "> 272K",
+      "Input": 16.0,
+      "Cached input": 0.8,
+      "Cache write": 20.0,
+      "Output": 60.0
     },
     {
       "provider": "Anthropic",

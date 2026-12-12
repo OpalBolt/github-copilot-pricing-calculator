@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T22:48:33.188264+00:00",
+  "generatedAt": "2026-12-12T21:29:39.455400+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-27",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-28",
     "observationDate": "2026-12-11",
     "usdPerEur": 1.082
   },
@@ -15,7 +15,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "id": "cortecs",
       "nativeCurrency": "EUR",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -24,7 +24,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "id": "eurouter",
       "nativeCurrency": "mixed",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -33,7 +33,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "id": "openrouter",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "source": "https://opencode.ai/zen/v1/models",
       "id": "opencode",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -51,7 +51,7 @@
       "source": "https://api.deepinfra.com/v1/models",
       "nativeCurrency": "USD",
       "id": "deepinfra",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -60,7 +60,7 @@
       "source": "https://api.novita.ai/v3/openai/models",
       "nativeCurrency": "USD",
       "id": "novita",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -69,7 +69,7 @@
       "source": "https://router.requesty.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "requesty",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "source": "https://ai-gateway.vercel.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "vercel-gateway",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -87,7 +87,7 @@
       "source": "https://api.kilo.ai/api/gateway/models",
       "nativeCurrency": "USD",
       "id": "kilo",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -96,7 +96,7 @@
       "source": "https://nano-gpt.com/api/v1/models?detailed=true",
       "nativeCurrency": "USD",
       "id": "nano-gpt",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -105,7 +105,7 @@
       "source": "https://llm.chutes.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "chutes",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -114,7 +114,7 @@
       "source": "https://api.llmgateway.io/v1/models",
       "nativeCurrency": "USD",
       "id": "llmgateway",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -123,7 +123,7 @@
       "source": "https://api.aiand.com/v1/models",
       "nativeCurrency": "USD",
       "id": "aiand",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -132,7 +132,7 @@
       "source": "https://api.aimlapi.com/v1/models?include=pricing,modalities",
       "nativeCurrency": "USD",
       "id": "aimlapi",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -141,7 +141,7 @@
       "source": "https://api.ambient.xyz/v1/models",
       "nativeCurrency": "USD",
       "id": "ambient",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "source": "https://www.crossmodel.ai/api/models",
       "nativeCurrency": "USD",
       "id": "crossmodel",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -159,7 +159,7 @@
       "source": "https://api.edenai.run/v3/models",
       "nativeCurrency": "USD",
       "id": "edenai",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -168,7 +168,7 @@
       "source": "https://api.empiriolabs.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "empiriolabs",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -177,7 +177,7 @@
       "source": "https://api.engy.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "engy",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -186,7 +186,7 @@
       "source": "https://api.friendli.ai/serverless/v1/models",
       "nativeCurrency": "USD",
       "id": "friendli",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -195,7 +195,7 @@
       "source": "https://hyper.charm.land/v1/models",
       "nativeCurrency": "USD",
       "id": "hyper",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -204,7 +204,7 @@
       "source": "https://api.inceptron.io/v1/models",
       "nativeCurrency": "USD",
       "id": "inceptron",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -213,7 +213,7 @@
       "source": "https://cloud-api.near.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "nearai",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "source": "https://api.ofox.ai/v2/models/catalog?include=provider_price&limit=500",
       "nativeCurrency": "USD",
       "id": "ofox",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -231,7 +231,7 @@
       "source": "https://api.fastino.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "pioneer",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -240,7 +240,7 @@
       "source": "https://api.pinference.ai/api/v1/models",
       "nativeCurrency": "USD",
       "id": "prime",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -249,7 +249,7 @@
       "source": "https://inference.tinfoil.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "tinfoil",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -258,7 +258,7 @@
       "source": "https://api.venice.ai/api/v1/models?type=text",
       "nativeCurrency": "USD",
       "id": "venice",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -267,7 +267,7 @@
       "sellerKind": "first-party",
       "id": "deepseek-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -276,7 +276,7 @@
       "sellerKind": "first-party",
       "id": "zai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -285,7 +285,7 @@
       "sellerKind": "first-party",
       "id": "claude-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "sellerKind": "first-party",
       "id": "openai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -303,7 +303,7 @@
       "source": "https://docs.x.ai/developers/pricing.md",
       "nativeCurrency": "USD",
       "id": "xai",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     },
     {
@@ -312,7 +312,7 @@
       "source": "https://dev.meta.ai/docs/pricing-rate-limits.md",
       "nativeCurrency": "USD",
       "id": "meta",
-      "fetchedAt": "2026-12-11T22:48:33.188264+00:00",
+      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
       "stale": false
     }
   ],
@@ -6989,37 +6989,6 @@
       "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "aimlapi:openai/gpt-5",
-      "seller": "aimlapi",
-      "sellerName": "AI/ML API",
-      "modelId": "openai/gpt-5",
-      "name": "GPT-5",
-      "creator": "OpenAI",
-      "description": "GPT-5 is OpenAI's most advanced language model with a 400K token context window and superior reasoning capabilities.",
-      "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.155268022181146,
-        "cached": 0.1155268022181146,
-        "output": 9.242144177449168,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.25,
-          "cached": 0.125,
-          "output": 10.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "aimlapi:openai/gpt-5-1",
       "seller": "aimlapi",
       "sellerName": "AI/ML API",
@@ -7200,99 +7169,6 @@
           "input": 2.645,
           "cached": 0.2645,
           "output": 2.116
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "aimlapi:openai/gpt-5-mini",
-      "seller": "aimlapi",
-      "sellerName": "AI/ML API",
-      "modelId": "openai/gpt-5-mini",
-      "name": "GPT-5 Mini",
-      "creator": "OpenAI",
-      "description": "GPT-5 mini delivers GPT-5 capabilities in a smaller, faster package optimized for cost-sensitive applications.",
-      "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.2310536044362292,
-        "cached": 0.02310536044362292,
-        "output": 1.8484288354898335,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.25,
-          "cached": 0.025,
-          "output": 2.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "aimlapi:openai/gpt-5-nano",
-      "seller": "aimlapi",
-      "sellerName": "AI/ML API",
-      "modelId": "openai/gpt-5-nano",
-      "name": "GPT-5 Nano",
-      "creator": "OpenAI",
-      "description": "GPT-5 nano is the most lightweight GPT-5 variant, built for ultra-low latency use cases.",
-      "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.04621072088724584,
-        "cached": 0.004621072088724584,
-        "output": 0.36968576709796674,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.05,
-          "cached": 0.005,
-          "output": 0.4
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "aimlapi:openai/gpt-5-pro",
-      "seller": "aimlapi",
-      "sellerName": "AI/ML API",
-      "modelId": "openai/gpt-5-pro",
-      "name": "GPT-5 Pro",
-      "creator": "OpenAI",
-      "description": "GPT-5 Pro is the most powerful GPT-5 variant, offering extended output and superior performance for complex tasks.",
-      "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 14.667282809611828,
-        "cached": 14.667282809611828,
-        "output": 117.33826247689463,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 15.87,
-          "cached": 15.87,
-          "output": 126.96
         }
       },
       "pricingTiers": [],
@@ -8564,37 +8440,6 @@
           "input": 0.07935,
           "cached": 0.039675,
           "output": 0.3174
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "aimlapi:openai/o3-2025-04-16",
-      "seller": "aimlapi",
-      "sellerName": "AI/ML API",
-      "modelId": "openai/o3-2025-04-16",
-      "name": "o3",
-      "creator": "OpenAI",
-      "description": "OpenAI o3 is a frontier reasoning model with exceptional performance on complex scientific, math, and coding tasks.",
-      "releaseDate": null,
-      "contextSize": 200000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8484288354898335,
-        "cached": 0.4621072088724584,
-        "output": 7.393715341959334,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.5,
-          "output": 8.0
         }
       },
       "pricingTiers": [],
@@ -11190,15 +11035,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.036044362292051754,
-        "cached": 0.00270332717190388,
-        "output": 0.26802218114602583,
+        "input": 0.026802218114602587,
+        "cached": 0.0013401109057301307,
+        "output": 0.1617375231053604,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.039,
-          "cached": 0.0029249999999999983,
-          "output": 0.29
+          "input": 0.029,
+          "cached": 0.0014500000000000014,
+          "output": 0.175
         }
       },
       "pricingTiers": [],
@@ -29531,38 +29376,7 @@
       "modelId": "gpt-5",
       "name": "gpt-5",
       "creator": "OpenAI",
-      "description": "GPT-5 is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience.",
-      "releaseDate": null,
-      "contextSize": 272000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.155268022181146,
-        "cached": 0.1155268022181146,
-        "output": 9.242144177449168,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.25,
-          "cached": 0.125,
-          "output": 10.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "edenai:gpt-5-2025-08-07",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "gpt-5-2025-08-07",
-      "name": "gpt-5-2025-08-07",
-      "creator": "OpenAI",
-      "description": "GPT-5 is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience.",
+      "description": "",
       "releaseDate": null,
       "contextSize": 272000,
       "capabilities": {
@@ -29624,38 +29438,7 @@
       "modelId": "gpt-5-mini",
       "name": "gpt-5-mini",
       "creator": "OpenAI",
-      "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks.",
-      "releaseDate": null,
-      "contextSize": 272000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.2310536044362292,
-        "cached": 0.02310536044362292,
-        "output": 1.8484288354898335,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.25,
-          "cached": 0.025,
-          "output": 2.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "edenai:gpt-5-mini-2025-08-07",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "gpt-5-mini-2025-08-07",
-      "name": "gpt-5-mini-2025-08-07",
-      "creator": "OpenAI",
-      "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks.",
+      "description": "",
       "releaseDate": null,
       "contextSize": 272000,
       "capabilities": {
@@ -29686,38 +29469,7 @@
       "modelId": "gpt-5-nano",
       "name": "gpt-5-nano",
       "creator": "OpenAI",
-      "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments.",
-      "releaseDate": null,
-      "contextSize": 272000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.04621072088724584,
-        "cached": 0.004621072088724584,
-        "output": 0.36968576709796674,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.05,
-          "cached": 0.005,
-          "output": 0.4
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "edenai:gpt-5-nano-2025-08-07",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "gpt-5-nano-2025-08-07",
-      "name": "gpt-5-nano-2025-08-07",
-      "creator": "OpenAI",
-      "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments.",
+      "description": "",
       "releaseDate": null,
       "contextSize": 272000,
       "capabilities": {
@@ -29750,38 +29502,7 @@
       "creator": "OpenAI",
       "description": "GPT-5 Pro is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience.",
       "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 13.863216266173751,
-        "cached": 13.863216266173751,
-        "output": 110.90573012939001,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 15.0,
-          "cached": 15.0,
-          "output": 120.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "edenai:gpt-5-pro-2025-10-06",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "gpt-5-pro-2025-10-06",
-      "name": "gpt-5-pro-2025-10-06",
-      "creator": "OpenAI",
-      "description": "GPT-5 Pro is OpenAI\u2019s most advanced model, offering major improvements in reasoning, code quality, and user experience.",
-      "releaseDate": null,
-      "contextSize": 400000,
+      "contextSize": 272000,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -30765,6 +30486,37 @@
       "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "edenai:gpt-6-luna-healthcare",
+      "seller": "edenai",
+      "sellerName": "Eden AI",
+      "modelId": "gpt-6-luna-healthcare",
+      "name": "gpt-6-luna-healthcare",
+      "creator": "OpenAI",
+      "description": "",
+      "releaseDate": null,
+      "contextSize": 1050000,
+      "capabilities": {
+        "reasoning": false,
+        "tools": false,
+        "vision": false,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.09242144177449169,
+        "cached": 0.009242144177449167,
+        "output": 0.4621072088724584,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.1,
+          "cached": 0.01,
+          "output": 0.5
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "edenai:gpt-6-sol",
       "seller": "edenai",
       "sellerName": "Eden AI",
@@ -30871,6 +30623,37 @@
         "reasoning": true,
         "tools": true,
         "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.9242144177449167,
+        "cached": 0.04621072088724584,
+        "output": 4.621072088724584,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 1.0,
+          "cached": 0.05,
+          "output": 5.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "edenai:gpt-6.1-terra-healthcare",
+      "seller": "edenai",
+      "sellerName": "Eden AI",
+      "modelId": "gpt-6.1-terra-healthcare",
+      "name": "gpt-6.1-terra-healthcare",
+      "creator": "OpenAI",
+      "description": "",
+      "releaseDate": null,
+      "contextSize": 1050000,
+      "capabilities": {
+        "reasoning": false,
+        "tools": false,
+        "vision": false,
         "audio": false
       },
       "rates": {
@@ -31026,6 +30809,37 @@
         "reasoning": true,
         "tools": true,
         "vision": true,
+        "audio": true
+      },
+      "rates": {
+        "input": 7.393715341959334,
+        "cached": 0.36968576709796674,
+        "output": 36.96857670979667,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 8.0,
+          "cached": 0.4,
+          "output": 40.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "edenai:gpt-6.3-astra-healthcare",
+      "seller": "edenai",
+      "sellerName": "Eden AI",
+      "modelId": "gpt-6.3-astra-healthcare",
+      "name": "gpt-6.3-astra-healthcare",
+      "creator": "OpenAI",
+      "description": "",
+      "releaseDate": null,
+      "contextSize": 1050000,
+      "capabilities": {
+        "reasoning": false,
+        "tools": false,
+        "vision": false,
         "audio": false
       },
       "rates": {
@@ -37523,68 +37337,6 @@
       "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "edenai:o3",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "o3",
-      "name": "o3",
-      "creator": "OpenAI",
-      "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks.",
-      "releaseDate": null,
-      "contextSize": 200000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8484288354898335,
-        "cached": 0.4621072088724584,
-        "output": 7.393715341959334,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.5,
-          "output": 8.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "edenai:o3-2025-04-16",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "o3-2025-04-16",
-      "name": "o3-2025-04-16",
-      "creator": "OpenAI",
-      "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks.",
-      "releaseDate": null,
-      "contextSize": 200000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8484288354898335,
-        "cached": 0.4621072088724584,
-        "output": 7.393715341959334,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.5,
-          "output": 8.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "edenai:o3-deep-research",
       "seller": "edenai",
       "sellerName": "Eden AI",
@@ -37641,68 +37393,6 @@
           "input": 10.0,
           "cached": 2.5,
           "output": 40.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "edenai:o3-pro",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "o3-pro",
-      "name": "o3-pro",
-      "creator": "OpenAI",
-      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning.",
-      "releaseDate": null,
-      "contextSize": 200000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 18.484288354898336,
-        "cached": 18.484288354898336,
-        "output": 73.93715341959334,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 20.0,
-          "cached": 20.0,
-          "output": 80.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "edenai:o3-pro-2025-06-10",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "o3-pro-2025-06-10",
-      "name": "o3-pro-2025-06-10",
-      "creator": "OpenAI",
-      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning.",
-      "releaseDate": null,
-      "contextSize": 200000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 18.484288354898336,
-        "cached": 18.484288354898336,
-        "output": 73.93715341959334,
-        "cachedFallback": true,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 20.0,
-          "cached": 20.0,
-          "output": 80.0
         }
       },
       "pricingTiers": [],
@@ -53689,15 +53379,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.4546487985212569,
-        "cached": 0.21256931608133087,
-        "output": 1.4659889094269871,
+        "input": 0.822550831792976,
+        "cached": 0.18484288354898337,
+        "output": 1.392698706099815,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.49193,
-          "cached": 0.23,
-          "output": 1.5862
+          "input": 0.89,
+          "cached": 0.2,
+          "output": 1.5069
         }
       },
       "pricingTiers": [],
@@ -53751,15 +53441,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.04621072088724584,
-        "cached": 0.0166358595194085,
-        "output": 0.44362292051756,
+        "input": 0.1386321626617375,
+        "cached": 0.018484288354898334,
+        "output": 0.18484288354898337,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.05,
-          "cached": 0.018,
-          "output": 0.48
+          "input": 0.15,
+          "cached": 0.02,
+          "output": 0.2
         }
       },
       "pricingTiers": [],
@@ -56635,14 +56325,14 @@
       },
       "rates": {
         "input": 0.04621072088724584,
-        "cached": 0.03696857670979667,
-        "output": 0.11090573012939,
+        "cached": 0.04621072088724584,
+        "output": 0.07393715341959334,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.05,
-          "cached": 0.04,
-          "output": 0.12
+          "cached": 0.05,
+          "output": 0.08
         }
       },
       "pricingTiers": [],
@@ -61718,15 +61408,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.03927911275415896,
-        "cached": 0.035351201478743065,
-        "output": 0.0577634011090573,
+        "input": 0.033271719038817,
+        "cached": 0.030499075785582256,
+        "output": 0.04898336414048059,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.0425,
-          "cached": 0.03825,
-          "output": 0.0625
+          "input": 0.036,
+          "cached": 0.033,
+          "output": 0.053
         }
       },
       "pricingTiers": [],
@@ -62431,15 +62121,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.036044362292051754,
-        "cached": 0.0027033271719038815,
-        "output": 0.26802218114602583,
+        "input": 0.026802218114602587,
+        "cached": 0.0013401109057301292,
+        "output": 0.1617375231053604,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.039,
-          "cached": 0.002925,
-          "output": 0.29
+          "input": 0.029,
+          "cached": 0.00145,
+          "output": 0.175
         }
       },
       "pricingTiers": [],
@@ -65552,7 +65242,7 @@
       "modelId": "~openai/gpt-astra-latest",
       "name": "OpenAI: GPT Astra Latest",
       "creator": "OpenAI",
-      "description": "This model always redirects to the latest model in the GPT Astra family.\n\nThis alias currently points to OpenAI: GPT-6.2 Astra (`openai/gpt-6.2-astra`). It will switch to OpenAI: GPT-6.3 Astra (`openai/gpt-6.3-astra`) in approximately 15 hours.",
+      "description": "This model always redirects to the latest model in the GPT Astra family.\n\nThis alias currently points to OpenAI: GPT-6.3 Astra (`openai/gpt-6.3-astra`).",
       "releaseDate": null,
       "contextSize": 1050000,
       "capabilities": {
@@ -81610,9 +81300,9 @@
       "modelId": "inclusionai/ling-3.2-flash",
       "name": "Ling 3.2 Flash",
       "creator": "inclusionai",
-      "description": "Ling 3.2 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images, with a 1M-token context window and up to 262K output tokens. Thinking is enabled by default and can be turned off in settings.",
+      "description": "Ling 3.2 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images. Input and output share a 262,144-token context window. Thinking is enabled by default and can be turned off in settings.",
       "releaseDate": null,
-      "contextSize": 1048576,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -82906,37 +82596,6 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "nano-gpt:minimax/minimax-m2",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "minimax/minimax-m2",
-      "name": "MiniMax M2",
-      "creator": "MiniMax AI",
-      "description": "MiniMax M2 offers enhanced reasoning and strong general performance. Optimized for coding and agentic workflows.",
-      "releaseDate": null,
-      "contextSize": 200000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": false,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.15711645101663585,
-        "cached": 0.07855822550831792,
-        "output": 1.4140480591497226,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.17,
-          "cached": 0.085,
-          "output": 1.53
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "nano-gpt:minimax/minimax-m2.1",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -83433,37 +83092,6 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "nano-gpt:mistralai/mistral-large",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "mistralai/mistral-large",
-      "name": "Mistral Large 2411",
-      "creator": "Mistral AI",
-      "description": "Upgrade to Mistral's flagship model. It is fluent in English, French, Spanish, German, and Italian, with high grammatical accuracy, with a long context window.",
-      "releaseDate": null,
-      "contextSize": 128000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8539741219963028,
-        "cached": 0.18484288354898337,
-        "output": 5.546210720887246,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.006,
-          "cached": 0.2,
-          "output": 6.001
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "nano-gpt:mistralai/mistral-large-4",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -83489,37 +83117,6 @@
           "input": 0.68,
           "cached": 0.06999999999999999,
           "output": 2.09
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:mistralai/mistral-medium-3",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "mistralai/mistral-medium-3",
-      "name": "Mistral Medium 3",
-      "creator": "Mistral AI",
-      "description": "Mistral Medium 3 delivers frontier performance while being an order of magnitude less expensive. For instance, the model performs at or above 90% of Claude Sonnet 3.7 on benchmarks across the board at a significantly lower cost. On performance, Mistral Medium 3 also surpasses leading open models such as Llama 4 Maverick and enterprise models such as Cohere Command A. On pricing, the model beats cost leaders such as DeepSeek v3, both in API and self-deployed systems.",
-      "releaseDate": null,
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.4066543438077634,
-        "cached": 0.040665434380776334,
-        "output": 2.033271719038817,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.44,
-          "cached": 0.044,
-          "output": 2.2
         }
       },
       "pricingTiers": [],
@@ -83613,37 +83210,6 @@
           "input": 0.1003,
           "cached": 0.05015,
           "output": 0.1207
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:mistralai/mistral-saba",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "mistralai/mistral-saba",
-      "name": "Mistral Saba",
-      "creator": "Mistral AI",
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional datasets, it supports multiple Indian-origin languages\u2014including Tamil and Malayalam\u2014alongside Arabic. This makes it a versatile option for a range of regional and multilingual applications. ",
-      "releaseDate": null,
-      "contextSize": 32768,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.18382624768946393,
-        "cached": 0.09191312384473198,
-        "output": 0.5499075785582255,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.1989,
-          "cached": 0.09945000000000001,
-          "output": 0.595
         }
       },
       "pricingTiers": [],
@@ -83805,37 +83371,6 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "nano-gpt:mistralai/mixtral-8x22b-instruct-v0.1",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "mistralai/mixtral-8x22b-instruct-v0.1",
-      "name": "Mixtral 8x22B",
-      "creator": "Mistral AI",
-      "description": "Mixtral 8x22B is a powerful sparse Mixture of Experts (MoE) model with 141B total parameters and 39B active per token. Features a 64K context window, exceptional math performance, and cost-efficient inference. Supports English, French, German, Spanish, and Italian. Apache 2.0 licensed.",
-      "releaseDate": null,
-      "contextSize": 65536,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8484288354898335,
-        "cached": 0.18484288354898337,
-        "output": 5.545286506469501,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.2,
-          "output": 6.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "nano-gpt:mlabonne/NeuralDaredevil-8B-abliterated",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -83861,68 +83396,6 @@
           "input": 0.44,
           "cached": 0.22,
           "output": 0.44
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:moondream/moondream3-preview",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "moondream/moondream3-preview",
-      "name": "Moondream 3 Preview",
-      "creator": "moondream",
-      "description": "Moondream 3 Preview is the original 9B mixture-of-experts vision-language checkpoint with 2B active parameters, for visual question answering, captioning, OCR, and visual reasoning. It accepts text or one image with optional reasoning, a 32,000-token context, and up to 4,096 output tokens.",
-      "releaseDate": null,
-      "contextSize": 32000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.277264325323475,
-        "cached": 0.1386321626617375,
-        "output": 2.310536044362292,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.3,
-          "cached": 0.15,
-          "output": 2.5
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:moondream/moondream3.1-9b-a2b",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "moondream/moondream3.1-9b-a2b",
-      "name": "Moondream 3.1 9B A2B",
-      "creator": "moondream",
-      "description": "Moondream 3.1 is the successor to Moondream 3 Preview: a distinct 9B mixture-of-experts vision-language checkpoint with 2B active parameters, for visual question answering, captioning, OCR, and visual reasoning. It accepts text or one image with optional reasoning, a 32,000-token context, and up to 4,096 output tokens.",
-      "releaseDate": null,
-      "contextSize": 32000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.277264325323475,
-        "cached": 0.1386321626617375,
-        "output": 2.310536044362292,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.3,
-          "cached": 0.15,
-          "output": 2.5
         }
       },
       "pricingTiers": [],
@@ -84450,37 +83923,6 @@
           "input": 0.14,
           "cached": 0.028,
           "output": 0.28
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:nex-agi/nex-n2.6",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "nex-agi/nex-n2.6",
-      "name": "Nex N2.6",
-      "creator": "nex-agi",
-      "description": "Nex N2.6 is Nex AGI's agentic model for coding and long-running tasks that use tools. It accepts text and images, produces text, and supports tool calling and structured output within a 262,144-token context window. Reasoning is always enabled, with medium and high effort levels.",
-      "releaseDate": null,
-      "contextSize": 262144,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.1386321626617375,
-        "cached": 0.027726432532347505,
-        "output": 0.4621072088724584,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.15,
-          "cached": 0.030000000000000002,
-          "output": 0.5
         }
       },
       "pricingTiers": [],
@@ -85045,37 +84487,6 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "nano-gpt:openai/gpt-5",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "openai/gpt-5",
-      "name": "GPT 5",
-      "creator": "OpenAI",
-      "description": "GPT-5 is OpenAI's most advanced model, offering major improvements in reasoning, code quality, and user experience. It handles complex coding tasks with minimal prompting, provides clear explanations, and introduces enhanced agentic capabilities. Designed for logic and multi-step tasks.",
-      "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.155268022181146,
-        "cached": 0.1155268022181146,
-        "output": 9.242144177449168,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.25,
-          "cached": 0.125,
-          "output": 10.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "nano-gpt:openai/gpt-5-mini",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -85101,68 +84512,6 @@
           "input": 0.25,
           "cached": 0.025,
           "output": 2.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:openai/gpt-5-nano",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "openai/gpt-5-nano",
-      "name": "GPT 5 Nano",
-      "creator": "OpenAI",
-      "description": "Optimized for speed and ideal for applications requiring low latency. The fastest and most efficient GPT-5 variant.",
-      "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.04621072088724584,
-        "cached": 0.004621072088724584,
-        "output": 0.36968576709796674,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.05,
-          "cached": 0.005,
-          "output": 0.4
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:openai/gpt-5-pro",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "openai/gpt-5-pro",
-      "name": "GPT 5 Pro",
-      "creator": "OpenAI",
-      "description": "The highest performing version of the flagship model GPT 5 by OpenAI.",
-      "releaseDate": null,
-      "contextSize": 400000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 13.863216266173751,
-        "cached": 1.3863216266173752,
-        "output": 110.90573012939001,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 15.0,
-          "cached": 1.5,
-          "output": 120.0
         }
       },
       "pricingTiers": [],
@@ -86161,6 +85510,37 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "nano-gpt:openai/gpt-6.3-astra",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "openai/gpt-6.3-astra",
+      "name": "GPT 6.3 Astra",
+      "creator": "OpenAI",
+      "description": "GPT-6.3 Astra is OpenAI\u2019s flagship reasoning model for complex coding, visual design, research, and professional work. It accepts text, images, and PDFs and supports tool calling, structured outputs, and reasoning from low through max across a 1.05M-token context window.",
+      "releaseDate": null,
+      "contextSize": 922000,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 7.393715341959334,
+        "cached": 0.36968576709796674,
+        "output": 36.96857670979667,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 8.0,
+          "cached": 0.4,
+          "output": 40.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "nano-gpt:openai/gpt-astra-latest",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -86465,37 +85845,6 @@
           "input": 15.0,
           "cached": 7.5,
           "output": 60.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:openai/o3",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "openai/o3",
-      "name": "OpenAI o3",
-      "creator": "OpenAI",
-      "description": "OpenAI o3 is a reasoning model for complex analytical, coding, mathematical, and scientific tasks.",
-      "releaseDate": null,
-      "contextSize": 200000,
-      "capabilities": {
-        "reasoning": true,
-        "tools": false,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.8484288354898335,
-        "cached": 0.4621072088724584,
-        "output": 7.393715341959334,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 2.0,
-          "cached": 0.5,
-          "output": 8.0
         }
       },
       "pricingTiers": [],
@@ -87736,37 +87085,6 @@
           "input": 0.09495,
           "cached": 0.047475,
           "output": 0.58025
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:qwen/qwen3-235b-a22b-thinking-2507",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "qwen/qwen3-235b-a22b-thinking-2507",
-      "name": "Qwen 3 235b A22B 2507 Thinking",
-      "creator": "Alibaba",
-      "description": "The thinking version of Qwen 3 235b A22B 2507, with enhanced reasoning capabilities and step-by-step problem solving.",
-      "releaseDate": null,
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.277264325323475,
-        "cached": 0.1386321626617375,
-        "output": 0.4621072088724584,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.3,
-          "cached": 0.15,
-          "output": 0.5
         }
       },
       "pricingTiers": [],
@@ -94686,6 +94004,37 @@
       "priceNote": "USD price published in NEAR AI's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "nearai:openai/gpt-6.3-astra",
+      "seller": "nearai",
+      "sellerName": "NEAR AI",
+      "modelId": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "creator": "OpenAI",
+      "description": "OpenAI's flagship model for your hardest projects, with a 1.05M-token context window.",
+      "releaseDate": null,
+      "contextSize": 1050000,
+      "capabilities": {
+        "reasoning": false,
+        "tools": false,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 7.393715341959334,
+        "cached": 0.36968576709796674,
+        "output": 36.96857670979667,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 8.0,
+          "cached": 0.4,
+          "output": 40.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in NEAR AI's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "nearai:openai/privacy-filter",
       "seller": "nearai",
       "sellerName": "NEAR AI",
@@ -97308,13 +96657,13 @@
       "rates": {
         "input": 1.8484288354898335,
         "cached": 0.18484288354898337,
-        "output": 10.166358595194085,
+        "output": 9.242144177449168,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 2.0,
           "cached": 0.2,
-          "output": 11.0
+          "output": 10.0
         }
       },
       "pricingTiers": [],
@@ -98121,6 +97470,37 @@
           "input": 2.0,
           "cached": 0.1,
           "output": 10.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in OfoxAI's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "ofox:openai/gpt-6.3-astra",
+      "seller": "ofox",
+      "sellerName": "OfoxAI",
+      "modelId": "openai/gpt-6.3-astra",
+      "name": "OpenAI: GPT-6.3 Astra",
+      "creator": "OpenAI",
+      "description": "GPT-6.3 Astra accepts text and image inputs and produces text output. It supports structured outputs and prompt caching. Function calling and web search are available through the Responses API.",
+      "releaseDate": null,
+      "contextSize": 1050000,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 7.393715341959334,
+        "cached": 0.36968576709796674,
+        "output": 36.96857670979667,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 8.0,
+          "cached": 0.4,
+          "output": 40.0
         }
       },
       "pricingTiers": [],
@@ -102451,37 +101831,6 @@
       "priceNote": "USD price published in models.dev's OpenCode Zen catalog (models.dev api.json) and converted with the listed ECB rate."
     },
     {
-      "key": "opencode:seaglass-alpha-free",
-      "seller": "opencode",
-      "sellerName": "OpenCode Zen",
-      "modelId": "seaglass-alpha-free",
-      "name": "Seaglass Alpha Free",
-      "creator": "OpenCode",
-      "description": "Stealth reasoning model, free for a limited time",
-      "releaseDate": "2026-11-26",
-      "contextSize": 1048576,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.0,
-        "cached": 0.0,
-        "output": 0.0,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.0,
-          "cached": 0.0,
-          "output": 0.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in models.dev's OpenCode Zen catalog (models.dev api.json) and converted with the listed ECB rate."
-    },
-    {
       "key": "opencode:subq-savant-1.4-free",
       "seller": "opencode",
       "sellerName": "OpenCode Zen",
@@ -102746,15 +102095,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.7070240295748613,
-        "cached": 0.023685304990757855,
-        "output": 2.2042513863216264,
+        "input": 0.5891866913123844,
+        "cached": 0.01973775415896488,
+        "output": 1.8368761552680222,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.765,
-          "cached": 0.0256275,
-          "output": 2.385
+          "input": 0.6375,
+          "cached": 0.02135625,
+          "output": 1.9875
         }
       },
       "pricingTiers": [],
@@ -104668,15 +104017,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.4546487985212569,
-        "cached": 0.21256931608133087,
-        "output": 1.4659889094269871,
+        "input": 0.822550831792976,
+        "cached": 0.18484288354898337,
+        "output": 1.392698706099815,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.49193,
-          "cached": 0.23,
-          "output": 1.5862
+          "input": 0.89,
+          "cached": 0.2,
+          "output": 1.5069
         }
       },
       "pricingTiers": [],
@@ -104730,15 +104079,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.04621072088724584,
-        "cached": 0.0166358595194085,
-        "output": 0.44362292051756,
+        "input": 0.1386321626617375,
+        "cached": 0.018484288354898334,
+        "output": 0.18484288354898337,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.05,
-          "cached": 0.018,
-          "output": 0.48
+          "input": 0.15,
+          "cached": 0.02,
+          "output": 0.2
         }
       },
       "pricingTiers": [],
@@ -104761,15 +104110,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.041589648798521256,
-        "cached": 0.002310536044362292,
-        "output": 0.2310536044362292,
+        "input": 0.1386321626617375,
+        "cached": 0.0027726432532347504,
+        "output": 0.55452865064695,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.045,
-          "cached": 0.0025,
-          "output": 0.25
+          "input": 0.15,
+          "cached": 0.003,
+          "output": 0.6
         }
       },
       "pricingTiers": [],
@@ -108450,15 +107799,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.17744916820702403,
-        "cached": 0.16820702402957485,
-        "output": 14.695009242144177,
+        "input": 1.3863216266173752,
+        "cached": 0.1386321626617375,
+        "output": 6.9316081330868755,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.192,
-          "cached": 0.182,
-          "output": 15.9
+          "input": 1.5,
+          "cached": 0.15,
+          "output": 7.5
         }
       },
       "pricingTiers": [],
@@ -113100,15 +112449,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.10720887245841035,
-        "cached": 0.09704251386321626,
-        "output": 0.8059149722735675,
+        "input": 0.11090573012939,
+        "cached": 0.099815157116451,
+        "output": 0.8317929759704251,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.116,
-          "cached": 0.105,
-          "output": 0.872
+          "input": 0.12,
+          "cached": 0.108,
+          "output": 0.9
         }
       },
       "pricingTiers": [],
@@ -113348,15 +112697,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.03696857670979667,
-        "cached": 0.0166358595194085,
-        "output": 1.2476894639556377,
+        "input": 0.055452865064695,
+        "cached": 0.05452865064695009,
+        "output": 1.8114602587800368,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.04,
-          "cached": 0.018,
-          "output": 1.35
+          "input": 0.06,
+          "cached": 0.059,
+          "output": 1.96
         }
       },
       "pricingTiers": [],
@@ -113441,15 +112790,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.10443622920517559,
-        "cached": 0.012939001848428834,
-        "output": 0.3530499075785582,
+        "input": 0.1386321626617375,
+        "cached": 0.014787430683918669,
+        "output": 0.43438077634011085,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.113,
-          "cached": 0.014,
-          "output": 0.382
+          "input": 0.15,
+          "cached": 0.016,
+          "output": 0.47
         }
       },
       "pricingTiers": [],
@@ -113627,15 +112976,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.036044362292051754,
-        "cached": 0.0027033271719038815,
-        "output": 0.26802218114602583,
+        "input": 0.026802218114602587,
+        "cached": 0.0013401109057301292,
+        "output": 0.1617375231053604,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.039,
-          "cached": 0.002925,
-          "output": 0.29
+          "input": 0.029,
+          "cached": 0.00145,
+          "output": 0.175
         }
       },
       "pricingTiers": [],
@@ -114495,15 +113844,15 @@
         "audio": true
       },
       "rates": {
-        "input": 1.155268022181146,
-        "cached": 0.1963955637707948,
-        "output": 4.6788354898336415,
+        "input": 1.1090573012939,
+        "cached": 0.24953789279112754,
+        "output": 4.621072088724584,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 1.25,
-          "cached": 0.2125,
-          "output": 5.0625
+          "input": 1.2,
+          "cached": 0.27,
+          "output": 5.0
         }
       },
       "pricingTiers": [],
@@ -115642,15 +114991,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09704251386321626,
+        "input": 0.06839186691312384,
         "cached": 0.018484288354898334,
-        "output": 0.3142329020332717,
+        "output": 0.22181146025878,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.105,
+          "input": 0.074,
           "cached": 0.02,
-          "output": 0.34
+          "output": 0.24
         }
       },
       "pricingTiers": [],
@@ -123401,6 +122750,37 @@
           "input": 2.2,
           "cached": 0.11,
           "output": 11.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Requesty's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "requesty:bedrock/gpt-6.3-astra@us-west-2",
+      "seller": "requesty",
+      "sellerName": "Requesty",
+      "modelId": "bedrock/gpt-6.3-astra@us-west-2",
+      "name": "gpt-6.3-astra",
+      "creator": "OpenAI",
+      "description": "GPT-6.3 Astra is OpenAI's flagship reasoning model for complex coding, visual design, and research.",
+      "releaseDate": null,
+      "contextSize": 1050000,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 8.133086876155268,
+        "cached": 0.4066543438077634,
+        "output": 40.66543438077634,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 8.8,
+          "cached": 0.44,
+          "output": 44.0
         }
       },
       "pricingTiers": [],

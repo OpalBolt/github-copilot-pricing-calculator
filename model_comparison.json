@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-11",
+  "fetchDate": "2026-12-12",
   "summary": [
     {
       "model": "GPT-5.3-Codex",
@@ -70,6 +70,13 @@
       "excelsAt": "Advanced, efficient reasoning for complex coding tasks",
       "furtherReadingText": "GPT-6.2 Astra model card",
       "furtherReadingUrl": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "taskArea": "Agentic coding, long-running tasks, and terminal work",
+      "excelsAt": "Terminal tasks at the same level as or better than GPT-6.2 Astra",
+      "furtherReadingText": "",
+      "furtherReadingUrl": ""
     },
     {
       "model": "Claude Fable 5",
