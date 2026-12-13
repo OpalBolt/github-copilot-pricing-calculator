@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:29:39.455400+00:00",
+  "generatedAt": "2026-12-13T20:50:57.282899+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-28",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-11-29",
     "observationDate": "2026-12-11",
     "usdPerEur": 1.082
   },
@@ -15,7 +15,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "id": "cortecs",
       "nativeCurrency": "EUR",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -24,7 +24,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "id": "eurouter",
       "nativeCurrency": "mixed",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -33,7 +33,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "id": "openrouter",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "source": "https://opencode.ai/zen/v1/models",
       "id": "opencode",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -51,7 +51,7 @@
       "source": "https://api.deepinfra.com/v1/models",
       "nativeCurrency": "USD",
       "id": "deepinfra",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -60,7 +60,7 @@
       "source": "https://api.novita.ai/v3/openai/models",
       "nativeCurrency": "USD",
       "id": "novita",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -69,7 +69,7 @@
       "source": "https://router.requesty.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "requesty",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "source": "https://ai-gateway.vercel.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "vercel-gateway",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -87,7 +87,7 @@
       "source": "https://api.kilo.ai/api/gateway/models",
       "nativeCurrency": "USD",
       "id": "kilo",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -96,7 +96,7 @@
       "source": "https://nano-gpt.com/api/v1/models?detailed=true",
       "nativeCurrency": "USD",
       "id": "nano-gpt",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -105,7 +105,7 @@
       "source": "https://llm.chutes.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "chutes",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -114,7 +114,7 @@
       "source": "https://api.llmgateway.io/v1/models",
       "nativeCurrency": "USD",
       "id": "llmgateway",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -123,7 +123,7 @@
       "source": "https://api.aiand.com/v1/models",
       "nativeCurrency": "USD",
       "id": "aiand",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -132,7 +132,7 @@
       "source": "https://api.aimlapi.com/v1/models?include=pricing,modalities",
       "nativeCurrency": "USD",
       "id": "aimlapi",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -141,7 +141,7 @@
       "source": "https://api.ambient.xyz/v1/models",
       "nativeCurrency": "USD",
       "id": "ambient",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "source": "https://www.crossmodel.ai/api/models",
       "nativeCurrency": "USD",
       "id": "crossmodel",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -159,7 +159,7 @@
       "source": "https://api.edenai.run/v3/models",
       "nativeCurrency": "USD",
       "id": "edenai",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -168,7 +168,7 @@
       "source": "https://api.empiriolabs.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "empiriolabs",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -177,7 +177,7 @@
       "source": "https://api.engy.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "engy",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -186,7 +186,7 @@
       "source": "https://api.friendli.ai/serverless/v1/models",
       "nativeCurrency": "USD",
       "id": "friendli",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -195,7 +195,7 @@
       "source": "https://hyper.charm.land/v1/models",
       "nativeCurrency": "USD",
       "id": "hyper",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -204,7 +204,7 @@
       "source": "https://api.inceptron.io/v1/models",
       "nativeCurrency": "USD",
       "id": "inceptron",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -213,7 +213,7 @@
       "source": "https://cloud-api.near.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "nearai",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "source": "https://api.ofox.ai/v2/models/catalog?include=provider_price&limit=500",
       "nativeCurrency": "USD",
       "id": "ofox",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -231,7 +231,7 @@
       "source": "https://api.fastino.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "pioneer",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -240,7 +240,7 @@
       "source": "https://api.pinference.ai/api/v1/models",
       "nativeCurrency": "USD",
       "id": "prime",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -249,7 +249,7 @@
       "source": "https://inference.tinfoil.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "tinfoil",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -258,7 +258,7 @@
       "source": "https://api.venice.ai/api/v1/models?type=text",
       "nativeCurrency": "USD",
       "id": "venice",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -267,7 +267,7 @@
       "sellerKind": "first-party",
       "id": "deepseek-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -276,7 +276,7 @@
       "sellerKind": "first-party",
       "id": "zai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -285,7 +285,7 @@
       "sellerKind": "first-party",
       "id": "claude-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "sellerKind": "first-party",
       "id": "openai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -303,7 +303,7 @@
       "source": "https://docs.x.ai/developers/pricing.md",
       "nativeCurrency": "USD",
       "id": "xai",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     },
     {
@@ -312,7 +312,7 @@
       "source": "https://dev.meta.ai/docs/pricing-rate-limits.md",
       "nativeCurrency": "USD",
       "id": "meta",
-      "fetchedAt": "2026-12-12T21:29:39.455400+00:00",
+      "fetchedAt": "2026-12-13T20:50:57.282899+00:00",
       "stale": false
     }
   ],
@@ -24286,37 +24286,6 @@
       "priceNote": "Direct USD API price published by DeepSeek and converted with the listed ECB rate."
     },
     {
-      "key": "edenai:amazon-ergo-1.0",
-      "seller": "edenai",
-      "sellerName": "Eden AI",
-      "modelId": "amazon-ergo-1.0",
-      "name": "amazon-ergo-1.0",
-      "creator": "Amazon",
-      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
-      "releaseDate": null,
-      "contextSize": 1048568,
-      "capabilities": {
-        "reasoning": true,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.9242144177449167,
-        "cached": 0.0277264325323475,
-        "output": 2.7726432532347505,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.0,
-          "cached": 0.03,
-          "output": 3.0
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in Eden AI's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "edenai:apertus-v1.5-70b",
       "seller": "edenai",
       "sellerName": "Eden AI",
@@ -26709,8 +26678,8 @@
       "sellerName": "Eden AI",
       "modelId": "ergo",
       "name": "ergo",
-      "creator": "flexai",
-      "description": "",
+      "creator": "Amazon",
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters.",
       "releaseDate": null,
       "contextSize": 1048576,
       "capabilities": {
@@ -46993,15 +46962,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.1155268022181146,
-        "cached": 0.0277264325323475,
-        "output": 0.1386321626617375,
+        "input": 0.07393715341959334,
+        "cached": 0.011090573012939002,
+        "output": 0.24953789279112754,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.125,
-          "cached": 0.03,
-          "output": 0.15
+          "input": 0.08,
+          "cached": 0.012,
+          "output": 0.27
         }
       },
       "pricingTiers": [],
@@ -47707,14 +47676,14 @@
       },
       "rates": {
         "input": 0.09242144177449169,
-        "cached": 0.02310536044362292,
-        "output": 0.2310536044362292,
+        "cached": 0.016173752310536044,
+        "output": 0.3234750462107208,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.1,
-          "cached": 0.025,
-          "output": 0.25
+          "cached": 0.0175,
+          "output": 0.35
         }
       },
       "pricingTiers": [],
@@ -48667,19 +48636,19 @@
         "audio": false
       },
       "rates": {
-        "input": 0.9242144177449167,
-        "cached": 0.09242144177449169,
-        "output": 4.621072088724584,
+        "input": 1.7005,
+        "cached": 0.171,
+        "output": 8.5025,
         "cachedFallback": false,
-        "nativeCurrency": "USD",
+        "nativeCurrency": "EUR",
         "native": {
-          "input": 1.0,
-          "cached": 0.1,
-          "output": 5.0
+          "input": 1.7005,
+          "cached": 0.171,
+          "output": 8.5025
         }
       },
       "pricingTiers": [],
-      "priceNote": "USD price published in EUrouter's catalog and converted with the listed ECB rate."
+      "priceNote": "EUR price published in EUrouter's catalog."
     },
     {
       "key": "eurouter:lightonocr-2-1b",
@@ -51365,14 +51334,14 @@
       },
       "rates": {
         "input": 0.7393715341959335,
-        "cached": 0.08345656192236599,
-        "output": 2.282809611829945,
+        "cached": 0.08558225508317929,
+        "output": 2.342883548983364,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.8,
-          "cached": 0.0903,
-          "output": 2.47
+          "cached": 0.0926,
+          "output": 2.535
         }
       },
       "pricingTiers": [],
@@ -51396,13 +51365,13 @@
       },
       "rates": {
         "input": 0.11090573012939,
-        "cached": 0.03696857670979667,
+        "cached": 0.03234750462107209,
         "output": 0.4621072088724584,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.12,
-          "cached": 0.04,
+          "cached": 0.035,
           "output": 0.5
         }
       },
@@ -53441,15 +53410,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.1386321626617375,
-        "cached": 0.018484288354898334,
-        "output": 0.18484288354898337,
+        "input": 0.12939001848428835,
+        "cached": 0.00388170055452865,
+        "output": 0.38817005545286504,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.15,
-          "cached": 0.02,
-          "output": 0.2
+          "input": 0.14,
+          "cached": 0.0042,
+          "output": 0.42
         }
       },
       "pricingTiers": [],
@@ -55921,15 +55890,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2310536044362292,
-        "cached": 0.0277264325323475,
-        "output": 1.0166358595194085,
+        "input": 0.12014787430683918,
+        "cached": 0.018484288354898334,
+        "output": 0.8317929759704251,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.25,
-          "cached": 0.03,
-          "output": 1.1
+          "input": 0.13,
+          "cached": 0.02,
+          "output": 0.9
         }
       },
       "pricingTiers": [],
@@ -56324,15 +56293,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.04621072088724584,
-        "cached": 0.04621072088724584,
-        "output": 0.07393715341959334,
+        "input": 0.1386321626617375,
+        "cached": 0.01386321626617375,
+        "output": 0.55452865064695,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.05,
-          "cached": 0.05,
-          "output": 0.08
+          "input": 0.15,
+          "cached": 0.015,
+          "output": 0.6
         }
       },
       "pricingTiers": [],
@@ -57565,14 +57534,14 @@
       },
       "rates": {
         "input": 0.018484288354898334,
-        "cached": 0.009242144177449167,
-        "output": 0.08872458410351201,
+        "cached": 0.004621072088724584,
+        "output": 0.08317929759704251,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.02,
-          "cached": 0.01,
-          "output": 0.096
+          "cached": 0.005,
+          "output": 0.09
         }
       },
       "pricingTiers": [],
@@ -61408,15 +61377,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.033271719038817,
-        "cached": 0.030499075785582256,
-        "output": 0.04898336414048059,
+        "input": 0.03927911275415896,
+        "cached": 0.035351201478743065,
+        "output": 0.0577634011090573,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.036,
-          "cached": 0.033,
-          "output": 0.053
+          "input": 0.0425,
+          "cached": 0.03825,
+          "output": 0.0625
         }
       },
       "pricingTiers": [],
@@ -64229,15 +64198,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.36968576709796674,
-        "cached": 0.07393715341959334,
-        "output": 1.6173752310536043,
+        "input": 0.55452865064695,
+        "cached": 0.10166358595194085,
+        "output": 2.033271719038817,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.4,
-          "cached": 0.08,
-          "output": 1.75
+          "input": 0.6,
+          "cached": 0.11,
+          "output": 2.2
         }
       },
       "pricingTiers": [],
@@ -77611,7 +77580,7 @@
       "modelId": "creekside/qwen4-35b-a3b-uncensored",
       "name": "Qwen4 35B A3B Heretic (Creekside)",
       "creator": "Alibaba",
-      "description": "Catonooka\u2019s Qwen4 35B A3B Heretic Abliterated checkpoint, hosted in FP8 by Creekside with zero data retention. A separate model from Kitani, Phala and Heabsy uncensored builds. Supports text input, tool calling and toggleable reasoning, with a 1,048,576-token context and up to 65,536 output tokens.",
+      "description": "Catonooka\u2019s Qwen4 35B A3B Heretic Abliterated checkpoint, hosted in NVFP4 by Creekside with zero data retention. A separate model from Kitani, Phala and Heabsy uncensored builds. Supports text input, tool calling and toggleable reasoning, with a 1,048,576-token context and up to 65,536 output tokens.",
       "releaseDate": null,
       "contextSize": 1048576,
       "capabilities": {
@@ -78820,9 +78789,9 @@
       "modelId": "doubao-seed-2-0-code-preview-260215",
       "name": "Doubao Seed 2.0 Code Preview",
       "creator": "doubao",
-      "description": "Code-focused preview model in the Doubao Seed 2.0 family. Supports a 256k context window and up to 128k output tokens. \u26a0\ufe0f Note: This model routes through ByteDance, a Chinese entity - privacy and logging guarantees may be limited.",
+      "description": "Code-focused preview model in the Doubao Seed 2.0 family. Supports up to 128k input tokens and 32k output tokens. \u26a0\ufe0f Note: This model routes through ByteDance, a Chinese entity - privacy and logging guarantees may be limited.",
       "releaseDate": null,
-      "contextSize": 256000,
+      "contextSize": 128000,
       "capabilities": {
         "reasoning": false,
         "tools": false,
@@ -88742,7 +88711,7 @@
       "creator": "Alibaba",
       "description": "Qwen3.8 Max is Qwen's 2.4T-parameter flagship model for coding, knowledge work, full-stack development, data analysis, and long-running agent workflows in non-thinking mode. It supports text, image and PDF input, tool calling, structured output, and a near-million-token context window.",
       "releaseDate": null,
-      "contextSize": 991000,
+      "contextSize": 1000000,
       "capabilities": {
         "reasoning": false,
         "tools": true,
@@ -88835,7 +88804,7 @@
       "creator": "Alibaba",
       "description": "Qwen3.8 Max Thinking enables generation-time reasoning for deeper coding, knowledge work, data analysis, and long-running agent workflows. It supports text, image, video, PDF input, tool calling, structured output, and a near-million-token context window.",
       "releaseDate": null,
-      "contextSize": 991000,
+      "contextSize": 1000000,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -89720,37 +89689,6 @@
           "input": 0.3,
           "cached": 0.15,
           "output": 0.3
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "nano-gpt:speakleash/bielik-11b-v3.0-instruct",
-      "seller": "nano-gpt",
-      "sellerName": "nano-gpt",
-      "modelId": "speakleash/bielik-11b-v3.0-instruct",
-      "name": "Bielik 11B v3.0",
-      "creator": "speakleash",
-      "description": "SpeakLeash\u2019s Polish-focused multilingual model for conversation, writing and text analysis across European languages. Supports tool calling with a 32K context window.",
-      "releaseDate": null,
-      "contextSize": 32768,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.44362292051756,
-        "cached": 0.22181146025878004,
-        "output": 0.44362292051756,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.48,
-          "cached": 0.24000000000000002,
-          "output": 0.48
         }
       },
       "pricingTiers": [],
@@ -104079,15 +104017,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.1386321626617375,
-        "cached": 0.018484288354898334,
-        "output": 0.18484288354898337,
+        "input": 0.12939001848428835,
+        "cached": 0.00388170055452865,
+        "output": 0.38817005545286504,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.15,
-          "cached": 0.02,
-          "output": 0.2
+          "input": 0.14,
+          "cached": 0.0042,
+          "output": 0.42
         }
       },
       "pricingTiers": [],
@@ -106621,15 +106559,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.277264325323475,
-        "cached": 0.03696857670979667,
-        "output": 1.1090573012939,
+        "input": 0.12014787430683918,
+        "cached": 0.018484288354898334,
+        "output": 0.8317929759704251,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.3,
-          "cached": 0.04,
-          "output": 1.2
+          "input": 0.13,
+          "cached": 0.02,
+          "output": 0.9
         }
       },
       "pricingTiers": [],
@@ -108264,15 +108202,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.04621072088724584,
-        "cached": 0.009242144177449167,
-        "output": 0.14787430683918668,
+        "input": 0.018484288354898334,
+        "cached": 0.004621072088724584,
+        "output": 0.08317929759704251,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.05,
-          "cached": 0.01,
-          "output": 0.16
+          "input": 0.02,
+          "cached": 0.005,
+          "output": 0.09
         }
       },
       "pricingTiers": [],
@@ -109814,15 +109752,15 @@
         "audio": false
       },
       "rates": {
-        "input": 4.621072088724584,
-        "cached": 0.4621072088724584,
-        "output": 27.726432532347502,
+        "input": 5.0831792975970425,
+        "cached": 0.5083179297597042,
+        "output": 30.499075785582253,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 5.0,
-          "cached": 0.5,
-          "output": 30.0
+          "input": 5.5,
+          "cached": 0.55,
+          "output": 33.0
         }
       },
       "pricingTiers": [],
@@ -112015,15 +111953,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.19408502772643252,
-        "cached": 0.09242144177449169,
-        "output": 1.7560073937153418,
+        "input": 0.18484288354898337,
+        "cached": 0.10166358595194085,
+        "output": 0.8133086876155268,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.21,
-          "cached": 0.1,
-          "output": 1.9
+          "input": 0.2,
+          "cached": 0.11,
+          "output": 0.88
         }
       },
       "pricingTiers": [],
@@ -112232,15 +112170,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.41589648798521256,
-        "cached": 0.2033271719038817,
-        "output": 2.7726432532347505,
+        "input": 0.55452865064695,
+        "cached": 0.11090573012939,
+        "output": 3.3271719038817005,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.45,
-          "cached": 0.22,
-          "output": 3.0
+          "input": 0.6,
+          "cached": 0.12,
+          "output": 3.6
         }
       },
       "pricingTiers": [],
@@ -112263,15 +112201,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.07855822550831792,
-        "cached": 0.07070240295748613,
-        "output": 0.1155268022181146,
+        "input": 0.07578558225508318,
+        "cached": 0.06839186691312384,
+        "output": 0.11090573012939,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.085,
-          "cached": 0.0765,
-          "output": 0.125
+          "input": 0.082,
+          "cached": 0.074,
+          "output": 0.12
         }
       },
       "pricingTiers": [],
@@ -112697,15 +112635,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.055452865064695,
-        "cached": 0.05452865064695009,
-        "output": 1.8114602587800368,
+        "input": 0.03696857670979667,
+        "cached": 0.0166358595194085,
+        "output": 1.2476894639556377,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.06,
-          "cached": 0.059,
-          "output": 1.96
+          "input": 0.04,
+          "cached": 0.018,
+          "output": 1.35
         }
       },
       "pricingTiers": [],
@@ -114743,15 +114681,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.36968576709796674,
-        "cached": 0.07393715341959334,
-        "output": 1.6173752310536043,
+        "input": 0.55452865064695,
+        "cached": 0.10166358595194085,
+        "output": 2.033271719038817,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.4,
-          "cached": 0.08,
-          "output": 1.75
+          "input": 0.6,
+          "cached": 0.11,
+          "output": 2.2
         }
       },
       "pricingTiers": [],
@@ -114929,15 +114867,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.006469500924214417,
-        "cached": 0.005545286506469501,
-        "output": 5.360443622920517,
+        "input": 0.5730129390018484,
+        "cached": 0.12939001848428835,
+        "output": 2.2365988909426986,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.007,
-          "cached": 0.006,
-          "output": 5.8
+          "input": 0.62,
+          "cached": 0.14,
+          "output": 2.42
         }
       },
       "pricingTiers": [],
@@ -115704,15 +115642,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2220887245841035,
-        "cached": 0.18484288354898337,
-        "output": 7.534473197781885,
+        "input": 0.23382624768946395,
+        "cached": 0.16635859519408502,
+        "output": 7.4861367837338255,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.2403,
-          "cached": 0.2,
-          "output": 8.1523
+          "input": 0.253,
+          "cached": 0.18,
+          "output": 8.1
         }
       },
       "pricingTiers": [],
@@ -115954,13 +115892,13 @@
       "rates": {
         "input": 0.03290203327171903,
         "cached": 0.0277264325323475,
-        "output": 0.07245841035120147,
+        "output": 0.07532347504621072,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.0356,
           "cached": 0.03,
-          "output": 0.0784
+          "output": 0.0815
         }
       },
       "pricingTiers": [],
