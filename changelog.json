@@ -119,6 +119,13 @@
       "changes": [
         "+ OpenCode Go \u00b7 Muse Ember 1.1 Free (input free \u00b7 cached free \u00b7 output free)"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "changes": [
+        "\u2212 OpenCode Go \u00b7 DeepSeek V4.1 Flash 1017",
+        "+ OpenCode Go \u00b7 DeepSeek V4.1 Flash 1214 (input $0.15 \u00b7 cached $0.003 \u00b7 output $0.6)"
+      ]
     }
   ],
   "router": [
@@ -1146,6 +1153,53 @@
         "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 Flash \u2014 eu cached $0.04\u2192$0.035",
         "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi Pro Latest \u2014 input $0.2403\u2192$0.253 \u00b7 cached $0.2\u2192$0.18 \u00b7 output $8.152\u2192$8.1",
         "\u2192 OpenRouter \u00b7 Z.ai: GLM Flash Latest \u2014 output $0.0784\u2192$0.0815"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "changes": [
+        "\u2212 Cortecs: deepseek-v3.2",
+        "\u2212 Cortecs: deepseek-v3:latest",
+        "+ Cortecs: deepseek-v4.1-flash-1214",
+        "+ Cortecs: ergo",
+        "+ Cortecs: ergo:latest",
+        "+ EUrouter: DeepSeek V4.1 Flash 1214",
+        "+ OpenRouter: DeepSeek: DeepSeek V4.1 Flash 1214",
+        "+ OpenRouter: Z.ai: GLM 5.3 (free)",
+        "+ OpenRouter: Z.ai: GLM Latest (free)",
+        "\u2192 Cortecs \u00b7 deepseek-v4-flash:latest \u2014 input $0.092\u2192$0.302 \u00b7 cached $0.005\u2192$0.06 \u00b7 output $0.55\u2192$1.21 \u00b7 eu input $0.092\u2192$0.302 \u00b7 eu cached $0.005\u2192$0.06 \u00b7 eu output $0.55\u2192$1.21",
+        "\u2192 Cortecs \u00b7 deepseek-v4.1-flash-1017 \u2014 input $0.092\u2192$0.182 \u00b7 output $0.55\u2192$0.547 \u00b7 eu input $0.092\u2192$0.182 \u00b7 eu output $0.55\u2192$0.547",
+        "\u2192 Cortecs \u00b7 glm-5.2 \u2014 input $1.167\u2192$1.331 \u00b7 cached $0.224\u2192$0.337 \u00b7 output $3.77\u2192$3.993 \u00b7 eu input $1.167\u2192$1.331 \u00b7 eu cached $0.224\u2192$0.337 \u00b7 eu output $3.77\u2192$3.993",
+        "\u2192 Cortecs \u00b7 kimi-k2.6 \u2014 input $0.426\u2192$0.914 \u00b7 cached $0.09\u2192$0.147 \u00b7 output $2.666\u2192$3.208 \u00b7 eu input $0.426\u2192$0.914 \u00b7 eu cached $0.09\u2192$0.147 \u00b7 eu output $2.666\u2192$3.208",
+        "\u2192 Cortecs \u00b7 kimi-k2.7-code \u2014 input $0.589\u2192$0.577 \u00b7 cached $0.162\u2192$0.137 \u00b7 output $2.962\u2192$3.208 \u00b7 eu input $0.589\u2192$0.577 \u00b7 eu cached $0.162\u2192$0.137 \u00b7 eu output $2.962\u2192$3.208",
+        "\u2192 Cortecs \u00b7 kimi-k2:latest \u2014 input $0.589\u2192$0.577 \u00b7 cached $0.162\u2192$0.137 \u00b7 output $2.962\u2192$3.208 \u00b7 eu input $0.589\u2192$0.577 \u00b7 eu cached $0.162\u2192$0.137 \u00b7 eu output $2.962\u2192$3.208",
+        "\u2192 EUrouter \u00b7 DeepSeek V4 Flash 0731 \u2014 input $0.08\u2192$0.125 \u00b7 cached $0.012\u2192$0.03 \u00b7 output $0.27\u2192$0.15 \u00b7 eu input $0.08\u2192$0.125 \u00b7 eu cached $0.012\u2192$0.03 \u00b7 eu output $0.27\u2192$0.15",
+        "\u2192 EUrouter \u00b7 GLM 5.3 Flash \u2014 cached $0.0175\u2192$0.025 \u00b7 output $0.35\u2192$0.25 \u00b7 eu cached $0.0175\u2192$0.025 \u00b7 eu output $0.35\u2192$0.25",
+        "\u2192 EUrouter \u00b7 Kimi K2.6 \u2014 input $0.66\u2192$0.9975 \u00b7 cached $0.22\u2192$0.16 \u00b7 output $3.75\u2192$3.5 \u00b7 eu input $0.66\u2192$0.9975 \u00b7 eu cached $0.22\u2192$0.16 \u00b7 eu output $3.75\u2192$3.5",
+        "\u2192 EUrouter \u00b7 Kimi K3.1 Pro \u2014 input $1.7\u2192$1 \u00b7 cached $0.171\u2192$0.1 \u00b7 output $8.502\u2192$5 \u00b7 eu input $1.7\u2192$1 \u00b7 eu cached $0.171\u2192$0.1 \u00b7 eu output $8.502\u2192$5",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Pro 0423 \u2014 input $0.89\u2192$0.7404 \u00b7 cached $0.2\u2192$0.29 \u00b7 output $1.507\u2192$1.578",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash \u2014 input $0.14\u2192$0.05 \u00b7 cached $0.0042\u2192$0.018 \u00b7 output $0.42\u2192$0.48",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash 1017 \u2014 input $0.15\u2192$0.036 \u00b7 cached $0.003\u2192$0.01 \u00b7 output $0.6\u2192$0.5 \u00b7 eu input $0.18\u2192$0.175",
+        "\u2192 OpenRouter \u00b7 Google: Gemma 4 26B A4B \u2014 input $0.0675\u2192$0.0765 \u00b7 cached $0.03375\u2192$0.03825 \u00b7 output $0.2025\u2192$0.2295",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K2.6 \u2014 eu output $4.2\u2192$3.5",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K3.1 Pro \u2014 input $0.253\u2192$0.21",
+        "\u2192 OpenRouter \u00b7 NVIDIA: Nemotron 3.5 Lightning \u2014 input $0.02\u2192$0.03 \u00b7 cached $0.005\u2192$0.006 \u00b7 output $0.09\u2192$0.15",
+        "\u2192 OpenRouter \u00b7 OpenAI: GPT-5.6 Sol \u2014 input $5.5\u2192$5 \u00b7 cached $0.55\u2192$0.5 \u00b7 output $33\u2192$30",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.5-9B \u2014 input $0.082\u2192$0.085 \u00b7 cached $0.074\u2192$0.0765 \u00b7 output $0.12\u2192$0.125",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.6 27B \u2014 input $0.249\u2192$0.32 \u00b7 cached $0.09462\u2192$0.32 \u00b7 output $2.43\u2192$3.2",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.7 Plus \u2014 input $0.2208\u2192$0.32 \u00b7 cached $0.0448\u2192$0.064 \u00b7 output $0.8808\u2192$1.28",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.8 27B \u2014 input $0.04\u2192$0.035 \u00b7 cached $0.018\u2192$0.0175 \u00b7 output $1.35\u2192$1.5",
+        "\u2192 OpenRouter \u00b7 Thinking Machines: Inkling 2 Mini \u2014 input $0.06\u2192$0.075 \u00b7 cached $0.012\u2192$0.015 \u00b7 output $0.24\u2192$0.3",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.1 \u2014 input $0.9394\u2192$1.4 \u00b7 cached $0.1745\u2192$0.26 \u00b7 output $2.952\u2192$4.4",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 \u2014 eu cached $0.0926\u2192$0.0974 \u00b7 eu output $2.535\u2192$2.665",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 Flash \u2014 input $0.074\u2192$0.042 \u00b7 cached $0.02\u2192$0.041 \u00b7 output $0.24\u2192$0.184 \u00b7 eu input $0.12\u2192$0.13 \u00b7 eu cached $0.035\u2192$0.03",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Flash Latest \u2014 input $0.026\u2192$0.1 \u00b7 cached $0.0013\u2192$0.002 \u00b7 output $0.26\u2192$0.4",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Pro Latest \u2014 input $0.5491\u2192$0.55 \u00b7 cached $0.01747\u2192$0.3 \u00b7 output $1.647\u2192$2",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Flash Latest \u2014 input $0.0458\u2192$0.06 \u00b7 cached $0.035\u2192$0.015 \u00b7 output $0.27\u2192$0.18",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi Latest \u2014 input $0.192\u2192$1.5 \u00b7 cached $0.182\u2192$0.15 \u00b7 output $15.9\u2192$7.5",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi Pro Latest \u2014 input $0.253\u2192$0.21",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM Flash Latest \u2014 input $0.0356\u2192$0.042 \u00b7 cached $0.03\u2192$0.041 \u00b7 output $0.0815\u2192$0.184",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM Latest \u2014 input $1.2\u2192$1.4 \u00b7 cached $0.22\u2192$0.26 \u00b7 output $4\u2192$4.4"
       ]
     }
   ],
@@ -3011,6 +3065,62 @@
         "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.2 \u2014 input $0.007\u2192$0.62 \u00b7 cached $0.006\u2192$0.14 \u00b7 output $5.8\u2192$2.42",
         "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi Pro Latest \u2014 input $0.2403\u2192$0.253 \u00b7 cached $0.2\u2192$0.18 \u00b7 output $8.152\u2192$8.1",
         "\u2192 OpenRouter \u00b7 Z.ai: GLM Flash Latest \u2014 output $0.0784\u2192$0.0815"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "changes": [
+        "\u2212 Cortecs: deepseek-v3.2",
+        "\u2212 Cortecs: deepseek-v3:latest",
+        "\u2212 LLM Gateway: Ling 3.0 Flash VL",
+        "\u2212 nano-gpt: EVA Llama 3.33 70B",
+        "\u2212 nano-gpt: Qwen3.5 27B Claude 4.6 Opus Reasoning Distilled Derestricted",
+        "\u2212 nano-gpt: Qwen3.5 27B Claude 4.6 Opus Reasoning Distilled Derestricted Lite",
+        "\u2212 nano-gpt: Llama 3.3 70B Cu Mai",
+        "\u2212 nano-gpt: Steelskull Electra R1 70b",
+        "\u2212 nano-gpt: Steelskull Nevoria 70b",
+        "\u2212 nano-gpt: DeepSeek V4.1 Flash 1017 TEE (Chutes)",
+        "\u2212 nano-gpt: Qwen2 72B Dracarys",
+        "\u2212 nano-gpt: Claude 4.1 Opus",
+        "\u2212 nano-gpt: Qwerky 72B",
+        "\u2212 nano-gpt: Clover 2",
+        "\u2212 nano-gpt: Clover 2 Thinking",
+        "\u2212 nano-gpt: MiniMax 01",
+        "\u2212 nano-gpt: Ornith 1.5 122B",
+        "\u2212 nano-gpt: Ornith 1.5 35B",
+        "\u2212 nano-gpt: Ornith 1.5 35B Thinking",
+        "\u2212 nano-gpt: Qwen Turbo",
+        "\u2212 nano-gpt: Grayline Qwen3 8B",
+        "\u2212 nano-gpt: MiMo V2.5",
+        "\u2212 nano-gpt: MiMo V2.5 Thinking",
+        "\u2212 Requesty: deepseek-v4-flash-0731",
+        "\u2212 Requesty: gpt-5-mini",
+        "\u2212 Requesty: gpt-5-mini",
+        "\u2212 Requesty: gpt-5-nano",
+        "\u2212 Requesty: gpt-5-pro",
+        "\u2212 Requesty: gpt-5",
+        "\u2212 Requesty: gpt-5",
+        "\u2212 Requesty: o3",
+        "\u2212 Requesty: o3-pro",
+        "\u2212 Requesty: o3",
+        "\u2212 Vercel AI Gateway: SubQ Snap 1.2",
+        "+ AI/ML API: DeepSeek V4.1 Flash 1214 Uncensored",
+        "+ AI/ML API: GLM 5.3 Flash Uncensored",
+        "+ AI/ML API: GLM 5.3 Uncensored",
+        "+ AI/ML API: Kimi K3.1 Pro Uncensored",
+        "+ AI/ML API: DeepSeek V4.1 Flash 1214",
+        "+ Chutes: deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+        "+ Cortecs: deepseek-v4.1-flash-1214",
+        "+ Cortecs: ergo",
+        "+ Cortecs: ergo:latest",
+        "+ Crossmodel: GPT-6.3 Astra",
+        "+ Eden AI: deepseek-v4.1-flash-1214",
+        "+ Eden AI: minimax-m4-highspeed",
+        "+ Empirio Labs: DeepSeek V4.1 Flash 1214",
+        "+ Empirio Labs: MiniMax M4 Highspeed",
+        "+ EUrouter: DeepSeek V4.1 Flash 1214",
+        "+ Kilo: DeepSeek: DeepSeek V4.1 Flash 1214 (new)",
+        "\u2026 and 86 more"
       ]
     }
   ]

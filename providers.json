@@ -159,8 +159,8 @@
       "monthly_usd": 10,
       "models": [
         {
-          "id": "deepseek-v4-1-flash-1017",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "id": "deepseek-v4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
           "input": 0.15,
           "input_cache": 0.003,
           "output": 0.6,
