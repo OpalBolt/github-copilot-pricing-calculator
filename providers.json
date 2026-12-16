@@ -436,6 +436,15 @@
           "output": 0,
           "monthly_limit_usd": null,
           "default_visible": false
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "input": 0.3,
+          "input_cache": 0.006,
+          "output": 1.2,
+          "monthly_limit_usd": 20.0,
+          "default_visible": false
         }
       ]
     }

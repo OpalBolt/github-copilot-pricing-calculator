@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-15",
+  "fetchDate": "2026-12-16",
   "models": [
     {
       "provider": "OpenAI",
@@ -375,18 +375,6 @@
     },
     {
       "provider": "Anthropic",
-      "Model": "Claude Fable 5",
-      "Release status": "GA",
-      "Category": "Powerful",
-      "Tier": "Default",
-      "Threshold (input tokens)": "Not applicable",
-      "Input": 10.0,
-      "Cached input": 1.0,
-      "Cache write": 12.5,
-      "Output": 50.0
-    },
-    {
-      "provider": "Anthropic",
       "Model": "Claude Fable 5.1",
       "Release status": "GA",
       "Category": "Powerful",
@@ -408,31 +396,6 @@
       "Cached input": 0.2,
       "Cache write": 10.0,
       "Output": 40.0
-    },
-    {
-      "provider": "Google",
-      "Model": "Gemini 3.8 Flash",
-      "_footnotes": [
-        "gemini-flash-promo"
-      ],
-      "Release status": "GA",
-      "Category": "Versatile",
-      "Tier": "Default",
-      "Threshold (input tokens)": "Not applicable",
-      "Input": 0.75,
-      "Cached input": 0.075,
-      "Output": 3.75
-    },
-    {
-      "provider": "Google",
-      "Model": "Gemini 4 Argon",
-      "Release status": "GA",
-      "Category": "Powerful",
-      "Tier": "Default",
-      "Threshold (input tokens)": "Not applicable",
-      "Input": 4.0,
-      "Cached input": 0.2,
-      "Output": 20.0
     },
     {
       "provider": "Google",
@@ -524,28 +487,6 @@
     },
     {
       "provider": "xAI",
-      "Model": "Grok 4.6",
-      "Release status": "GA",
-      "Category": "Versatile",
-      "Tier": "Default",
-      "Threshold (input tokens)": "\u2264 200K",
-      "Input": 2.0,
-      "Cached input": 0.5,
-      "Output": 6.0
-    },
-    {
-      "provider": "xAI",
-      "Model": "Grok 4.6",
-      "Release status": "GA",
-      "Category": "Versatile",
-      "Tier": "Long context",
-      "Threshold (input tokens)": "> 200K",
-      "Input": 4.0,
-      "Cached input": 1.0,
-      "Output": 12.0
-    },
-    {
-      "provider": "xAI",
       "Model": "Grok 4.7",
       "Release status": "GA",
       "Category": "Versatile",
@@ -576,6 +517,15 @@
       "Output": 15.0
     },
     {
+      "provider": "Moonshot AI",
+      "Model": "Kimi K3.1 Pro",
+      "Release status": "GA",
+      "Category": "Powerful",
+      "Input": 2.0,
+      "Cached input": 0.2,
+      "Output": 10.0
+    },
+    {
       "provider": "Image generation models",
       "Model": "GPT Image 2.5 Flare",
       "Release status": "Public preview",
@@ -587,7 +537,6 @@
     }
   ],
   "footnotes": {
-    "gemini-flash-promo": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.",
     "mai-code-2-promo": "MAI Code 2 is available at the promotional pricing of $0.50 per 1M input tokens, $0.025 per 1M cached input tokens, and $2.50 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $1.00 per 1M input tokens, $0.05 per 1M cached input tokens, and $5.00 per 1M output tokens.",
     "mai-code-2-flash-promo": "MAI Code 2 Flash is available at the promotional pricing of $0.05 per 1M input tokens, $0.005 per 1M cached input tokens, and $0.25 per 1M output tokens until May 17, 2027. Starting May 17, 2027, pricing is $0.10 per 1M input tokens, $0.01 per 1M cached input tokens, and $0.50 per 1M output tokens."
   }

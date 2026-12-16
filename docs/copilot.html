@@ -1610,7 +1610,39 @@
     
 <div class="changelog">
   
-  <p class="changelog-intro">Newest first · 9 recorded days of change. Entries appear automatically whenever the daily data fetch changes a price, model, or plan.</p>
+  <p class="changelog-intro">Newest first · 10 recorded days of change. Entries appear automatically whenever the daily data fetch changes a price, model, or plan.</p>
+  
+  <div class="changelog-entry">
+    <h3 class="changelog-date">2026-12-16</h3>
+    
+      
+      <h4 class="changelog-group-title cl-add-h">Added <span class="changelog-count">1</span></h4>
+      <ul class="changelog-list">
+        
+        <li>Kimi K3.1 Pro (in $2 · out $10)</li>
+        
+      </ul>
+      
+    
+      
+      <h4 class="changelog-group-title cl-remove-h">Removed <span class="changelog-count">4</span></h4>
+      <ul class="changelog-list">
+        
+        <li>Claude Fable 5</li>
+        
+        <li>Gemini 3.8 Flash</li>
+        
+        <li>Gemini 4 Argon</li>
+        
+        <li>Grok 4.6</li>
+        
+      </ul>
+      
+    
+      
+    
+    
+  </div>
   
   <div class="changelog-entry">
     <h3 class="changelog-date">2026-12-12</h3>
@@ -1840,8 +1872,8 @@
 </div>
 
 <script>
-  // ── Pricing data (fetched 2026-12-15) ──
-  const FETCH_DATE = '2026-12-15';
+  // ── Pricing data (fetched 2026-12-16) ──
+  const FETCH_DATE = '2026-12-16';
   document.getElementById('fetch-date').textContent = FETCH_DATE;
 
   // All rates $ per 1M tokens
@@ -2312,21 +2344,6 @@
     "furtherReadingUrl": "https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf"
   },
   {
-    "name": "Claude Fable 5",
-    "provider": "Anthropic",
-    "category": "Powerful",
-    "status": "GA",
-    "tier": "Default",
-    "input": 10.0,
-    "cached": 1.0,
-    "cacheWrite": 12.5,
-    "output": 50.0,
-    "footnote": null,
-    "taskArea": "Long-horizon, autonomous coding and knowledge-work",
-    "excelsAt": "First-attempt correctness through upfront reasoning, aggressive parallel tool batching, and proactive verification of pre-existing test state before debugging",
-    "furtherReadingUrl": "https://anthropic.com/claude-fable-5-mythos-5-system-card"
-  },
-  {
     "name": "Claude Fable 5.1",
     "provider": "Anthropic",
     "category": "Powerful",
@@ -2355,36 +2372,6 @@
     "taskArea": "Long-horizon, autonomous coding and knowledge-work",
     "excelsAt": "Substantial, long-running coding tasks, including deep codebase research, feature development, and complex agentic workflows",
     "furtherReadingUrl": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
-  },
-  {
-    "name": "Gemini 3.8 Flash",
-    "provider": "Google",
-    "category": "Versatile",
-    "status": "GA",
-    "tier": "Default",
-    "input": 0.75,
-    "cached": 0.075,
-    "cacheWrite": null,
-    "output": 3.75,
-    "footnote": "Gemini 3.8 Flash is available at the promotional pricing of $0.75 per 1M input tokens, $0.075 per 1M cached input tokens, and $3.75 per 1M output tokens through December 31, 2026.",
-    "taskArea": "Fast help with simple or repetitive tasks",
-    "excelsAt": "Fast, reliable answers to lightweight coding questions",
-    "furtherReadingUrl": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Flash-Model-Card.pdf"
-  },
-  {
-    "name": "Gemini 4 Argon",
-    "provider": "Google",
-    "category": "Powerful",
-    "status": "GA",
-    "tier": "Default",
-    "input": 4.0,
-    "cached": 0.2,
-    "cacheWrite": null,
-    "output": 20.0,
-    "footnote": null,
-    "taskArea": "Complex coding, agentic, and reasoning tasks",
-    "excelsAt": "Thorough work that tests edge cases before finishing",
-    "furtherReadingUrl": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf"
   },
   {
     "name": "Gemini 4 Carbon",
@@ -2507,36 +2494,6 @@
     "furtherReadingUrl": "https://media.x.ai/v1/website/card-7f81d41b.pdf"
   },
   {
-    "name": "Grok 4.6",
-    "provider": "xAI",
-    "category": "Versatile",
-    "status": "GA",
-    "tier": "Default",
-    "input": 2.0,
-    "cached": 0.5,
-    "cacheWrite": null,
-    "output": 6.0,
-    "footnote": null,
-    "taskArea": "General-purpose coding and agent tasks",
-    "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
-    "furtherReadingUrl": "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf"
-  },
-  {
-    "name": "Grok 4.6",
-    "provider": "xAI",
-    "category": "Versatile",
-    "status": "GA",
-    "tier": "Long context",
-    "input": 4.0,
-    "cached": 1.0,
-    "cacheWrite": null,
-    "output": 12.0,
-    "footnote": null,
-    "taskArea": "General-purpose coding and agent tasks",
-    "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
-    "furtherReadingUrl": "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf"
-  },
-  {
     "name": "Grok 4.7",
     "provider": "xAI",
     "category": "Versatile",
@@ -2580,6 +2537,21 @@
     "taskArea": null,
     "excelsAt": null,
     "furtherReadingUrl": null
+  },
+  {
+    "name": "Kimi K3.1 Pro",
+    "provider": "Moonshot AI",
+    "category": "Powerful",
+    "status": "GA",
+    "tier": "Default",
+    "input": 2.0,
+    "cached": 0.2,
+    "cacheWrite": null,
+    "output": 10.0,
+    "footnote": null,
+    "taskArea": "Agentic coding and long-context work",
+    "excelsAt": "Multi-step agent tasks across large codebases",
+    "furtherReadingUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
   },
   {
     "name": "GPT Image 2.5 Flare",
@@ -2630,7 +2602,7 @@
         "reason": "Lightweight, cost-efficient option for smaller, faster tasks. The lowest-cost model in the GPT-5.6 family."
       },
       {
-        "model": "Claude Haiku 4.5",
+        "model": "Claude Haiku 5.5",
         "reason": "Balances fast responses with quality output. Ideal for small tasks and lightweight code explanations."
       }
     ],

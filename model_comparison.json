@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-15",
+  "fetchDate": "2026-12-16",
   "summary": [
     {
       "model": "GPT-5.3-Codex",
@@ -79,13 +79,6 @@
       "furtherReadingUrl": ""
     },
     {
-      "model": "Claude Fable 5",
-      "taskArea": "Long-horizon, autonomous coding and knowledge-work",
-      "excelsAt": "First-attempt correctness through upfront reasoning, aggressive parallel tool batching, and proactive verification of pre-existing test state before debugging",
-      "furtherReadingText": "Claude Fable 5 model card",
-      "furtherReadingUrl": "https://anthropic.com/claude-fable-5-mythos-5-system-card"
-    },
-    {
       "model": "Claude Fable 5.1",
       "taskArea": "Long-horizon, autonomous coding and knowledge-work",
       "excelsAt": "Substantial, long-running coding tasks, including deep codebase research, feature development, and complex agentic workflows",
@@ -149,20 +142,6 @@
       "furtherReadingUrl": "https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf"
     },
     {
-      "model": "Gemini 3.8 Flash",
-      "taskArea": "Fast help with simple or repetitive tasks",
-      "excelsAt": "Fast, reliable answers to lightweight coding questions",
-      "furtherReadingText": "Gemini 3.8 Flash model card",
-      "furtherReadingUrl": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-8-Flash-Model-Card.pdf"
-    },
-    {
-      "model": "Gemini 4 Argon",
-      "taskArea": "Complex coding, agentic, and reasoning tasks",
-      "excelsAt": "Thorough work that tests edge cases before finishing",
-      "furtherReadingText": "Gemini 4 Argon model card",
-      "furtherReadingUrl": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf"
-    },
-    {
       "model": "Gemini 4 Carbon",
       "taskArea": "Complex coding, agentic, and reasoning tasks",
       "excelsAt": "Secure code generation and security-focused work",
@@ -212,13 +191,6 @@
       "furtherReadingUrl": "https://media.x.ai/v1/website/card-7f81d41b.pdf"
     },
     {
-      "model": "Grok 4.6",
-      "taskArea": "General-purpose coding and agent tasks",
-      "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
-      "furtherReadingText": "Grok 4.6 model card",
-      "furtherReadingUrl": "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf"
-    },
-    {
       "model": "Grok 4.7",
       "taskArea": "Agentic coding and complex, multistep workflows",
       "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
@@ -238,6 +210,13 @@
       "excelsAt": "Multi-step agent tasks across large codebases",
       "furtherReadingText": "Kimi K3 model card",
       "furtherReadingUrl": "https://huggingface.co/moonshotai/Kimi-K3"
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "taskArea": "Agentic coding and long-context work",
+      "excelsAt": "Multi-step agent tasks across large codebases",
+      "furtherReadingText": "Kimi K3.1 Pro",
+      "furtherReadingUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
     }
   ],
   "tasks": [
@@ -271,7 +250,7 @@
           "reason": "Lightweight, cost-efficient option for smaller, faster tasks. The lowest-cost model in the GPT-5.6 family."
         },
         {
-          "model": "Claude Haiku 4.5",
+          "model": "Claude Haiku 5.5",
           "reason": "Balances fast responses with quality output. Ideal for small tasks and lightweight code explanations."
         }
       ],
