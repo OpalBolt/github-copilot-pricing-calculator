@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:39:25.762358+00:00",
+  "generatedAt": "2026-12-17T12:18:07.844803+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
@@ -15,7 +15,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "id": "cortecs",
       "nativeCurrency": "EUR",
-      "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
+      "fetchedAt": "2026-12-17T12:18:07.844803+00:00",
       "stale": false
     },
     {
@@ -24,7 +24,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "id": "eurouter",
       "nativeCurrency": "mixed",
-      "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
+      "fetchedAt": "2026-12-17T12:18:07.844803+00:00",
       "stale": false
     },
     {
@@ -32,18 +32,20 @@
       "sellerKind": "router",
       "source": "https://openrouter.ai/api/v1/models",
       "id": "openrouter",
-      "nativeCurrency": "USD",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "OpenCode Zen",
       "sellerKind": "gateway",
       "source": "https://opencode.ai/zen/v1/models",
       "id": "opencode",
-      "nativeCurrency": "USD",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "DeepInfra",
@@ -52,7 +54,9 @@
       "nativeCurrency": "USD",
       "id": "deepinfra",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Novita",
@@ -61,7 +65,9 @@
       "nativeCurrency": "USD",
       "id": "novita",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Requesty",
@@ -70,7 +76,9 @@
       "nativeCurrency": "USD",
       "id": "requesty",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Vercel AI Gateway",
@@ -79,7 +87,9 @@
       "nativeCurrency": "USD",
       "id": "vercel-gateway",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Kilo",
@@ -88,7 +98,9 @@
       "nativeCurrency": "USD",
       "id": "kilo",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "nano-gpt",
@@ -97,7 +109,9 @@
       "nativeCurrency": "USD",
       "id": "nano-gpt",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Chutes",
@@ -106,7 +120,9 @@
       "nativeCurrency": "USD",
       "id": "chutes",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "LLM Gateway",
@@ -115,7 +131,9 @@
       "nativeCurrency": "USD",
       "id": "llmgateway",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "aiand",
@@ -124,7 +142,9 @@
       "nativeCurrency": "USD",
       "id": "aiand",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "AI/ML API",
@@ -133,7 +153,9 @@
       "nativeCurrency": "USD",
       "id": "aimlapi",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Ambient",
@@ -142,7 +164,9 @@
       "nativeCurrency": "USD",
       "id": "ambient",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Crossmodel",
@@ -151,7 +175,9 @@
       "nativeCurrency": "USD",
       "id": "crossmodel",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Eden AI",
@@ -160,7 +186,9 @@
       "nativeCurrency": "USD",
       "id": "edenai",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Empirio Labs",
@@ -169,7 +197,9 @@
       "nativeCurrency": "USD",
       "id": "empiriolabs",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Engy",
@@ -178,7 +208,9 @@
       "nativeCurrency": "USD",
       "id": "engy",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "FriendliAI",
@@ -187,7 +219,9 @@
       "nativeCurrency": "USD",
       "id": "friendli",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Hyper",
@@ -196,7 +230,9 @@
       "nativeCurrency": "USD",
       "id": "hyper",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Inceptron",
@@ -205,7 +241,9 @@
       "nativeCurrency": "USD",
       "id": "inceptron",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "NEAR AI",
@@ -214,7 +252,9 @@
       "nativeCurrency": "USD",
       "id": "nearai",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "OfoxAI",
@@ -223,7 +263,9 @@
       "nativeCurrency": "USD",
       "id": "ofox",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Pioneer (Fastino)",
@@ -232,7 +274,9 @@
       "nativeCurrency": "USD",
       "id": "pioneer",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Prime",
@@ -241,7 +285,9 @@
       "nativeCurrency": "USD",
       "id": "prime",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Tinfoil",
@@ -250,7 +296,9 @@
       "nativeCurrency": "USD",
       "id": "tinfoil",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Venice",
@@ -259,43 +307,49 @@
       "nativeCurrency": "USD",
       "id": "venice",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "DeepSeek API",
       "source": "https://api-docs.deepseek.com/quick_start/pricing/",
       "sellerKind": "first-party",
       "id": "deepseek-direct",
-      "nativeCurrency": "USD",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "z.ai API",
       "source": "https://docs.z.ai/guides/overview/pricing.md",
       "sellerKind": "first-party",
       "id": "zai-direct",
-      "nativeCurrency": "USD",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Claude API",
       "source": "https://platform.claude.com/docs/en/about-claude/pricing.md",
       "sellerKind": "first-party",
       "id": "claude-direct",
-      "nativeCurrency": "USD",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "OpenAI API",
       "source": "https://developers.openai.com/api/docs/pricing.md",
       "sellerKind": "first-party",
       "id": "openai-direct",
-      "nativeCurrency": "USD",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "xAI",
@@ -304,7 +358,9 @@
       "nativeCurrency": "USD",
       "id": "xai",
       "fetchedAt": "2026-12-16T16:39:25.762358+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     },
     {
       "name": "Meta",
@@ -314,14 +370,14 @@
       "id": "meta",
       "fetchedAt": "2026-12-16T01:51:38.829864+00:00",
       "stale": true,
-      "error": "Meta pricing page has no usable text models",
-      "fallbackAttemptedAt": "2026-12-16T16:39:25.762358+00:00"
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-17T12:18:07.844803+00:00"
     }
   ],
   "omittedSellers": [
     {
       "id": "mistral",
-      "reason": "Mistral pricing page has no usable text models"
+      "reason": "ECB: The read operation timed out"
     }
   ],
   "listings": [
@@ -15253,15 +15309,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.731,
+        "input": 0.733,
         "cached": 0.152,
-        "output": 3.326,
+        "output": 3.335,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
-          "input": 0.731,
+          "input": 0.733,
           "cached": 0.152,
-          "output": 3.326
+          "output": 3.335
         }
       },
       "pricingTiers": [],
@@ -15284,15 +15340,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.599,
+        "input": 0.6,
         "cached": 0.143,
-        "output": 3.326,
+        "output": 3.335,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
-          "input": 0.599,
+          "input": 0.6,
           "cached": 0.143,
-          "output": 3.326
+          "output": 3.335
         }
       },
       "pricingTiers": [],
@@ -15315,15 +15371,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.599,
+        "input": 0.6,
         "cached": 0.143,
-        "output": 3.326,
+        "output": 3.335,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
-          "input": 0.599,
+          "input": 0.6,
           "cached": 0.143,
-          "output": 3.326
+          "output": 3.335
         }
       },
       "pricingTiers": [],
@@ -16898,13 +16954,13 @@
       "rates": {
         "input": 0.096,
         "cached": 0.024,
-        "output": 0.57,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.096,
           "cached": 0.024,
-          "output": 0.57
+          "output": 0.572
         }
       },
       "pricingTiers": [],
@@ -16929,13 +16985,13 @@
       "rates": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.051,
           "cached": 0.003,
-          "output": 0.31
+          "output": 0.311
         }
       },
       "pricingTiers": [],
@@ -16960,13 +17016,13 @@
       "rates": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.051,
           "cached": 0.003,
-          "output": 0.31
+          "output": 0.311
         }
       },
       "pricingTiers": [],
@@ -16991,13 +17047,13 @@
       "rates": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.426,
+        "output": 1.429,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.137,
           "cached": 0.034,
-          "output": 1.426
+          "output": 1.429
         }
       },
       "pricingTiers": [],
@@ -17022,13 +17078,13 @@
       "rates": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.426,
+        "output": 1.429,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.137,
           "cached": 0.034,
-          "output": 1.426
+          "output": 1.429
         }
       },
       "pricingTiers": [],
@@ -17301,13 +17357,13 @@
       "rates": {
         "input": 0.096,
         "cached": 0.024,
-        "output": 0.57,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.096,
           "cached": 0.024,
-          "output": 0.57
+          "output": 0.572
         }
       },
       "pricingTiers": [],
@@ -17549,13 +17605,13 @@
       "rates": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.051,
           "cached": 0.003,
-          "output": 0.31
+          "output": 0.311
         }
       },
       "pricingTiers": [],
@@ -17890,13 +17946,13 @@
       "rates": {
         "input": 0.096,
         "cached": 0.024,
-        "output": 0.57,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.096,
           "cached": 0.024,
-          "output": 0.57
+          "output": 0.572
         }
       },
       "pricingTiers": [],
@@ -18045,13 +18101,13 @@
       "rates": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
           "input": 0.051,
           "cached": 0.003,
-          "output": 0.31
+          "output": 0.311
         }
       },
       "pricingTiers": [],
@@ -46823,9 +46879,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.0276532137518686,
-        "cached": 0.10276532137518685,
-        "output": 5.138266068759342,
+        "input": 1.024876548961148,
+        "cached": 0.10248765489611479,
+        "output": 5.1243827448057395,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -46854,9 +46910,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.10276532137518685,
-        "cached": 0.010276532137518684,
-        "output": 0.5138266068759343,
+        "input": 0.10248765489611479,
+        "cached": 0.010248765489611478,
+        "output": 0.512438274480574,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -46885,9 +46941,9 @@
         "audio": false
       },
       "rates": {
-        "input": 5.138266068759342,
-        "cached": 0.5138266068759343,
-        "output": 25.69133034379671,
+        "input": 5.1243827448057395,
+        "cached": 0.512438274480574,
+        "output": 25.621913724028698,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -46916,9 +46972,9 @@
         "audio": false
       },
       "rates": {
-        "input": 5.138266068759342,
-        "cached": 0.5138266068759343,
-        "output": 25.69133034379671,
+        "input": 5.1243827448057395,
+        "cached": 0.512438274480574,
+        "output": 25.621913724028698,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -46947,9 +47003,9 @@
         "audio": false
       },
       "rates": {
-        "input": 5.138266068759342,
-        "cached": 0.5138266068759343,
-        "output": 25.69133034379671,
+        "input": 5.1243827448057395,
+        "cached": 0.512438274480574,
+        "output": 25.621913724028698,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -46978,9 +47034,9 @@
         "audio": false
       },
       "rates": {
-        "input": 5.138266068759342,
-        "cached": 0.5138266068759343,
-        "output": 25.69133034379671,
+        "input": 5.1243827448057395,
+        "cached": 0.512438274480574,
+        "output": 25.621913724028698,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47009,9 +47065,9 @@
         "audio": false
       },
       "rates": {
-        "input": 5.138266068759342,
-        "cached": 0.5138266068759343,
-        "output": 25.69133034379671,
+        "input": 5.1243827448057395,
+        "cached": 0.512438274480574,
+        "output": 25.621913724028698,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47040,9 +47096,9 @@
         "audio": false
       },
       "rates": {
-        "input": 4.110612855007474,
-        "cached": 0.2055306427503737,
-        "output": 20.553064275037368,
+        "input": 4.099506195844592,
+        "cached": 0.20497530979222958,
+        "output": 20.497530979222958,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47071,9 +47127,9 @@
         "audio": false
       },
       "rates": {
-        "input": 3.0829596412556053,
-        "cached": 0.30829596412556054,
-        "output": 15.414798206278027,
+        "input": 3.0746296468834435,
+        "cached": 0.3074629646883444,
+        "output": 15.373148234417219,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47102,9 +47158,9 @@
         "audio": false
       },
       "rates": {
-        "input": 3.0829596412556053,
-        "cached": 0.30829596412556054,
-        "output": 15.414798206278027,
+        "input": 3.0746296468834435,
+        "cached": 0.3074629646883444,
+        "output": 15.373148234417219,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47133,9 +47189,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.055306427503737,
-        "cached": 0.2055306427503737,
-        "output": 10.276532137518684,
+        "input": 2.049753097922296,
+        "cached": 0.20497530979222958,
+        "output": 10.248765489611479,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47164,9 +47220,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.055306427503737,
-        "cached": 0.10276532137518685,
-        "output": 10.276532137518684,
+        "input": 2.049753097922296,
+        "cached": 0.10248765489611479,
+        "output": 10.248765489611479,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47195,9 +47251,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.30829596412556054,
-        "cached": 0.030829596412556056,
-        "output": 0.9248878923766816,
+        "input": 0.3074629646883444,
+        "cached": 0.03074629646883444,
+        "output": 0.9223888940650331,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47257,9 +47313,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.6165919282511211,
-        "cached": 0.15414798206278027,
-        "output": 2.428998505231689,
+        "input": 0.6149259293766888,
+        "cached": 0.1537314823441722,
+        "output": 2.422435479362713,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47288,9 +47344,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.5418535127055306,
-        "cached": 0.5418535127055306,
-        "output": 1.569506726457399,
+        "input": 0.5403894530886052,
+        "cached": 0.5403894530886052,
+        "output": 1.565266002049753,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -47319,9 +47375,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2802690582959641,
-        "cached": 0.07006726457399103,
-        "output": 0.4671150971599402,
+        "input": 0.2795117860803131,
+        "cached": 0.06987794652007827,
+        "output": 0.4658529768005218,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47350,9 +47406,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.07473841554559044,
-        "cached": 0.011210762331838564,
-        "output": 0.2522421524663677,
+        "input": 0.07453647628808349,
+        "cached": 0.011180471443212523,
+        "output": 0.25156060747228176,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47381,9 +47437,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.6349028400597907,
-        "cached": 0.4087257100149477,
-        "output": 3.2698056801195814,
+        "input": 1.6304854188018263,
+        "cached": 0.4076213547004566,
+        "output": 3.2609708376036526,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47412,9 +47468,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.8684603886397608,
-        "cached": 0.4671150971599402,
-        "output": 3.7369207772795217,
+        "input": 1.8634119072020872,
+        "cached": 0.4658529768005218,
+        "output": 3.7268238144041743,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47536,9 +47592,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.44843049327354256,
-        "cached": 0.44843049327354256,
-        "output": 2.242152466367713,
+        "input": 0.4472188577285009,
+        "cached": 0.4472188577285009,
+        "output": 2.2360942886425046,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -47598,9 +47654,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.13079222720478326,
-        "cached": 0.01961883408071749,
-        "output": 0.8034379671150972,
+        "input": 0.13043883350414612,
+        "cached": 0.019565825025621916,
+        "output": 0.8012671200968975,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47629,9 +47685,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.6726457399103138,
-        "cached": 0.6726457399103138,
-        "output": 2.4663677130044843,
+        "input": 0.6708282865927514,
+        "cached": 0.6708282865927514,
+        "output": 2.459703717506755,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -47660,9 +47716,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.07473841554559044,
-        "cached": 0.07473841554559044,
-        "output": 0.44843049327354256,
+        "input": 0.07453647628808349,
+        "cached": 0.07453647628808349,
+        "output": 0.4472188577285009,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -47691,9 +47747,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.9342301943198804,
-        "cached": 0.2335575485799701,
-        "output": 2.9895366218236172,
+        "input": 0.9317059536010436,
+        "cached": 0.2329264884002609,
+        "output": 2.9814590515233395,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47722,9 +47778,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.1210762331838564,
-        "cached": 0.2802690582959641,
-        "output": 3.7369207772795217,
+        "input": 1.1180471443212523,
+        "cached": 0.2795117860803131,
+        "output": 3.7268238144041743,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47753,9 +47809,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.3079222720478325,
-        "cached": 0.32698056801195813,
-        "output": 4.110612855007474,
+        "input": 1.304388335041461,
+        "cached": 0.3260970837603652,
+        "output": 4.099506195844592,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -47784,9 +47840,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.4013452914798206,
-        "cached": 0.35033632286995514,
-        "output": 4.2040358744394615,
+        "input": 1.3975589304015654,
+        "cached": 0.34938973260039136,
+        "output": 4.192676791204696,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48063,9 +48119,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.4671150971599402,
-        "cached": 0.14013452914798205,
-        "output": 1.8684603886397608,
+        "input": 0.4658529768005218,
+        "cached": 0.13975589304015654,
+        "output": 1.8634119072020872,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48094,9 +48150,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09342301943198804,
-        "cached": 0.016349028400597907,
-        "output": 0.32698056801195813,
+        "input": 0.09317059536010436,
+        "cached": 0.016304854188018265,
+        "output": 0.3260970837603652,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48156,9 +48212,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.1210762331838564,
-        "cached": 0.2802690582959641,
-        "output": 3.7369207772795217,
+        "input": 1.1180471443212523,
+        "cached": 0.2795117860803131,
+        "output": 3.7268238144041743,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48187,9 +48243,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.08408071748878923,
-        "cached": 0.012612107623318386,
-        "output": 0.2522421524663677,
+        "input": 0.08385353582409392,
+        "cached": 0.012578030373614088,
+        "output": 0.25156060747228176,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48218,9 +48274,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.055306427503737,
-        "cached": 0.5138266068759343,
-        "output": 8.221225710014949,
+        "input": 2.049753097922296,
+        "cached": 0.512438274480574,
+        "output": 8.199012391689184,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48249,9 +48305,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.4110612855007474,
-        "cached": 0.10276532137518685,
-        "output": 1.6442451420029895,
+        "input": 0.40995061958445916,
+        "cached": 0.10248765489611479,
+        "output": 1.6398024783378367,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48280,9 +48336,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.10276532137518685,
-        "cached": 0.026158445440956652,
-        "output": 0.4110612855007474,
+        "input": 0.10248765489611479,
+        "cached": 0.02608776670082922,
+        "output": 0.40995061958445916,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48311,9 +48367,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.569133034379671,
-        "cached": 1.2845665171898355,
-        "output": 10.276532137518684,
+        "input": 2.5621913724028698,
+        "cached": 1.2810956862014349,
+        "output": 10.248765489611479,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48342,9 +48398,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.15414798206278027,
-        "cached": 0.07754110612855007,
-        "output": 0.6165919282511211,
+        "input": 0.1537314823441722,
+        "cached": 0.07733159414888661,
+        "output": 0.6149259293766888,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48373,9 +48429,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.25691330343796714,
-        "cached": 0.02569133034379671,
-        "output": 2.055306427503737,
+        "input": 0.256219137240287,
+        "cached": 0.025621913724028698,
+        "output": 2.049753097922296,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48404,9 +48460,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.05138266068759342,
-        "cached": 0.005138266068759342,
-        "output": 0.4110612855007474,
+        "input": 0.051243827448057395,
+        "cached": 0.005124382744805739,
+        "output": 0.40995061958445916,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48435,9 +48491,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.569133034379671,
-        "cached": 0.25691330343796714,
-        "output": 15.414798206278027,
+        "input": 2.5621913724028698,
+        "cached": 0.256219137240287,
+        "output": 15.373148234417219,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48466,9 +48522,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2055306427503737,
-        "cached": 0.020553064275037367,
-        "output": 1.2331838565022422,
+        "input": 0.20497530979222958,
+        "cached": 0.020497530979222956,
+        "output": 1.2298518587533775,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48497,9 +48553,9 @@
         "audio": false
       },
       "rates": {
-        "input": 4.110612855007474,
-        "cached": 0.4110612855007474,
-        "output": 20.553064275037368,
+        "input": 4.099506195844592,
+        "cached": 0.40995061958445916,
+        "output": 20.497530979222958,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48528,9 +48584,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.055306427503737,
-        "cached": 0.2055306427503737,
-        "output": 12.331838565022421,
+        "input": 2.049753097922296,
+        "cached": 0.20497530979222958,
+        "output": 12.298518587533774,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48559,9 +48615,9 @@
         "audio": false
       },
       "rates": {
-        "input": 11.210762331838565,
-        "cached": 1.1210762331838564,
-        "output": 56.053811659192824,
+        "input": 11.180471443212523,
+        "cached": 1.1180471443212523,
+        "output": 55.90235721606261,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48590,9 +48646,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.11210762331838564,
-        "cached": 0.011210762331838564,
-        "output": 0.5605381165919282,
+        "input": 0.11180471443212522,
+        "cached": 0.011180471443212523,
+        "output": 0.5590235721606261,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48621,9 +48677,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.242152466367713,
-        "cached": 0.22421524663677128,
-        "output": 11.210762331838565,
+        "input": 2.2360942886425046,
+        "cached": 0.22360942886425045,
+        "output": 11.180471443212523,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48652,9 +48708,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.242152466367713,
-        "cached": 0.11210762331838564,
-        "output": 11.210762331838565,
+        "input": 2.2360942886425046,
+        "cached": 0.11180471443212522,
+        "output": 11.180471443212523,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48683,9 +48739,9 @@
         "audio": false
       },
       "rates": {
-        "input": 8.968609865470851,
-        "cached": 0.44843049327354256,
-        "output": 44.84304932735426,
+        "input": 8.944377154570018,
+        "cached": 0.4472188577285009,
+        "output": 44.721885772850094,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48714,9 +48770,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.242152466367713,
-        "cached": 0.11210762331838564,
-        "output": 11.210762331838565,
+        "input": 2.2360942886425046,
+        "cached": 0.11180471443212522,
+        "output": 11.180471443212523,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48931,9 +48987,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.6726457399103138,
-        "cached": 0.6726457399103138,
-        "output": 3.3632286995515694,
+        "input": 0.6708282865927514,
+        "cached": 0.6708282865927514,
+        "output": 3.354141432963757,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -48962,9 +49018,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.718890134529148,
-        "cached": 0.14947683109118087,
-        "output": 3.2698056801195814,
+        "input": 0.716947731296003,
+        "cached": 0.14907295257616698,
+        "output": 3.2609708376036526,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -48993,9 +49049,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.5885650224215246,
-        "cached": 0.14013452914798205,
-        "output": 3.2698056801195814,
+        "input": 0.5869747507686575,
+        "cached": 0.13975589304015654,
+        "output": 3.2609708376036526,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49117,9 +49173,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.6633034379671151,
-        "cached": 0.6633034379671151,
-        "output": 0.6633034379671151,
+        "input": 0.6615112270567409,
+        "cached": 0.6615112270567409,
+        "output": 0.6615112270567409,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49148,9 +49204,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.055306427503737,
-        "cached": 2.055306427503737,
-        "output": 5.138266068759342,
+        "input": 2.049753097922296,
+        "cached": 2.049753097922296,
+        "output": 5.1243827448057395,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49179,9 +49235,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.5138266068759343,
-        "cached": 0.5138266068759343,
-        "output": 1.5414798206278026,
+        "input": 0.512438274480574,
+        "cached": 0.512438274480574,
+        "output": 1.5373148234417218,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49210,9 +49266,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.3363228699551569,
-        "cached": 0.3363228699551569,
-        "output": 1.3452914798206277,
+        "input": 0.3354141432963757,
+        "cached": 0.3354141432963757,
+        "output": 1.3416565731855028,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49241,9 +49297,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2802690582959641,
-        "cached": 0.07006726457399103,
-        "output": 1.1210762331838564,
+        "input": 0.2795117860803131,
+        "cached": 0.06987794652007827,
+        "output": 1.1180471443212523,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49272,9 +49328,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.37369207772795215,
-        "cached": 0.09342301943198804,
-        "output": 1.8684603886397608,
+        "input": 0.37268238144041743,
+        "cached": 0.09317059536010436,
+        "output": 1.8634119072020872,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49303,9 +49359,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2802690582959641,
-        "cached": 0.07006726457399103,
-        "output": 1.1210762331838564,
+        "input": 0.2795117860803131,
+        "cached": 0.06987794652007827,
+        "output": 1.1180471443212523,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49334,9 +49390,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2055306427503737,
-        "cached": 0.020553064275037367,
-        "output": 0.2055306427503737,
+        "input": 0.20497530979222958,
+        "cached": 0.020497530979222956,
+        "output": 0.20497530979222958,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49365,9 +49421,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.10276532137518685,
-        "cached": 0.010276532137518684,
-        "output": 0.10276532137518685,
+        "input": 0.10248765489611479,
+        "cached": 0.010248765489611478,
+        "output": 0.10248765489611479,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49396,9 +49452,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.15414798206278027,
-        "cached": 0.015414798206278028,
-        "output": 0.15414798206278027,
+        "input": 0.1537314823441722,
+        "cached": 0.01537314823441722,
+        "output": 0.1537314823441722,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49427,9 +49483,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.14947683109118087,
-        "cached": 0.14947683109118087,
-        "output": 0.2055306427503737,
+        "input": 0.14907295257616698,
+        "cached": 0.14907295257616698,
+        "output": 0.20497530979222958,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49458,9 +49514,9 @@
         "audio": false
       },
       "rates": {
-        "input": 4.017189835575485,
-        "cached": 4.017189835575485,
-        "output": 12.144992526158445,
+        "input": 4.006335600484487,
+        "cached": 4.006335600484487,
+        "output": 12.112177396813566,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49489,9 +49545,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.5138266068759343,
-        "cached": 0.05138266068759342,
-        "output": 1.5414798206278026,
+        "input": 0.512438274480574,
+        "cached": 0.051243827448057395,
+        "output": 1.5373148234417218,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49520,9 +49576,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.719357249626308,
-        "cached": 0.07193572496263079,
-        "output": 2.158071748878924,
+        "input": 0.7174135842728036,
+        "cached": 0.07174135842728036,
+        "output": 2.1522407528184107,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49551,9 +49607,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.5414798206278026,
-        "cached": 0.15414798206278027,
-        "output": 7.707399103139013,
+        "input": 1.5373148234417218,
+        "cached": 0.1537314823441722,
+        "output": 7.686574117208609,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49613,9 +49669,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.021487294469357248,
-        "cached": 0.0031763826606875933,
-        "output": 0.02802690582959641,
+        "input": 0.021429236932824003,
+        "cached": 0.003167800242243548,
+        "output": 0.027951178608031306,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49644,9 +49700,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.10276532137518685,
-        "cached": 0.10276532137518685,
-        "output": 0.30829596412556054,
+        "input": 0.10248765489611479,
+        "cached": 0.10248765489611479,
+        "output": 0.3074629646883444,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49706,9 +49762,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.15414798206278027,
-        "cached": 0.015414798206278028,
-        "output": 0.6165919282511211,
+        "input": 0.1537314823441722,
+        "cached": 0.01537314823441722,
+        "output": 0.6149259293766888,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49737,9 +49793,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.4577727952167414,
-        "cached": 0.4577727952167414,
-        "output": 0.7100149476831091,
+        "input": 0.45653591726451137,
+        "cached": 0.45653591726451137,
+        "output": 0.7080965247367931,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -49768,9 +49824,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.2802690582959641,
-        "cached": 0.03736920777279522,
-        "output": 1.1210762331838564,
+        "input": 0.2795117860803131,
+        "cached": 0.037268238144041746,
+        "output": 1.1180471443212523,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49892,9 +49948,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.40078475336322866,
-        "cached": 0.10019618834080717,
-        "output": 3.3604260089686098,
+        "input": 0.3997018540948477,
+        "cached": 0.09992546352371193,
+        "output": 3.351346315102954,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49923,9 +49979,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.07286995515695067,
-        "cached": 0.01821748878923767,
-        "output": 0.2914798206278027,
+        "input": 0.0726730643808814,
+        "cached": 0.01816826609522035,
+        "output": 0.2906922575235256,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49954,9 +50010,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.042974588938714496,
-        "cached": 0.010743647234678624,
-        "output": 0.17189835575485798,
+        "input": 0.042858473865648006,
+        "cached": 0.010714618466412001,
+        "output": 0.17143389546259202,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -49985,9 +50041,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.9809417040358744,
-        "cached": 0.2452354260089686,
-        "output": 3.9237668161434978,
+        "input": 0.9782912512810958,
+        "cached": 0.24457281282027396,
+        "output": 3.9131650051243834,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50047,9 +50103,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.13079222720478326,
-        "cached": 0.13079222720478326,
-        "output": 0.7473841554559043,
+        "input": 0.13043883350414612,
+        "cached": 0.13043883350414612,
+        "output": 0.7453647628808349,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -50078,9 +50134,9 @@
         "audio": false
       },
       "rates": {
-        "input": 1.8684603886397608,
-        "cached": 1.8684603886397608,
-        "output": 5.605381165919282,
+        "input": 1.8634119072020872,
+        "cached": 1.8634119072020872,
+        "output": 5.590235721606262,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -50140,9 +50196,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.06726457399103139,
-        "cached": 0.016816143497757848,
-        "output": 0.4334828101644245,
+        "input": 0.06708282865927513,
+        "cached": 0.016770707164818783,
+        "output": 0.43231156247088426,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50202,9 +50258,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.18684603886397608,
-        "cached": 0.02802690582959641,
-        "output": 2.242152466367713,
+        "input": 0.18634119072020872,
+        "cached": 0.027951178608031306,
+        "output": 2.2360942886425046,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50233,9 +50289,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.18684603886397608,
-        "cached": 0.18684603886397608,
-        "output": 0.7380418535127056,
+        "input": 0.18634119072020872,
+        "cached": 0.18634119072020872,
+        "output": 0.7360477033448245,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -50264,9 +50320,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.06539611360239163,
-        "cached": 0.009809417040358745,
-        "output": 0.2615844544095665,
+        "input": 0.06521941675207306,
+        "cached": 0.009782912512810958,
+        "output": 0.26087766700829224,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50295,9 +50351,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.4204035874439462,
-        "cached": 0.4204035874439462,
-        "output": 1.6816143497757847,
+        "input": 0.41926767912046964,
+        "cached": 0.41926767912046964,
+        "output": 1.6770707164818786,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -50326,9 +50382,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.15881913303437967,
-        "cached": 0.15881913303437967,
-        "output": 0.8314648729446936,
+        "input": 0.15839001211217743,
+        "cached": 0.15839001211217743,
+        "output": 0.8292182987049288,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -50419,9 +50475,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.4671150971599402,
-        "cached": 0.11677877428998505,
-        "output": 3.2698056801195814,
+        "input": 0.4658529768005218,
+        "cached": 0.11646324420013045,
+        "output": 3.2609708376036526,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50481,9 +50537,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09342301943198804,
-        "cached": 0.014013452914798205,
-        "output": 0.14013452914798205,
+        "input": 0.09317059536010436,
+        "cached": 0.013975589304015653,
+        "output": 0.13975589304015654,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50512,9 +50568,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.23262331838565023,
-        "cached": 0.03494020926756353,
-        "output": 2.2701793721973096,
+        "input": 0.23199478244665986,
+        "cached": 0.03484580266467903,
+        "output": 2.264045467250536,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50543,9 +50599,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09342301943198804,
-        "cached": 0.014013452914798205,
-        "output": 0.8221225710014948,
+        "input": 0.09317059536010436,
+        "cached": 0.013975589304015653,
+        "output": 0.8199012391689183,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50574,9 +50630,9 @@
         "audio": false
       },
       "rates": {
-        "input": 2.335575485799701,
-        "cached": 0.5838938714499252,
-        "output": 5.605381165919282,
+        "input": 2.329264884002609,
+        "cached": 0.5823162210006523,
+        "output": 5.590235721606262,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50605,9 +50661,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09342301943198804,
-        "cached": 0.03736920777279522,
-        "output": 0.37369207772795215,
+        "input": 0.09317059536010436,
+        "cached": 0.037268238144041746,
+        "output": 0.37268238144041743,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50636,9 +50692,9 @@
         "audio": false
       },
       "rates": {
-        "input": 0.05605381165919282,
-        "cached": 0.002802690582959641,
-        "output": 0.3363228699551569,
+        "input": 0.05590235721606261,
+        "cached": 0.0027951178608031308,
+        "output": 0.3354141432963757,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
@@ -50667,9 +50723,9 @@
         "audio": true
       },
       "rates": {
-        "input": 0.10276532137518685,
-        "cached": 0.10276532137518685,
-        "output": 0.30829596412556054,
+        "input": 0.10248765489611479,
+        "cached": 0.10248765489611479,
+        "output": 0.3074629646883444,
         "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
@@ -150945,18 +151001,18 @@
       "opencode:deepseek-v4.1-flash",
       "deepinfra:deepseek-ai/DeepSeek-V4.1-Flash",
       "novita:deepseek/deepseek-v4.1-flash",
-      "requesty:parasail/deepseek-v4.1-flash",
-      "requesty:relace/deepseek-v4.1-flash",
-      "requesty:melious/deepseek-v4.1-flash",
       "requesty:deepinfra/deepseek-v4.1-flash",
       "requesty:fireworks/deepseek-v4.1-flash",
+      "requesty:melious/deepseek-v4.1-flash",
+      "requesty:parasail/deepseek-v4.1-flash",
+      "requesty:relace/deepseek-v4.1-flash",
       "requesty:sference/deepseek-v4.1-flash",
       "requesty:tensorx/deepseek-v4.1-flash",
       "requesty:together/deepseek-v4.1-flash",
       "vercel-gateway:deepseek/deepseek-v4.1-flash",
       "kilo:deepseek/deepseek-v4.1-flash",
-      "nano-gpt:deepseek/deepseek-v4.1-flash",
       "nano-gpt:TEE/deepseek-v4.1-flash",
+      "nano-gpt:deepseek/deepseek-v4.1-flash",
       "llmgateway:deepseek-v4.1-flash",
       "aimlapi:deepseek/deepseek-v4.1-flash",
       "crossmodel:deepseek/deepseek-v4.1-flash",
@@ -150973,14 +151029,14 @@
       "deepinfra:zai-org/GLM-5.3-Flash",
       "novita:zai-org/glm-5.3-flash",
       "requesty:fireworks/glm-5.3-flash",
-      "requesty:sference/glm-5.3-flash",
-      "requesty:tensorx/glm-5.3-flash",
       "requesty:inceptron/glm-5.3-flash",
       "requesty:melious/glm-5.3-flash",
+      "requesty:sference/glm-5.3-flash",
+      "requesty:tensorx/glm-5.3-flash",
       "vercel-gateway:zai/glm-5.3-flash",
       "kilo:z-ai/glm-5.3-flash",
-      "nano-gpt:z-ai/glm-5.3-flash",
       "nano-gpt:TEE/glm-5.3-flash",
+      "nano-gpt:z-ai/glm-5.3-flash",
       "llmgateway:glm-5.3-flash",
       "aiand:zai-org/glm-5.3-flash",
       "aimlapi:z-ai/glm-5.3-flash",
@@ -151076,20 +151132,20 @@
       "opencode:glm-5.3",
       "deepinfra:zai-org/GLM-5.3",
       "novita:zai-org/glm-5.3",
+      "requesty:deepinfra/glm-5.3",
       "requesty:inceptron/glm-5.3",
+      "requesty:melious/glm-5.3",
+      "requesty:mistral/glm-5-3",
       "requesty:nebius/glm-5.3",
       "requesty:relace/glm-5.3",
       "requesty:scaleway/glm-5.3",
-      "requesty:deepinfra/glm-5.3",
-      "requesty:tensorx/glm-5.3",
-      "requesty:melious/glm-5.3",
-      "requesty:mistral/glm-5-3",
       "requesty:sference/glm-5.3",
+      "requesty:tensorx/glm-5.3",
       "vercel-gateway:zai/glm-5.3",
       "kilo:z-ai/glm-5.3",
       "kilo:z-ai/glm-5.3:free",
-      "nano-gpt:z-ai/glm-5.3",
       "nano-gpt:TEE/glm-5.3",
+      "nano-gpt:z-ai/glm-5.3",
       "chutes:zai-org/GLM-5.3",
       "llmgateway:glm-5.3",
       "aiand:zai-org/glm-5.3",
@@ -151162,8 +151218,8 @@
       "requesty:tensorx/kimi-k3",
       "vercel-gateway:moonshotai/kimi-k3",
       "kilo:moonshotai/kimi-k3",
-      "nano-gpt:moonshotai/kimi-k3",
       "nano-gpt:TEE/kimi-k3",
+      "nano-gpt:moonshotai/kimi-k3",
       "llmgateway:kimi-k3",
       "aiand:moonshotai/kimi-k3",
       "aimlapi:alibaba/kimi-k3",
@@ -151174,8 +151230,8 @@
       "engy:kimi-k3",
       "hyper:kimi-k3",
       "nearai:moonshotai/kimi-k3",
-      "ofox:ofox/kimi-k3",
       "ofox:moonshotai/kimi-k3",
+      "ofox:ofox/kimi-k3",
       "prime:moonshotai/kimi-k3",
       "venice:kimi-k3",
       "requesty:deepinfra/XiaomiMiMo/MiMo-V2.5",
@@ -151188,15 +151244,15 @@
       "requesty:deepinfra/glm-5.2",
       "requesty:doubleword/glm-5.2",
       "requesty:nebius/glm-5.2",
+      "requesty:sail/glm-5.2",
+      "requesty:scaleway/glm-5.2",
       "requesty:sference/glm-5.2",
       "requesty:tencent/glm-5.2",
       "requesty:tensorx/glm-5.2",
-      "requesty:sail/glm-5.2",
-      "requesty:scaleway/glm-5.2",
       "vercel-gateway:zai/glm-5.2",
       "kilo:z-ai/glm-5.2",
-      "nano-gpt:z-ai/glm-5.2",
       "nano-gpt:TEE/glm-5.2",
+      "nano-gpt:z-ai/glm-5.2",
       "llmgateway:glm-5.2",
       "aimlapi:alibaba/glm-5.2",
       "aimlapi:zhipu/glm-5-2",

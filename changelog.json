@@ -1259,6 +1259,23 @@
         "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Flash Latest \u2014 input $0.3\u2192$0.15 \u00b7 cached $0.006\u2192$0.003 \u00b7 output $1.2\u2192$0.6",
         "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Pro Latest \u2014 input $1.32\u2192$0.66 \u00b7 cached $0.044\u2192$0.022 \u00b7 output $3.96\u2192$1.98"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "changes": [
+        "\u2192 Cortecs \u00b7 kimi-k2.6 \u2014 input $0.731\u2192$0.733 \u00b7 output $3.326\u2192$3.335 \u00b7 eu input $0.731\u2192$0.733 \u00b7 eu output $3.326\u2192$3.335",
+        "\u2192 Cortecs \u00b7 kimi-k2.7-code \u2014 input $0.599\u2192$0.6 \u00b7 output $3.326\u2192$3.335 \u00b7 eu input $0.599\u2192$0.6 \u00b7 eu output $3.326\u2192$3.335",
+        "\u2192 Cortecs \u00b7 kimi-k2:latest \u2014 input $0.599\u2192$0.6 \u00b7 output $3.326\u2192$3.335 \u00b7 eu input $0.599\u2192$0.6 \u00b7 eu output $3.326\u2192$3.335",
+        "\u2192 Cortecs \u00b7 orion-plus \u2014 output $0.57\u2192$0.572 \u00b7 eu output $0.57\u2192$0.572",
+        "\u2192 Cortecs \u00b7 orion-plus-27.1 \u2014 output $0.31\u2192$0.311 \u00b7 eu output $0.31\u2192$0.311",
+        "\u2192 Cortecs \u00b7 orion-plus:latest \u2014 output $0.31\u2192$0.311 \u00b7 eu output $0.31\u2192$0.311",
+        "\u2192 Cortecs \u00b7 orion-pro \u2014 output $1.426\u2192$1.429 \u00b7 eu output $1.426\u2192$1.429",
+        "\u2192 Cortecs \u00b7 orion-pro:latest \u2014 output $1.426\u2192$1.429 \u00b7 eu output $1.426\u2192$1.429",
+        "\u2192 Cortecs \u00b7 qwen-3-35b:latest \u2014 output $0.57\u2192$0.572 \u00b7 eu output $0.57\u2192$0.572",
+        "\u2192 Cortecs \u00b7 qwen-4-35b:latest \u2014 output $0.31\u2192$0.311 \u00b7 eu output $0.31\u2192$0.311",
+        "\u2192 Cortecs \u00b7 qwen3.6-35b-a3b \u2014 output $0.57\u2192$0.572 \u00b7 eu output $0.57\u2192$0.572",
+        "\u2192 Cortecs \u00b7 qwen4-35b-a3b \u2014 output $0.31\u2192$0.311 \u00b7 eu output $0.31\u2192$0.311"
+      ]
     }
   ],
   "copilot": [
@@ -3245,6 +3262,23 @@
         "\u2192 Cortecs \u00b7 deepseek-v4-flash:latest \u2014 input $0.3\u2192$0.183 \u00b7 cached $0.076\u2192$0.005 \u00b7 output $1.2\u2192$0.55",
         "\u2192 Cortecs \u00b7 deepseek-v4.1-flash-1017 \u2014 input $0.182\u2192$0.183 \u00b7 output $0.547\u2192$0.55",
         "\u2026 and 83 more"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "changes": [
+        "\u2192 Cortecs \u00b7 kimi-k2.6 \u2014 input $0.731\u2192$0.733 \u00b7 output $3.326\u2192$3.335",
+        "\u2192 Cortecs \u00b7 kimi-k2.7-code \u2014 input $0.599\u2192$0.6 \u00b7 output $3.326\u2192$3.335",
+        "\u2192 Cortecs \u00b7 kimi-k2:latest \u2014 input $0.599\u2192$0.6 \u00b7 output $3.326\u2192$3.335",
+        "\u2192 Cortecs \u00b7 orion-plus \u2014 output $0.57\u2192$0.572",
+        "\u2192 Cortecs \u00b7 orion-plus-27.1 \u2014 output $0.31\u2192$0.311",
+        "\u2192 Cortecs \u00b7 orion-plus:latest \u2014 output $0.31\u2192$0.311",
+        "\u2192 Cortecs \u00b7 orion-pro \u2014 output $1.426\u2192$1.429",
+        "\u2192 Cortecs \u00b7 orion-pro:latest \u2014 output $1.426\u2192$1.429",
+        "\u2192 Cortecs \u00b7 qwen-3-35b:latest \u2014 output $0.57\u2192$0.572",
+        "\u2192 Cortecs \u00b7 qwen-4-35b:latest \u2014 output $0.31\u2192$0.311",
+        "\u2192 Cortecs \u00b7 qwen3.6-35b-a3b \u2014 output $0.57\u2192$0.572",
+        "\u2192 Cortecs \u00b7 qwen4-35b-a3b \u2014 output $0.31\u2192$0.311"
       ]
     }
   ]
