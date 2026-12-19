@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-18",
+  "fetchDate": "2026-12-19",
   "summary": [
     {
       "model": "GPT-5.3-Codex",
@@ -156,18 +156,18 @@
       "furtherReadingUrl": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf"
     },
     {
+      "model": "Gemini Helium",
+      "taskArea": "Fast, efficient agentic coding and multistep workflows",
+      "excelsAt": "Fast tool use with improved instruction following",
+      "furtherReadingText": "",
+      "furtherReadingUrl": ""
+    },
+    {
       "model": "Gemini 4 Neon",
       "taskArea": "Agentic coding, multistep tool use, and knowledge work",
       "excelsAt": "Near Gemini 4 Carbon quality at a lower token cost per task",
       "furtherReadingText": "",
       "furtherReadingUrl": ""
-    },
-    {
-      "model": "MAI-Code-1.1-Flash[^mai-models]",
-      "taskArea": "General-purpose coding and writing, image understanding",
-      "excelsAt": "Fast code completions and explanations, instruction following, tool use",
-      "furtherReadingText": "MAI-Code-1.1-Flash model card",
-      "furtherReadingUrl": "https://microsoft.ai/pdf/MAI-Code-1.1-Flash-Model-Card.PDF"
     },
     {
       "model": "MAI Code 2[^mai-models]",
@@ -203,13 +203,6 @@
       "excelsAt": "Code generation, reasoning, and code repair / debugging",
       "furtherReadingText": "Qwen2.5 model card",
       "furtherReadingUrl": "https://arxiv.org/pdf/2409.12186"
-    },
-    {
-      "model": "Kimi K3[^kimi-k3]",
-      "taskArea": "Agentic coding and long-context work",
-      "excelsAt": "Multi-step agent tasks across large codebases",
-      "furtherReadingText": "Kimi K3 model card",
-      "furtherReadingUrl": "https://huggingface.co/moonshotai/Kimi-K3"
     },
     {
       "model": "Kimi K3.1 Pro",

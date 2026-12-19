@@ -1610,7 +1610,35 @@
     
 <div class="changelog">
   
-  <p class="changelog-intro">Newest first · 10 recorded days of change. Entries appear automatically whenever the daily data fetch changes a price, model, or plan.</p>
+  <p class="changelog-intro">Newest first · 11 recorded days of change. Entries appear automatically whenever the daily data fetch changes a price, model, or plan.</p>
+  
+  <div class="changelog-entry">
+    <h3 class="changelog-date">2026-12-19</h3>
+    
+      
+      <h4 class="changelog-group-title cl-add-h">Added <span class="changelog-count">1</span></h4>
+      <ul class="changelog-list">
+        
+        <li>Gemini Helium (in $1.5 · out $7.5)</li>
+        
+      </ul>
+      
+    
+      
+      <h4 class="changelog-group-title cl-remove-h">Removed <span class="changelog-count">2</span></h4>
+      <ul class="changelog-list">
+        
+        <li>Kimi K3</li>
+        
+        <li>MAI-Code-1.1-Flash</li>
+        
+      </ul>
+      
+    
+      
+    
+    
+  </div>
   
   <div class="changelog-entry">
     <h3 class="changelog-date">2026-12-16</h3>
@@ -1872,8 +1900,8 @@
 </div>
 
 <script>
-  // ── Pricing data (fetched 2026-12-18) ──
-  const FETCH_DATE = '2026-12-18';
+  // ── Pricing data (fetched 2026-12-19) ──
+  const FETCH_DATE = '2026-12-19';
   document.getElementById('fetch-date').textContent = FETCH_DATE;
 
   // All rates $ per 1M tokens
@@ -2404,6 +2432,21 @@
     "furtherReadingUrl": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf"
   },
   {
+    "name": "Gemini Helium",
+    "provider": "Google",
+    "category": "Versatile",
+    "status": "GA",
+    "tier": "Default",
+    "input": 1.5,
+    "cached": 0.075,
+    "cacheWrite": null,
+    "output": 7.5,
+    "footnote": null,
+    "taskArea": "Fast, efficient agentic coding and multistep workflows",
+    "excelsAt": "Fast tool use with improved instruction following",
+    "furtherReadingUrl": ""
+  },
+  {
     "name": "Gemini 4 Neon",
     "provider": "Google",
     "category": "Versatile",
@@ -2417,21 +2460,6 @@
     "taskArea": "Agentic coding, multistep tool use, and knowledge work",
     "excelsAt": "Near Gemini 4 Carbon quality at a lower token cost per task",
     "furtherReadingUrl": ""
-  },
-  {
-    "name": "MAI-Code-1.1-Flash",
-    "provider": "Microsoft",
-    "category": "Lightweight",
-    "status": "GA",
-    "tier": "Default",
-    "input": 0.2,
-    "cached": 0.02,
-    "cacheWrite": null,
-    "output": 1.2,
-    "footnote": null,
-    "taskArea": null,
-    "excelsAt": null,
-    "furtherReadingUrl": null
   },
   {
     "name": "MAI Code 2",
@@ -2522,21 +2550,6 @@
     "taskArea": "Agentic coding and complex, multistep workflows",
     "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
     "furtherReadingUrl": "https://media.x.ai/v1/website/4p7card-5eccc980.pdf"
-  },
-  {
-    "name": "Kimi K3",
-    "provider": "Moonshot AI",
-    "category": "Powerful",
-    "status": "GA",
-    "tier": "Default",
-    "input": 3.0,
-    "cached": 0.3,
-    "cacheWrite": null,
-    "output": 15.0,
-    "footnote": null,
-    "taskArea": null,
-    "excelsAt": null,
-    "furtherReadingUrl": null
   },
   {
     "name": "Kimi K3.1 Pro",

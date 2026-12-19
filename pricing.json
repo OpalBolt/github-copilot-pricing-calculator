@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-18",
+  "fetchDate": "2026-12-19",
   "models": [
     {
       "provider": "OpenAI",
@@ -421,6 +421,17 @@
     },
     {
       "provider": "Google",
+      "Model": "Gemini Helium",
+      "Release status": "GA",
+      "Category": "Versatile",
+      "Tier": "Default",
+      "Threshold (input tokens)": "Not applicable",
+      "Input": 1.5,
+      "Cached input": 0.075,
+      "Output": 7.5
+    },
+    {
+      "provider": "Google",
       "Model": "Gemini 4 Neon",
       "Release status": "GA",
       "Category": "Versatile",
@@ -429,15 +440,6 @@
       "Input": 3.0,
       "Cached input": 0.15,
       "Output": 15.0
-    },
-    {
-      "provider": "Microsoft",
-      "Model": "MAI-Code-1.1-Flash",
-      "Release status": "GA",
-      "Category": "Lightweight",
-      "Input": 0.2,
-      "Cached input": 0.02,
-      "Output": 1.2
     },
     {
       "provider": "Microsoft",
@@ -506,15 +508,6 @@
       "Input": 4.0,
       "Cached input": 1.0,
       "Output": 12.0
-    },
-    {
-      "provider": "Moonshot AI",
-      "Model": "Kimi K3",
-      "Release status": "GA",
-      "Category": "Powerful",
-      "Input": 3.0,
-      "Cached input": 0.3,
-      "Output": 15.0
     },
     {
       "provider": "Moonshot AI",
