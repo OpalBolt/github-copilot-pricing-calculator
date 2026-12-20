@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:26:10.554286+00:00",
+  "generatedAt": "2026-12-20T11:34:02.106586+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-12-05",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-12-06",
     "observationDate": "2026-12-18",
     "usdPerEur": 1.0704
   },
@@ -14,7 +14,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "euClaim": "EU catalog: providers based and regulated within the EU.",
       "id": "cortecs",
-      "fetchedAt": "2026-12-19T11:26:10.554286+00:00",
+      "fetchedAt": "2026-12-20T11:34:02.106586+00:00",
       "stale": false
     },
     {
@@ -22,7 +22,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "euClaim": "EU handling is EUrouter's baseline routing guarantee.",
       "id": "eurouter",
-      "fetchedAt": "2026-12-19T11:26:10.554286+00:00",
+      "fetchedAt": "2026-12-20T11:34:02.106586+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "euClaim": "EU regional routing; Business or Enterprise plan required.",
       "id": "openrouter",
-      "fetchedAt": "2026-12-19T11:26:10.554286+00:00",
+      "fetchedAt": "2026-12-20T11:34:02.106586+00:00",
       "stale": false
     },
     {
@@ -39,7 +39,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "deepseek-direct",
-      "fetchedAt": "2026-12-19T11:26:10.554286+00:00",
+      "fetchedAt": "2026-12-20T11:34:02.106586+00:00",
       "stale": false
     },
     {
@@ -48,7 +48,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "zai-direct",
-      "fetchedAt": "2026-12-19T11:26:10.554286+00:00",
+      "fetchedAt": "2026-12-20T11:34:02.106586+00:00",
       "stale": false
     },
     {
@@ -58,7 +58,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "claude-direct",
-      "fetchedAt": "2026-12-19T11:26:10.554286+00:00",
+      "fetchedAt": "2026-12-20T11:34:02.106586+00:00",
       "stale": false
     },
     {
@@ -68,7 +68,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "openai-direct",
-      "fetchedAt": "2026-12-19T11:26:10.554286+00:00",
+      "fetchedAt": "2026-12-20T11:34:02.106586+00:00",
       "stale": false
     }
   ],
@@ -1291,6 +1291,84 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
+      "key": "cortecs:deepseek-tng-r1t2-chimera",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "deepseek-tng-r1t2-chimera",
+      "name": "deepseek-tng-r1t2-chimera",
+      "owner": "TNG",
+      "description": "DeepSeek-TNG R1T2 Chimera is TNG's 671B merge of three DeepSeek models (R1, R1-0528, and V3-0324), assembled directly from their weights rather than trained.",
+      "releaseDate": null,
+      "contextSize": 65536,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": false,
+        "audio": false
+      },
+      "providers": [
+        "trustedtokens"
+      ],
+      "euProviders": [
+        "trustedtokens"
+      ],
+      "default": {
+        "input": 1.0,
+        "cached": 0.2,
+        "output": 3.0,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 1.0,
+        "cached": 0.2,
+        "output": 3.0,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
+      "key": "cortecs:deepseek-tng-r1t2-chimera:latest",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "deepseek-tng-r1t2-chimera:latest",
+      "name": "deepseek-tng-r1t2-chimera:latest",
+      "owner": "TNG",
+      "description": "DeepSeek-TNG R1T2 Chimera is TNG's 671B merge of three DeepSeek models (R1, R1-0528, and V3-0324), assembled directly from their weights rather than trained.",
+      "releaseDate": null,
+      "contextSize": 65536,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": false,
+        "audio": false
+      },
+      "providers": [
+        "trustedtokens"
+      ],
+      "euProviders": [
+        "trustedtokens"
+      ],
+      "default": {
+        "input": 1.0,
+        "cached": 0.2,
+        "output": 3.0,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 1.0,
+        "cached": 0.2,
+        "output": 3.0,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
       "key": "cortecs:deepseek-v4-flash-0731",
       "router": "cortecs",
       "routerName": "Cortecs",
@@ -1357,7 +1435,8 @@
         "Entrim",
         "sference",
         "berget",
-        "Inceptron"
+        "Inceptron",
+        "trustedtokens"
       ],
       "euProviders": [
         "Tensorix",
@@ -1365,19 +1444,20 @@
         "arkane",
         "Entrim",
         "berget",
-        "Inceptron"
+        "Inceptron",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.143,
         "cached": 0.003,
-        "output": 0.572,
+        "output": 0.476,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.143,
         "cached": 0.003,
-        "output": 0.572,
+        "output": 0.476,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1536,16 +1616,16 @@
         "nebius_fast"
       ],
       "default": {
-        "input": 0.19,
+        "input": 0.191,
         "cached": 0.005,
-        "output": 0.571,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.19,
+        "input": 0.191,
         "cached": 0.005,
-        "output": 0.571,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1575,7 +1655,8 @@
         "Entrim",
         "sference",
         "berget",
-        "Inceptron"
+        "Inceptron",
+        "trustedtokens"
       ],
       "euProviders": [
         "Tensorix",
@@ -1583,19 +1664,20 @@
         "arkane",
         "Entrim",
         "berget",
-        "Inceptron"
+        "Inceptron",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.143,
         "cached": 0.003,
-        "output": 0.572,
+        "output": 0.476,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.143,
         "cached": 0.003,
-        "output": 0.572,
+        "output": 0.476,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2464,7 +2546,7 @@
       "owner": "Google",
       "description": "Gemma 4 26B A4B is a multimodal Mixture-of-Experts model optimized for fast, efficient inference with strong reasoning, coding, and agentic capabilities.",
       "releaseDate": null,
-      "contextSize": 262000,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -2474,12 +2556,14 @@
       "providers": [
         "Scaleway",
         "aki",
-        "ovh"
+        "ovh",
+        "trustedtokens"
       ],
       "euProviders": [
         "Scaleway",
         "aki",
-        "ovh"
+        "ovh",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.09,
@@ -2507,7 +2591,7 @@
       "owner": "Google",
       "description": "Gemma 4 26B A4B is a multimodal Mixture-of-Experts model optimized for fast, efficient inference with strong reasoning, coding, and agentic capabilities.",
       "releaseDate": null,
-      "contextSize": 262000,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -2517,12 +2601,14 @@
       "providers": [
         "Scaleway",
         "aki",
-        "ovh"
+        "ovh",
+        "trustedtokens"
       ],
       "euProviders": [
         "Scaleway",
         "aki",
-        "ovh"
+        "ovh",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.09,
@@ -2708,7 +2794,8 @@
         "Inceptron",
         "sference",
         "mistral",
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "euProviders": [
         "Tensorix",
@@ -2716,19 +2803,20 @@
         "Entrim",
         "Inceptron",
         "mistral",
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2798,7 +2886,8 @@
         "arkane",
         "sference",
         "Scaleway",
-        "Entrim"
+        "Entrim",
+        "trustedtokens"
       ],
       "euProviders": [
         "Tensorix",
@@ -2807,19 +2896,20 @@
         "mistral",
         "arkane",
         "Scaleway",
-        "Entrim"
+        "Entrim",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.476,
         "cached": 0.143,
-        "output": 1.905,
+        "output": 1.906,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.476,
         "cached": 0.143,
-        "output": 1.905,
+        "output": 1.906,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2849,7 +2939,8 @@
         "Inceptron",
         "sference",
         "mistral",
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "euProviders": [
         "Tensorix",
@@ -2857,19 +2948,20 @@
         "Entrim",
         "Inceptron",
         "mistral",
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4132,7 +4224,7 @@
       "owner": "OpenAI",
       "description": "GPT Oss 120b is a 120B parameter Mixture-of-Experts model by OpenAI, built for advanced reasoning, agentic tasks, and flexible developer use under Apache 2.0.",
       "releaseDate": null,
-      "contextSize": 131000,
+      "contextSize": 131072,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -4146,7 +4238,8 @@
         "ovh",
         "amazon_ireland",
         "Infercom",
-        "aki"
+        "aki",
+        "trustedtokens"
       ],
       "euProviders": [
         "Scaleway",
@@ -4154,7 +4247,8 @@
         "ionos",
         "ovh",
         "Infercom",
-        "aki"
+        "aki",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.08,
@@ -4182,7 +4276,7 @@
       "owner": "OpenAI",
       "description": "GPT Oss 120b is a 120B parameter Mixture-of-Experts model by OpenAI, built for advanced reasoning, agentic tasks, and flexible developer use under Apache 2.0.",
       "releaseDate": null,
-      "contextSize": 131000,
+      "contextSize": 131072,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -4196,7 +4290,8 @@
         "ovh",
         "amazon_ireland",
         "Infercom",
-        "aki"
+        "aki",
+        "trustedtokens"
       ],
       "euProviders": [
         "Scaleway",
@@ -4204,7 +4299,8 @@
         "ionos",
         "ovh",
         "Infercom",
-        "aki"
+        "aki",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.08,
@@ -4444,6 +4540,84 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
+      "key": "cortecs:hy4-flash",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "hy4-flash",
+      "name": "hy4-flash",
+      "owner": "Tencent",
+      "description": "Hy4-flash is Tencent Hunyuan's efficient multimodal mixture-of-experts model for everyday productivity. It reads text and images and is tuned for document work, slides, deep search, simple frontend demos and computer use.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [
+        "trustedtokens"
+      ],
+      "euProviders": [
+        "trustedtokens"
+      ],
+      "default": {
+        "input": 0.3,
+        "cached": 0.06,
+        "output": 0.6,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 0.3,
+        "cached": 0.06,
+        "output": 0.6,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
+      "key": "cortecs:hy4-flash:latest",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "hy4-flash:latest",
+      "name": "hy4-flash:latest",
+      "owner": "Tencent",
+      "description": "Hy4-flash is Tencent Hunyuan's efficient multimodal mixture-of-experts model for everyday productivity. It reads text and images and is tuned for document work, slides, deep search, simple frontend demos and computer use.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [
+        "trustedtokens"
+      ],
+      "euProviders": [
+        "trustedtokens"
+      ],
+      "default": {
+        "input": 0.3,
+        "cached": 0.06,
+        "output": 0.6,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 0.3,
+        "cached": 0.06,
+        "output": 0.6,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": null,
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
       "key": "cortecs:inkling-2-mini",
       "router": "cortecs",
       "routerName": "Cortecs",
@@ -4460,10 +4634,12 @@
         "audio": false
       },
       "providers": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "euProviders": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.0,
@@ -4499,10 +4675,12 @@
         "audio": false
       },
       "providers": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "euProviders": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.0,
@@ -4622,16 +4800,16 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.733,
-        "cached": 0.152,
-        "output": 3.333,
+        "input": 0.679,
+        "cached": 0.143,
+        "output": 3.249,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.733,
-        "cached": 0.152,
-        "output": 3.333,
+        "input": 0.679,
+        "cached": 0.143,
+        "output": 3.249,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4663,14 +4841,14 @@
       "default": {
         "input": 0.6,
         "cached": 0.143,
-        "output": 3.333,
+        "output": 3.335,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.6,
         "cached": 0.143,
-        "output": 3.333,
+        "output": 3.335,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4702,14 +4880,14 @@
       "default": {
         "input": 0.6,
         "cached": 0.143,
-        "output": 3.333,
+        "output": 3.335,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.6,
         "cached": 0.143,
-        "output": 3.333,
+        "output": 3.335,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6136,10 +6314,12 @@
         "audio": false
       },
       "providers": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "euProviders": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.183,
@@ -6214,10 +6394,12 @@
         "audio": false
       },
       "providers": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "euProviders": [
-        "arkane"
+        "arkane",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.183,
@@ -6588,14 +6770,14 @@
       "default": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6627,14 +6809,14 @@
       "default": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6666,14 +6848,14 @@
       "default": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.428,
+        "output": 1.429,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.428,
+        "output": 1.429,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6705,14 +6887,14 @@
       "default": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.428,
+        "output": 1.429,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.428,
+        "output": 1.429,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6884,7 +7066,8 @@
         "Entrim",
         "Scaleway",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "euProviders": [
         "aki",
@@ -6893,7 +7076,8 @@
         "Entrim",
         "Scaleway",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.095,
@@ -7305,24 +7489,26 @@
       "providers": [
         "Tensorix",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "euProviders": [
         "Tensorix",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -7765,7 +7951,8 @@
         "Entrim",
         "Scaleway",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "euProviders": [
         "aki",
@@ -7774,7 +7961,8 @@
         "Entrim",
         "Scaleway",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.095,
@@ -7890,24 +8078,26 @@
       "providers": [
         "Tensorix",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "euProviders": [
         "Tensorix",
         "arkane",
-        "substrate"
+        "substrate",
+        "trustedtokens"
       ],
       "default": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.051,
         "cached": 0.003,
-        "output": 0.31,
+        "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -9082,8 +9272,8 @@
         "audio": false
       },
       "providers": [
-        "Lyceum Technology GmbH",
         "Tensorix",
+        "Lyceum Technology GmbH",
         "Sference",
         "Scaleway",
         "Melious",
@@ -9092,8 +9282,8 @@
         "FlexAI"
       ],
       "euProviders": [
-        "Lyceum Technology GmbH",
         "Tensorix",
+        "Lyceum Technology GmbH",
         "Sference",
         "Scaleway",
         "Melious",
@@ -10170,9 +10360,9 @@
         "Inceptron",
         "Nebul",
         "Sference",
-        "Lyceum Technology GmbH",
         "Scaleway",
         "GreenPT",
+        "Lyceum Technology GmbH",
         "Hetzner",
         "Regolo"
       ],
@@ -10184,9 +10374,9 @@
         "Inceptron",
         "Nebul",
         "Sference",
-        "Lyceum Technology GmbH",
         "Scaleway",
         "GreenPT",
+        "Lyceum Technology GmbH",
         "Hetzner",
         "Regolo"
       ],
@@ -15107,27 +15297,27 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.7286995515695067,
-        "cached": 0.02404708520179372,
-        "output": 2.18609865470852,
+        "input": 0.9342301943198804,
+        "cached": 0.02802690582959641,
+        "output": 2.802690582959641,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.78,
-          "cached": 0.02574,
-          "output": 2.34
+          "input": 1.0,
+          "cached": 0.03,
+          "output": 3.0
         }
       },
       "eu": {
-        "input": 0.7286995515695067,
-        "cached": 0.02404708520179372,
-        "output": 2.18609865470852,
+        "input": 0.8408071748878924,
+        "cached": 0.02774663677130045,
+        "output": 2.5224215246636774,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.78,
-          "cached": 0.02574,
-          "output": 2.34
+          "input": 0.9,
+          "cached": 0.0297,
+          "output": 2.7
         }
       },
       "quantization": null,
@@ -17650,15 +17840,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.09342301943198804,
-        "cached": 0.0018684603886397607,
-        "output": 0.37369207772795215,
+        "input": 0.09155455904334828,
+        "cached": 0.002746636771300448,
+        "output": 0.2746636771300448,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.1,
-          "cached": 0.002,
-          "output": 0.4
+          "input": 0.098,
+          "cached": 0.00294,
+          "output": 0.294
         }
       },
       "eu": {
@@ -17766,14 +17956,14 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.14013452914798205,
-        "cached": 0.002802690582959641,
+        "input": 0.03176382660687593,
+        "cached": 0.015414798206278028,
         "output": 0.5605381165919282,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.15,
-          "cached": 0.003,
+          "input": 0.034,
+          "cached": 0.0165,
           "output": 0.6
         }
       },
@@ -19572,14 +19762,14 @@
       "euProviders": [],
       "default": {
         "input": 0.07473841554559044,
-        "cached": 0.07473841554559044,
-        "output": 0.14947683109118087,
-        "cachedFallback": true,
+        "cached": 0.03736920777279522,
+        "output": 0.4204035874439462,
+        "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.08,
-          "cached": 0.08,
-          "output": 0.16
+          "cached": 0.04,
+          "output": 0.45
         }
       },
       "eu": null,
@@ -20754,7 +20944,7 @@
       "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
-        "tools": false,
+        "tools": true,
         "vision": true,
         "audio": false
       },
@@ -27766,15 +27956,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.04577727952167414,
-        "cached": 0.041106128550074734,
-        "output": 0.06726457399103139,
+        "input": 0.07940956651718983,
+        "cached": 0.07146860986547085,
+        "output": 0.11677877428998505,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.049,
-          "cached": 0.044,
-          "output": 0.072
+          "input": 0.085,
+          "cached": 0.0765,
+          "output": 0.125
         }
       },
       "eu": null,
@@ -30788,15 +30978,15 @@
         }
       },
       "eu": {
-        "input": 0.4204035874439462,
-        "cached": 0.06306053811659193,
-        "output": 1.6349028400597907,
+        "input": 0.5044843049327354,
+        "cached": 0.07567264573991031,
+        "output": 1.9618834080717489,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.45,
-          "cached": 0.0675,
-          "output": 1.75
+          "input": 0.54,
+          "cached": 0.081,
+          "output": 2.1
         }
       },
       "quantization": null,
@@ -31323,14 +31513,14 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.14013452914798205,
-        "cached": 0.002802690582959641,
+        "input": 0.03176382660687593,
+        "cached": 0.015414798206278028,
         "output": 0.5605381165919282,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.15,
-          "cached": 0.003,
+          "input": 0.034,
+          "cached": 0.0165,
           "output": 0.6
         }
       },

@@ -427,6 +427,24 @@
           "output": 1.2,
           "monthly_limit_usd": 20.0,
           "default_visible": false
+        },
+        {
+          "id": "glm-5-3-fast",
+          "name": "GLM-5.3 Fast",
+          "input": 2.8,
+          "input_cache": 0.52,
+          "output": 8.8,
+          "monthly_limit_usd": 20.0,
+          "default_visible": false
+        },
+        {
+          "id": "kimi-k3-1-pro-fast",
+          "name": "Kimi K3.1 Pro Fast",
+          "input": 4,
+          "input_cache": 0.4,
+          "output": 20,
+          "monthly_limit_usd": 20.0,
+          "default_visible": false
         }
       ]
     }
