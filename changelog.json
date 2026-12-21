@@ -1421,6 +1421,28 @@
         "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 \u2014 eu input $0.45\u2192$0.54 \u00b7 eu cached $0.0675\u2192$0.081 \u00b7 eu output $1.75\u2192$2.1",
         "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Flash Latest \u2014 input $0.15\u2192$0.034 \u00b7 cached $0.003\u2192$0.0165"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "changes": [
+        "+ OpenRouter: Thinking Machines: Inkling 2 Small (TEE)",
+        "+ OpenRouter: Z.ai: GLM 5.3 (TEE)",
+        "+ OpenRouter: Z.ai: GLM Latest (TEE)",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Pro 0423 \u2014 input $0.8812\u2192$0.8882",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash \u2014 input $0.05\u2192$0.13 \u00b7 cached $0.018\u2192$0.002 \u00b7 output $0.48\u2192$0.59",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash 1214 (batch) \u2014 input $0.05\u2192$0.045 \u00b7 cached free\u2192$0.002 \u00b7 output $0.15\u2192$0.196",
+        "\u2192 OpenRouter \u00b7 Google: Gemma 3 27B \u2014 cached $0.04\u2192$0.08 \u00b7 output $0.45\u2192$0.16",
+        "\u2192 OpenRouter \u00b7 Google: Gemma 4 26B A4B \u2014 input $0.05625\u2192$0.075 \u00b7 cached $0.02813\u2192$0.0375 \u00b7 output $0.1688\u2192$0.225",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K2.5 \u2014 input $0.5\u2192$0.6 \u00b7 cached $0.15\u2192$0.1 \u00b7 output $2.5\u2192$3",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K3.1 Pro \u2014 input $0.207\u2192$0.2298 \u00b7 cached $0.155\u2192$0.1721 \u00b7 output $8.1\u2192$8.991",
+        "\u2192 OpenRouter \u00b7 NVIDIA: Nemotron 3.5 Lightning \u2014 input $0.02\u2192$0.025 \u00b7 cached $0.01\u2192$0.005 \u00b7 output $0.096\u2192$0.1",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3 235B A22B Instruct 2507 \u2014 input $0.09\u2192$0.14 \u00b7 cached $0.09\u2192$0.05 \u00b7 output $0.55\u2192$0.8",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.8 27B (TEE) \u2014 input $0.075\u2192$0.04 \u00b7 cached $0.0204\u2192$0.01632 \u00b7 output $1.56\u2192$1.25",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.1 \u2014 input $0.94\u2192$0.966 \u00b7 cached $0.1701\u2192$0.1794 \u00b7 output $2.95\u2192$3.036",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.1 (TEE) \u2014 input $0.94\u2192$1.25 \u00b7 cached $0.1701\u2192$0.2 \u00b7 output $2.95\u2192$4",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 \u2014 input $0.0697\u2192$0.0774 \u00b7 cached $0.0689\u2192$0.0765 \u00b7 output $1.4\u2192$1.554",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi Pro Latest \u2014 input $0.207\u2192$0.2298 \u00b7 cached $0.155\u2192$0.1721 \u00b7 output $8.1\u2192$8.991"
+      ]
     }
   ],
   "copilot": [
@@ -3600,6 +3622,62 @@
         "\u2192 Eden AI \u00b7 minimax-m3.1-flash \u2014 input $0.135\u2192$0.075 \u00b7 cached $0.015\u2192$0.0075 \u00b7 output $0.54\u2192$0.3",
         "\u2192 Empirio Labs \u00b7 DeepSeek V4.1 Flash 1017 \u2014 cached $0.02\u2192$0.006",
         "\u2026 and 18 more"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "changes": [
+        "\u2212 Kilo: Anthropic: Claude Mythos 5",
+        "\u2212 Kilo: Anthropic: Claude Mythos 5.1",
+        "\u2212 Kilo: Anthropic: Claude Mythos 5.2",
+        "\u2212 Kilo: Mistral: Mistral Codestral",
+        "\u2212 Kilo: Mistral: Codestral 2508",
+        "\u2212 nano-gpt: DeepSeek V3.1 Terminus",
+        "\u2212 nano-gpt: DeepSeek V3.1 Terminus (Thinking)",
+        "\u2212 Requesty: nvidia-nemotron-3-ultra",
+        "\u2212 Requesty: nvidia-nemotron-3-ultra",
+        "+ Kilo: Reflection: Beam 1.0 Contributor",
+        "+ Kilo: Thinking Machines: Inkling 2 Small (TEE)",
+        "+ Kilo: Z.ai: GLM 5.3 (TEE)",
+        "+ Kilo: Z.ai: GLM Latest (TEE)",
+        "+ OpenRouter: Thinking Machines: Inkling 2 Small (TEE)",
+        "+ OpenRouter: Z.ai: GLM 5.3 (TEE)",
+        "+ OpenRouter: Z.ai: GLM Latest (TEE)",
+        "\u2192 Chutes \u00b7 zai-org/GLM-5.1-TEE \u2014 input $0.94\u2192$1.25 \u00b7 cached $0.1701\u2192$0.2 \u00b7 output $2.95\u2192$4",
+        "\u2192 Eden AI \u00b7 minimax-m3.1-flash \u2014 input $0.075\u2192$0.135 \u00b7 cached $0.0075\u2192$0.015 \u00b7 output $0.3\u2192$0.54",
+        "\u2192 Eden AI \u00b7 ~deepseek-v4-flash-latest \u2014 input $0.06\u2192$0.14 \u00b7 cached $0.015\u2192$0.0042 \u00b7 output $0.18\u2192$0.42",
+        "\u2192 Eden AI \u00b7 ~kimi-latest \u2014 input $2.85\u2192$4.4 \u00b7 cached $0.285\u2192$0.22 \u00b7 output $14.25\u2192$22",
+        "\u2192 Kilo \u00b7 Google: Gemini 4 Neon (Fast) \u2014 input $5.4\u2192$6 \u00b7 cached $0.27\u2192$0.3 \u00b7 output $27\u2192$30",
+        "\u2192 Kilo \u00b7 Google: Gemma 3 27B \u2014 cached $0.04\u2192$0.08 \u00b7 output $0.45\u2192$0.16",
+        "\u2192 Kilo \u00b7 MoonshotAI: Kimi K2.5 \u2014 cached $0.15\u2192$0.1",
+        "\u2192 Kilo \u00b7 Qwen: Qwen3 235B A22B Instruct 2507 \u2014 input $0.09\u2192$0.14 \u00b7 cached $0.09\u2192$0.05 \u00b7 output $0.55\u2192$0.8",
+        "\u2192 Kilo \u00b7 Qwen: Qwen3.8 27B (TEE) \u2014 input $0.075\u2192$0.04 \u00b7 cached $0.0204\u2192$0.01632 \u00b7 output $1.56\u2192$1.25",
+        "\u2192 Kilo \u00b7 SubQ Savant 1.4 \u2014 input free\u2192$0.05 \u00b7 cached free\u2192$0.005 \u00b7 output free\u2192$0.25",
+        "\u2192 Kilo \u00b7 Z.ai: GLM 5.1 (TEE) \u2014 input $0.94\u2192$1.25 \u00b7 cached $0.1701\u2192$0.2 \u00b7 output $2.95\u2192$4",
+        "\u2192 LLM Gateway \u00b7 GLM-5.4 \u2014 input $1.4\u2192$1.2 \u00b7 cached $0.26\u2192$0.22 \u00b7 output $4.4\u2192$4",
+        "\u2192 LLM Gateway \u00b7 Inkling 2 Mini \u2014 input $0.075\u2192$0.06 \u00b7 cached $0.015\u2192$0.012 \u00b7 output $0.3\u2192$0.24",
+        "\u2192 LLM Gateway \u00b7 Inkling 2 Small \u2014 input $0.3\u2192$0.15 \u00b7 output $1\u2192$0.5",
+        "\u2192 LLM Gateway \u00b7 Qwen3.5 9B \u2014 input $0.1\u2192$0.085 \u00b7 cached $0.015\u2192$0.0765 \u00b7 output $0.15\u2192$0.125",
+        "\u2192 LLM Gateway \u00b7 Qwen3.6 35B A3B \u2014 input $0.375\u2192$0.12 \u00b7 cached free\u2192$0.108 \u00b7 output $2.25\u2192$0.9",
+        "\u2192 nano-gpt \u00b7 Gemma 4 26B A4B Thinking \u2014 input $0.05625\u2192$0.075 \u00b7 cached $0.02813\u2192$0.0375 \u00b7 output $0.1688\u2192$0.225",
+        "\u2192 nano-gpt \u00b7 Kimi K3 \u2014 cached $0.13\u2192$0.1443 \u00b7 output $9.6\u2192$10.66",
+        "\u2192 nano-gpt \u00b7 OrcaCyber K3.1 Pro \u2014 input $2\u2192$2.5 \u00b7 cached $0.35\u2192$0.5",
+        "\u2192 nano-gpt \u00b7 Inkling 2 Small \u2014 input $0.15\u2192$0.3 \u00b7 cached $0.03\u2192$0.0001 \u00b7 output $0.5\u2192$1",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4 Pro 0423 \u2014 input $0.8812\u2192$0.8882",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash \u2014 input $0.05\u2192$0.13 \u00b7 cached $0.018\u2192$0.002 \u00b7 output $0.48\u2192$0.59",
+        "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek V4.1 Flash 1214 (batch) \u2014 input $0.05\u2192$0.045 \u00b7 cached free\u2192$0.002 \u00b7 output $0.15\u2192$0.196",
+        "\u2192 OpenRouter \u00b7 Google: Gemma 3 27B \u2014 cached $0.04\u2192$0.08 \u00b7 output $0.45\u2192$0.16",
+        "\u2192 OpenRouter \u00b7 Google: Gemma 4 26B A4B \u2014 input $0.05625\u2192$0.075 \u00b7 cached $0.02813\u2192$0.0375 \u00b7 output $0.1688\u2192$0.225",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K2.5 \u2014 input $0.5\u2192$0.6 \u00b7 cached $0.15\u2192$0.1 \u00b7 output $2.5\u2192$3",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi K3.1 Pro \u2014 input $0.207\u2192$0.2298 \u00b7 cached $0.155\u2192$0.1721 \u00b7 output $8.1\u2192$8.991",
+        "\u2192 OpenRouter \u00b7 NVIDIA: Nemotron 3.5 Lightning \u2014 input $0.02\u2192$0.025 \u00b7 cached $0.01\u2192$0.005 \u00b7 output $0.096\u2192$0.1",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3 235B A22B Instruct 2507 \u2014 input $0.09\u2192$0.14 \u00b7 cached $0.09\u2192$0.05 \u00b7 output $0.55\u2192$0.8",
+        "\u2192 OpenRouter \u00b7 Qwen: Qwen3.8 27B (TEE) \u2014 input $0.075\u2192$0.04 \u00b7 cached $0.0204\u2192$0.01632 \u00b7 output $1.56\u2192$1.25",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.1 \u2014 input $0.94\u2192$0.966 \u00b7 cached $0.1701\u2192$0.1794 \u00b7 output $2.95\u2192$3.036",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.1 (TEE) \u2014 input $0.94\u2192$1.25 \u00b7 cached $0.1701\u2192$0.2 \u00b7 output $2.95\u2192$4",
+        "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 \u2014 input $0.0697\u2192$0.0774 \u00b7 cached $0.0689\u2192$0.0765 \u00b7 output $1.4\u2192$1.554",
+        "\u2192 OpenRouter \u00b7 MoonshotAI: Kimi Pro Latest \u2014 input $0.207\u2192$0.2298 \u00b7 cached $0.155\u2192$0.1721 \u00b7 output $8.1\u2192$8.991",
+        "\u2026 and 3 more"
       ]
     }
   ]
