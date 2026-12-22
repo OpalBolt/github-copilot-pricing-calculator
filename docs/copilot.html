@@ -1610,7 +1610,28 @@
     
 <div class="changelog">
   
-  <p class="changelog-intro">Newest first · 11 recorded days of change. Entries appear automatically whenever the daily data fetch changes a price, model, or plan.</p>
+  <p class="changelog-intro">Newest first · 12 recorded days of change. Entries appear automatically whenever the daily data fetch changes a price, model, or plan.</p>
+  
+  <div class="changelog-entry">
+    <h3 class="changelog-date">2026-12-22</h3>
+    
+      
+      <h4 class="changelog-group-title cl-add-h">Added <span class="changelog-count">2</span></h4>
+      <ul class="changelog-list">
+        
+        <li>Claude Opus 5.6 (in $4 · out $20)</li>
+        
+        <li>Claude Sonnet 5.6 (in $2 · out $10)</li>
+        
+      </ul>
+      
+    
+      
+    
+      
+    
+    
+  </div>
   
   <div class="changelog-entry">
     <h3 class="changelog-date">2026-12-19</h3>
@@ -1900,8 +1921,8 @@
 </div>
 
 <script>
-  // ── Pricing data (fetched 2026-12-21) ──
-  const FETCH_DATE = '2026-12-21';
+  // ── Pricing data (fetched 2026-12-22) ──
+  const FETCH_DATE = '2026-12-22';
   document.getElementById('fetch-date').textContent = FETCH_DATE;
 
   // All rates $ per 1M tokens
@@ -2342,6 +2363,21 @@
     "furtherReadingUrl": "https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf"
   },
   {
+    "name": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "category": "Powerful",
+    "status": "GA",
+    "tier": "Default",
+    "input": 4.0,
+    "cached": 0.2,
+    "cacheWrite": 5.0,
+    "output": 20.0,
+    "footnote": null,
+    "taskArea": "Agentic coding, long-running tasks, and complex knowledge work",
+    "excelsAt": "Terminal and multistep coding tasks in fewer steps than Claude Opus 5.5",
+    "furtherReadingUrl": ""
+  },
+  {
     "name": "Claude Sonnet 5",
     "provider": "Anthropic",
     "category": "Versatile",
@@ -2370,6 +2406,21 @@
     "taskArea": "General-purpose coding and agent tasks",
     "excelsAt": "Efficient task completion with fewer steps, tokens, and tool calls",
     "furtherReadingUrl": "https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf"
+  },
+  {
+    "name": "Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "category": "Versatile",
+    "status": "GA",
+    "tier": "Default",
+    "input": 2.0,
+    "cached": 0.1,
+    "cacheWrite": 2.5,
+    "output": 10.0,
+    "footnote": null,
+    "taskArea": "Everyday coding, agentic work, and knowledge work",
+    "excelsAt": "Terminal and multistep coding tasks in fewer steps than Claude Sonnet 5.5",
+    "furtherReadingUrl": ""
   },
   {
     "name": "Claude Fable 5.1",

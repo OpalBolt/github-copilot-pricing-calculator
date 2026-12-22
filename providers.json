@@ -362,7 +362,7 @@
           "input": 1,
           "input_cache": 0.1,
           "output": 2.7,
-          "monthly_limit_usd": 60.0,
+          "monthly_limit_usd": 15.0,
           "default_visible": false
         },
         {

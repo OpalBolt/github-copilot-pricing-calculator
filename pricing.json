@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-21",
+  "fetchDate": "2026-12-22",
   "models": [
     {
       "provider": "OpenAI",
@@ -351,6 +351,18 @@
     },
     {
       "provider": "Anthropic",
+      "Model": "Claude Opus 5.6",
+      "Release status": "GA",
+      "Category": "Powerful",
+      "Tier": "Default",
+      "Threshold (input tokens)": "Not applicable",
+      "Input": 4.0,
+      "Cached input": 0.2,
+      "Cache write": 5.0,
+      "Output": 20.0
+    },
+    {
+      "provider": "Anthropic",
       "Model": "Claude Sonnet 5",
       "Release status": "GA",
       "Category": "Versatile",
@@ -364,6 +376,18 @@
     {
       "provider": "Anthropic",
       "Model": "Claude Sonnet 5.5",
+      "Release status": "GA",
+      "Category": "Versatile",
+      "Tier": "Default",
+      "Threshold (input tokens)": "Not applicable",
+      "Input": 2.0,
+      "Cached input": 0.1,
+      "Cache write": 2.5,
+      "Output": 10.0
+    },
+    {
+      "provider": "Anthropic",
+      "Model": "Claude Sonnet 5.6",
       "Release status": "GA",
       "Category": "Versatile",
       "Tier": "Default",

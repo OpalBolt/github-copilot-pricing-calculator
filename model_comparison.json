@@ -1,5 +1,5 @@
 {
-  "fetchDate": "2026-12-21",
+  "fetchDate": "2026-12-22",
   "summary": [
     {
       "model": "GPT-5.3-Codex",
@@ -121,6 +121,13 @@
       "furtherReadingUrl": "https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf"
     },
     {
+      "model": "Claude Opus 5.6",
+      "taskArea": "Agentic coding, long-running tasks, and complex knowledge work",
+      "excelsAt": "Terminal and multistep coding tasks in fewer steps than Claude Opus 5.5",
+      "furtherReadingText": "",
+      "furtherReadingUrl": ""
+    },
+    {
       "model": "Claude Sonnet 4.6",
       "taskArea": "General-purpose coding and agent tasks",
       "excelsAt": "Complex problem-solving challenges, sophisticated reasoning",
@@ -140,6 +147,13 @@
       "excelsAt": "Efficient task completion with fewer steps, tokens, and tool calls",
       "furtherReadingText": "Claude Sonnet 5.5 model card",
       "furtherReadingUrl": "https://www-cdn.anthropic.com/870c8f525702625d2c62fc6dd04c857e3250bec1/Claude%20Sonnet%205.5%20System%20Card.pdf"
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "taskArea": "Everyday coding, agentic work, and knowledge work",
+      "excelsAt": "Terminal and multistep coding tasks in fewer steps than Claude Sonnet 5.5",
+      "furtherReadingText": "",
+      "furtherReadingUrl": ""
     },
     {
       "model": "Gemini 4 Carbon",
