@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:24:44.429673+00:00",
+  "generatedAt": "2026-12-23T13:01:39.355780+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
@@ -14,7 +14,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "euClaim": "EU catalog: providers based and regulated within the EU.",
       "id": "cortecs",
-      "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
+      "fetchedAt": "2026-12-23T13:01:39.355780+00:00",
       "stale": false
     },
     {
@@ -22,7 +22,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "euClaim": "EU handling is EUrouter's baseline routing guarantee.",
       "id": "eurouter",
-      "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
+      "fetchedAt": "2026-12-23T13:01:39.355780+00:00",
       "stale": false
     },
     {
@@ -31,7 +31,9 @@
       "euClaim": "EU regional routing; Business or Enterprise plan required.",
       "id": "openrouter",
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
     },
     {
       "name": "DeepSeek API",
@@ -40,7 +42,9 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "deepseek-direct",
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
     },
     {
       "name": "z.ai API",
@@ -49,7 +53,9 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "zai-direct",
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
     },
     {
       "name": "Claude API",
@@ -59,7 +65,9 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "claude-direct",
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
     },
     {
       "name": "OpenAI API",
@@ -69,13 +77,15 @@
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "openai-direct",
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
-      "stale": false
+      "stale": true,
+      "error": "ECB: The read operation timed out",
+      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
     }
   ],
   "omittedRouters": [
     {
       "id": "mistral",
-      "reason": "Mistral pricing page has no usable text models"
+      "reason": "ECB: The read operation timed out"
     }
   ],
   "offers": [
@@ -1468,14 +1478,14 @@
         "arkane"
       ],
       "default": {
-        "input": 0.238,
+        "input": 0.239,
         "cached": 0.06,
         "output": 0.286,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.238,
+        "input": 0.239,
         "cached": 0.06,
         "output": 0.286,
         "cachedFallback": false,
@@ -1520,16 +1530,16 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.143,
+        "input": 0.115,
         "cached": 0.003,
-        "output": 0.476,
+        "output": 0.477,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.143,
+        "input": 0.115,
         "cached": 0.003,
-        "output": 0.476,
+        "output": 0.477,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1690,14 +1700,14 @@
       "default": {
         "input": 0.191,
         "cached": 0.005,
-        "output": 0.572,
+        "output": 0.573,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.191,
         "cached": 0.005,
-        "output": 0.572,
+        "output": 0.573,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1740,16 +1750,16 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.143,
+        "input": 0.115,
         "cached": 0.003,
-        "output": 0.476,
+        "output": 0.477,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.143,
+        "input": 0.115,
         "cached": 0.003,
-        "output": 0.476,
+        "output": 0.477,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2532,84 +2542,6 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
-      "key": "cortecs:gemma-3-27b-it",
-      "router": "cortecs",
-      "routerName": "Cortecs",
-      "modelId": "gemma-3-27b-it",
-      "name": "gemma-3-27b-it",
-      "owner": "Google",
-      "description": "Gemma 3 is a family of lightweight, multimodal models from Google, supporting text and image inputs, multilingual capabilities, and a 131K context window.",
-      "releaseDate": null,
-      "contextSize": 131000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "providers": [
-        "Nebius"
-      ],
-      "euProviders": [
-        "Nebius"
-      ],
-      "default": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "eu": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "quantization": null,
-      "priceNote": "Model-level minimum price published by Cortecs."
-    },
-    {
-      "key": "cortecs:gemma-3-27b:latest",
-      "router": "cortecs",
-      "routerName": "Cortecs",
-      "modelId": "gemma-3-27b:latest",
-      "name": "gemma-3-27b:latest",
-      "owner": "Google",
-      "description": "Gemma 3 is a family of lightweight, multimodal models from Google, supporting text and image inputs, multilingual capabilities, and a 131K context window.",
-      "releaseDate": null,
-      "contextSize": 131000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": true,
-        "audio": false
-      },
-      "providers": [
-        "Nebius"
-      ],
-      "euProviders": [
-        "Nebius"
-      ],
-      "default": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "eu": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "quantization": null,
-      "priceNote": "Model-level minimum price published by Cortecs."
-    },
-    {
       "key": "cortecs:gemma-4-26b-a4b-it",
       "router": "cortecs",
       "routerName": "Cortecs",
@@ -2881,14 +2813,14 @@
       "default": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2933,16 +2865,16 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.476,
+        "input": 0.477,
         "cached": 0.143,
-        "output": 1.905,
+        "output": 1.908,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.476,
+        "input": 0.477,
         "cached": 0.143,
-        "output": 1.905,
+        "output": 1.908,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2987,14 +2919,14 @@
       "default": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.095,
         "cached": 0.017,
-        "output": 0.333,
+        "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4495,84 +4427,6 @@
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
-      "key": "cortecs:hermes-4-405b",
-      "router": "cortecs",
-      "routerName": "Cortecs",
-      "modelId": "hermes-4-405b",
-      "name": "hermes-4-405b",
-      "owner": "Nous Research",
-      "description": "Hermes 4 405B is a frontier hybrid-mode reasoning model built on Llama 3.1, optimized for advanced logic, math, coding, and structured output generation.",
-      "releaseDate": null,
-      "contextSize": 128000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [
-        "Nebius"
-      ],
-      "euProviders": [
-        "Nebius"
-      ],
-      "default": {
-        "input": 0.894,
-        "cached": 0.894,
-        "output": 2.683,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "eu": {
-        "input": 0.894,
-        "cached": 0.894,
-        "output": 2.683,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "quantization": null,
-      "priceNote": "Model-level minimum price published by Cortecs."
-    },
-    {
-      "key": "cortecs:hermes-4-405b:latest",
-      "router": "cortecs",
-      "routerName": "Cortecs",
-      "modelId": "hermes-4-405b:latest",
-      "name": "hermes-4-405b:latest",
-      "owner": "Nous Research",
-      "description": "Hermes 4 405B is a frontier hybrid-mode reasoning model built on Llama 3.1, optimized for advanced logic, math, coding, and structured output generation.",
-      "releaseDate": null,
-      "contextSize": 128000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [
-        "Nebius"
-      ],
-      "euProviders": [
-        "Nebius"
-      ],
-      "default": {
-        "input": 0.894,
-        "cached": 0.894,
-        "output": 2.683,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "eu": {
-        "input": 0.894,
-        "cached": 0.894,
-        "output": 2.683,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
-      "quantization": null,
-      "priceNote": "Model-level minimum price published by Cortecs."
-    },
-    {
       "key": "cortecs:hy4-flash",
       "router": "cortecs",
       "routerName": "Cortecs",
@@ -4833,16 +4687,16 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.679,
+        "input": 0.555,
         "cached": 0.143,
-        "output": 3.249,
+        "output": 3.254,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.679,
+        "input": 0.555,
         "cached": 0.143,
-        "output": 3.249,
+        "output": 3.254,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4872,16 +4726,16 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.6,
+        "input": 0.601,
         "cached": 0.143,
-        "output": 3.334,
+        "output": 3.34,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.6,
+        "input": 0.601,
         "cached": 0.143,
-        "output": 3.334,
+        "output": 3.34,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4911,16 +4765,16 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.6,
+        "input": 0.601,
         "cached": 0.143,
-        "output": 3.334,
+        "output": 3.34,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.6,
+        "input": 0.601,
         "cached": 0.143,
-        "output": 3.334,
+        "output": 3.34,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6307,26 +6161,17 @@
         "audio": false
       },
       "providers": [
-        "Nebius",
         "amazon_ireland"
       ],
-      "euProviders": [
-        "Nebius"
-      ],
+      "euProviders": [],
       "default": {
-        "input": 0.054,
-        "cached": 0.054,
-        "output": 0.215,
+        "input": 0.063,
+        "cached": 0.063,
+        "output": 0.25,
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
-      "eu": {
-        "input": 0.054,
-        "cached": 0.054,
-        "output": 0.215,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
+      "eu": null,
       "quantization": null,
       "priceNote": "Model-level minimum price published by Cortecs."
     },
@@ -6755,26 +6600,17 @@
         "audio": false
       },
       "providers": [
-        "Nebius",
         "amazon_ireland"
       ],
-      "euProviders": [
-        "Nebius"
-      ],
+      "euProviders": [],
       "default": {
-        "input": 0.054,
-        "cached": 0.054,
-        "output": 0.215,
+        "input": 0.063,
+        "cached": 0.063,
+        "output": 0.25,
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
-      "eu": {
-        "input": 0.054,
-        "cached": 0.054,
-        "output": 0.215,
-        "cachedFallback": true,
-        "nativeCurrency": "EUR"
-      },
+      "eu": null,
       "quantization": null,
       "priceNote": "Model-level minimum price published by Cortecs."
     },
@@ -6801,14 +6637,14 @@
         "substrate"
       ],
       "default": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
@@ -6840,14 +6676,14 @@
         "substrate"
       ],
       "default": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
@@ -6881,14 +6717,14 @@
       "default": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.429,
+        "output": 1.431,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.429,
+        "output": 1.431,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6920,14 +6756,14 @@
       "default": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.429,
+        "output": 1.431,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.137,
         "cached": 0.034,
-        "output": 1.429,
+        "output": 1.431,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -7115,14 +6951,14 @@
       "default": {
         "input": 0.095,
         "cached": 0.038,
-        "output": 0.381,
+        "output": 0.382,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.095,
         "cached": 0.038,
-        "output": 0.381,
+        "output": 0.382,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -7208,7 +7044,7 @@
       "owner": "Alibaba",
       "description": "Qwen3.6 35B A3B is a lightweight multimodal MoE model focused on efficient agentic coding, long-context reasoning, and visual understanding.",
       "releaseDate": null,
-      "contextSize": 262000,
+      "contextSize": 256000,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -7532,14 +7368,14 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
@@ -7929,7 +7765,7 @@
       "owner": "Alibaba",
       "description": "Qwen3.6 35B A3B is a lightweight multimodal MoE model focused on efficient agentic coding, long-context reasoning, and visual understanding.",
       "releaseDate": null,
-      "contextSize": 262000,
+      "contextSize": 256000,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -8000,14 +7836,14 @@
       "default": {
         "input": 0.095,
         "cached": 0.038,
-        "output": 0.381,
+        "output": 0.382,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.095,
         "cached": 0.038,
-        "output": 0.381,
+        "output": 0.382,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -8121,14 +7957,14 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.051,
+        "input": 0.052,
         "cached": 0.003,
         "output": 0.311,
         "cachedFallback": false,
@@ -9305,9 +9141,8 @@
         "audio": false
       },
       "providers": [
-        "Lyceum Technology GmbH",
         "Tensorix",
-        "Sference",
+        "Lyceum Technology GmbH",
         "Scaleway",
         "Melious",
         "Inceptron",
@@ -9315,9 +9150,8 @@
         "FlexAI"
       ],
       "euProviders": [
-        "Lyceum Technology GmbH",
         "Tensorix",
-        "Sference",
+        "Lyceum Technology GmbH",
         "Scaleway",
         "Melious",
         "Inceptron",
@@ -11807,25 +11641,25 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.5430092462874755,
+        "input": 0.5323620061641916,
         "cached": 0.14009526478005044,
         "output": 3.18483235266648,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.5814,
+          "input": 0.57,
           "cached": 0.15,
           "output": 3.41
         }
       },
       "eu": {
-        "input": 0.5430092462874755,
+        "input": 0.5323620061641916,
         "cached": 0.14009526478005044,
         "output": 3.18483235266648,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.5814,
+          "input": 0.57,
           "cached": 0.15,
           "output": 3.41
         }

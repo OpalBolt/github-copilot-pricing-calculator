@@ -148,6 +148,12 @@
       "changes": [
         "\u2192 OpenCode Go \u00b7 Step 5 \u2014 monthly limit $60\u2192$15"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "changes": [
+        "+ OpenCode Go \u00b7 Kimi K3.2 Flash (input $0.3 \u00b7 cached $0.006 \u00b7 output $1.2)"
+      ]
     }
   ],
   "router": [
@@ -1492,6 +1498,36 @@
         "\u2192 OpenRouter \u00b7 Z.ai: GLM 5.3 Flash \u2014 input $0.042\u2192$0.11 \u00b7 cached $0.041\u2192$0.02 \u00b7 output $0.184\u2192$0.6 \u00b7 eu cached $0.04\u2192$0.05",
         "\u2192 OpenRouter \u00b7 DeepSeek: DeepSeek Flash Latest \u2014 cached $0.0165\u2192$0.009 \u00b7 output $0.6\u2192$0.46",
         "\u2192 OpenRouter \u00b7 Z.ai: GLM Flash Latest \u2014 input $0.042\u2192$0.11 \u00b7 cached $0.041\u2192$0.02 \u00b7 output $0.184\u2192$0.6"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "changes": [
+        "\u2212 Cortecs: gemma-3-27b-it",
+        "\u2212 Cortecs: gemma-3-27b:latest",
+        "\u2212 Cortecs: hermes-4-405b",
+        "\u2212 Cortecs: hermes-4-405b:latest",
+        "\u2192 Cortecs \u00b7 deepseek-v4-flash-0731 \u2014 input $0.238\u2192$0.239 \u00b7 eu input $0.238\u2192$0.239",
+        "\u2192 Cortecs \u00b7 deepseek-v4-flash:latest \u2014 input $0.143\u2192$0.115 \u00b7 output $0.476\u2192$0.477 \u00b7 eu input $0.143\u2192$0.115 \u00b7 eu output $0.476\u2192$0.477",
+        "\u2192 Cortecs \u00b7 deepseek-v4.1-flash-1017 \u2014 output $0.572\u2192$0.573 \u00b7 eu output $0.572\u2192$0.573",
+        "\u2192 Cortecs \u00b7 deepseek-v4.1-flash-1214 \u2014 input $0.143\u2192$0.115 \u00b7 output $0.476\u2192$0.477 \u00b7 eu input $0.143\u2192$0.115 \u00b7 eu output $0.476\u2192$0.477",
+        "\u2192 Cortecs \u00b7 glm-5-flash:latest \u2014 output $0.333\u2192$0.334 \u00b7 eu output $0.333\u2192$0.334",
+        "\u2192 Cortecs \u00b7 glm-5.3 \u2014 input $0.476\u2192$0.477 \u00b7 output $1.905\u2192$1.908 \u00b7 eu input $0.476\u2192$0.477 \u00b7 eu output $1.905\u2192$1.908",
+        "\u2192 Cortecs \u00b7 glm-5.3-flash \u2014 output $0.333\u2192$0.334 \u00b7 eu output $0.333\u2192$0.334",
+        "\u2192 Cortecs \u00b7 kimi-k2.6 \u2014 input $0.679\u2192$0.555 \u00b7 output $3.249\u2192$3.254 \u00b7 eu input $0.679\u2192$0.555 \u00b7 eu output $3.249\u2192$3.254",
+        "\u2192 Cortecs \u00b7 kimi-k2.7-code \u2014 input $0.6\u2192$0.601 \u00b7 output $3.334\u2192$3.34 \u00b7 eu input $0.6\u2192$0.601 \u00b7 eu output $3.334\u2192$3.34",
+        "\u2192 Cortecs \u00b7 kimi-k2:latest \u2014 input $0.6\u2192$0.601 \u00b7 output $3.334\u2192$3.34 \u00b7 eu input $0.6\u2192$0.601 \u00b7 eu output $3.334\u2192$3.34",
+        "\u2192 Cortecs \u00b7 nemotron-3-nano:latest \u2014 input $0.054\u2192$0.063 \u00b7 cached $0.054\u2192$0.063 \u00b7 output $0.215\u2192$0.25",
+        "\u2192 Cortecs \u00b7 nvidia-nemotron-3-nano-30b-a3b \u2014 input $0.054\u2192$0.063 \u00b7 cached $0.054\u2192$0.063 \u00b7 output $0.215\u2192$0.25",
+        "\u2192 Cortecs \u00b7 orion-plus-27.1 \u2014 input $0.051\u2192$0.052 \u00b7 eu input $0.051\u2192$0.052",
+        "\u2192 Cortecs \u00b7 orion-plus:latest \u2014 input $0.051\u2192$0.052 \u00b7 eu input $0.051\u2192$0.052",
+        "\u2192 Cortecs \u00b7 orion-pro \u2014 output $1.429\u2192$1.431 \u00b7 eu output $1.429\u2192$1.431",
+        "\u2192 Cortecs \u00b7 orion-pro:latest \u2014 output $1.429\u2192$1.431 \u00b7 eu output $1.429\u2192$1.431",
+        "\u2192 Cortecs \u00b7 qwen-3-27b:latest \u2014 output $0.381\u2192$0.382 \u00b7 eu output $0.381\u2192$0.382",
+        "\u2192 Cortecs \u00b7 qwen-4-35b:latest \u2014 input $0.051\u2192$0.052 \u00b7 eu input $0.051\u2192$0.052",
+        "\u2192 Cortecs \u00b7 qwen3.8-27b \u2014 output $0.381\u2192$0.382 \u00b7 eu output $0.381\u2192$0.382",
+        "\u2192 Cortecs \u00b7 qwen4-35b-a3b \u2014 input $0.051\u2192$0.052 \u00b7 eu input $0.051\u2192$0.052",
+        "\u2192 EUrouter \u00b7 Kimi K2.6 \u2014 input $0.5814\u2192$0.57 \u00b7 eu input $0.5814\u2192$0.57"
       ]
     }
   ],
@@ -3791,6 +3827,62 @@
         "+ Kilo: MoonshotAI: Kimi K3.1 Pro (TEE)",
         "+ Kilo: Particle AI: Particle-1 (free)",
         "\u2026 and 104 more"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "changes": [
+        "\u2212 AI/ML API: Qwen4 35B A3B Uncensored",
+        "\u2212 Cortecs: gemma-3-27b-it",
+        "\u2212 Cortecs: gemma-3-27b:latest",
+        "\u2212 Cortecs: hermes-4-405b",
+        "\u2212 Cortecs: hermes-4-405b:latest",
+        "\u2212 Kilo: Nous: Hermes 4 405B",
+        "\u2212 Kilo: NVIDIA: Nemotron 3 Nano 30B A3B",
+        "\u2212 Kilo: ScaleDown: Toolcall Fast (free)",
+        "\u2212 Meta: Muse Spark",
+        "\u2212 Meta: Muse Wonder",
+        "\u2212 nano-gpt: EVA-Qwen2.5-32B-v0.2",
+        "\u2212 nano-gpt: Qwen SEA-LION v4 32B",
+        "\u2212 nano-gpt: Qwen 2.5 32B Abliterated",
+        "\u2212 nano-gpt: LFM2.5 2.6B",
+        "\u2212 nano-gpt: Phi 4 Mini",
+        "\u2212 nano-gpt: Qwen 3.8 27B Swift",
+        "\u2212 nano-gpt: Assistant Pepe 32B",
+        "\u2212 nano-gpt: Veiled Calla 12B",
+        "\u2212 nano-gpt: Artemis 31B v1.2",
+        "\u2212 Novita: Ling 3.0 Flash",
+        "\u2212 Novita: Ling 3.0 Flash Fin",
+        "\u2212 Novita: Ling 3.0 Flash Sante",
+        "\u2212 Novita: Ling 3.0 Flash VL",
+        "\u2212 OpenRouter: inclusionAI: Ling 3.0 Flash",
+        "\u2212 OpenRouter: Nous: Hermes 4 405B",
+        "\u2212 OpenRouter: NVIDIA: Nemotron 3 Nano 30B A3B",
+        "\u2212 OpenRouter: ScaleDown: Toolcall Fast (free)",
+        "\u2212 Requesty: claude-fable-5",
+        "\u2212 Requesty: minimax-m3",
+        "\u2212 Requesty: gemini-3-pro-image",
+        "\u2212 Requesty: gemini-3.5-flash",
+        "\u2212 Requesty: glm-5.2",
+        "\u2212 Requesty: glm-5.2",
+        "\u2212 Venice: DeepSeek V4.1 Flash",
+        "\u2212 Venice: NVIDIA Nemotron 3 Ultra",
+        "+ Hyper: DeepSeek V4.1 Flash 1214 (Economy)",
+        "+ Hyper: GLM-5.4 (Economy)",
+        "+ LLM Gateway: Arrow 2",
+        "+ LLM Gateway: Arrow 2 Telos",
+        "+ LLM Gateway: Arrow 2.5",
+        "+ LLM Gateway: Arrow 2.5 Telos",
+        "+ LLM Gateway: DeepSeek V4.1 Flash 1214 Uncensored (HeimdaLLM)",
+        "+ nano-gpt: DeepSeek V4.1 Flash 1214 Uncensored (FP8)",
+        "+ nano-gpt: DeepSeek V4.1 Flash 1214 Uncensored (FP8) Thinking",
+        "+ nano-gpt: DeepSeek V4.1 Flash 1214 Abliterated (CoralBricks)",
+        "+ nano-gpt: Qwen4 35B A3B Heretic (Creekside)",
+        "+ NEAR AI: Gemini Helium",
+        "+ OfoxAI: Google: Gemini 4 Carbon",
+        "+ OfoxAI: Google: Gemini 4 Neon",
+        "+ OpenRouter: Anthropic: Claude Opus 5.6 (batch)",
+        "\u2026 and 83 more"
       ]
     }
   ]
