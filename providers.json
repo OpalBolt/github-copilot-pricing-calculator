@@ -366,8 +366,8 @@
           "default_visible": false
         },
         {
-          "id": "hy4-flash",
-          "name": "Hy4 flash",
+          "id": "hy4-1-flash",
+          "name": "Hy4.1 flash",
           "input": 0.07,
           "input_cache": 0.003,
           "output": 0.281,
@@ -399,15 +399,6 @@
           "input_cache": 0.05,
           "output": 3.1,
           "monthly_limit_usd": 15.0,
-          "default_visible": false
-        },
-        {
-          "id": "subq-savant-1-4-free",
-          "name": "SubQ Savant 1.4 Free",
-          "input": 0,
-          "input_cache": 0,
-          "output": 0,
-          "monthly_limit_usd": null,
           "default_visible": false
         },
         {
@@ -453,6 +444,24 @@
           "input_cache": 0.006,
           "output": 1.2,
           "monthly_limit_usd": 15.0,
+          "default_visible": false
+        },
+        {
+          "id": "subq-savant-1-4",
+          "name": "SubQ Savant 1.4",
+          "input": 0.1,
+          "input_cache": 0.01,
+          "output": 0.5,
+          "monthly_limit_usd": 30.0,
+          "default_visible": false
+        },
+        {
+          "id": "subq-savant-1-5",
+          "name": "SubQ Savant 1.5",
+          "input": 0.1,
+          "input_cache": 0.01,
+          "output": 0.5,
+          "monthly_limit_usd": 30.0,
           "default_visible": false
         }
       ]

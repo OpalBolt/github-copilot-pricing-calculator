@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:01:39.355780+00:00",
+  "generatedAt": "2026-12-24T13:09:59.322930+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
@@ -14,7 +14,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "euClaim": "EU catalog: providers based and regulated within the EU.",
       "id": "cortecs",
-      "fetchedAt": "2026-12-23T13:01:39.355780+00:00",
+      "fetchedAt": "2026-12-24T13:09:59.322930+00:00",
       "stale": false
     },
     {
@@ -22,7 +22,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "euClaim": "EU handling is EUrouter's baseline routing guarantee.",
       "id": "eurouter",
-      "fetchedAt": "2026-12-23T13:01:39.355780+00:00",
+      "fetchedAt": "2026-12-24T13:09:59.322930+00:00",
       "stale": false
     },
     {
@@ -33,7 +33,7 @@
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
       "stale": true,
       "error": "ECB: The read operation timed out",
-      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
+      "fallbackAttemptedAt": "2026-12-24T13:09:59.322930+00:00"
     },
     {
       "name": "DeepSeek API",
@@ -44,7 +44,7 @@
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
       "stale": true,
       "error": "ECB: The read operation timed out",
-      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
+      "fallbackAttemptedAt": "2026-12-24T13:09:59.322930+00:00"
     },
     {
       "name": "z.ai API",
@@ -55,7 +55,7 @@
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
       "stale": true,
       "error": "ECB: The read operation timed out",
-      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
+      "fallbackAttemptedAt": "2026-12-24T13:09:59.322930+00:00"
     },
     {
       "name": "Claude API",
@@ -67,7 +67,7 @@
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
       "stale": true,
       "error": "ECB: The read operation timed out",
-      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
+      "fallbackAttemptedAt": "2026-12-24T13:09:59.322930+00:00"
     },
     {
       "name": "OpenAI API",
@@ -79,7 +79,7 @@
       "fetchedAt": "2026-12-22T13:24:44.429673+00:00",
       "stale": true,
       "error": "ECB: The read operation timed out",
-      "fallbackAttemptedAt": "2026-12-23T13:01:39.355780+00:00"
+      "fallbackAttemptedAt": "2026-12-24T13:09:59.322930+00:00"
     }
   ],
   "omittedRouters": [
@@ -1469,7 +1469,6 @@
       "providers": [
         "Tensorix",
         "Scaleway",
-        "sference",
         "arkane"
       ],
       "euProviders": [
@@ -1480,14 +1479,14 @@
       "default": {
         "input": 0.239,
         "cached": 0.06,
-        "output": 0.286,
+        "output": 0.287,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.239,
         "cached": 0.06,
-        "output": 0.286,
+        "output": 0.287,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1532,14 +1531,14 @@
       "default": {
         "input": 0.115,
         "cached": 0.003,
-        "output": 0.477,
+        "output": 0.478,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.115,
         "cached": 0.003,
-        "output": 0.477,
+        "output": 0.478,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1555,7 +1554,7 @@
       "owner": "DeepSeek",
       "description": "DeepSeek-V4 is a Mixture-of-Experts model series featuring advanced attention mechanisms and large-scale training for efficient long-context reasoning and strong performance.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -1569,16 +1568,16 @@
         "arkane"
       ],
       "default": {
-        "input": 1.526,
-        "cached": 0.135,
-        "output": 3.052,
+        "input": 1.62,
+        "cached": 0.143,
+        "output": 3.24,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 1.526,
-        "cached": 0.135,
-        "output": 3.052,
+        "input": 1.62,
+        "cached": 0.143,
+        "output": 3.24,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1594,7 +1593,7 @@
       "owner": "DeepSeek",
       "description": "DeepSeek-V4 is a Mixture-of-Experts model series featuring advanced attention mechanisms and large-scale training for efficient long-context reasoning and strong performance.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -1608,16 +1607,16 @@
         "arkane"
       ],
       "default": {
-        "input": 1.526,
-        "cached": 0.135,
-        "output": 3.052,
+        "input": 1.62,
+        "cached": 0.143,
+        "output": 3.24,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 1.526,
-        "cached": 0.135,
-        "output": 3.052,
+        "input": 1.62,
+        "cached": 0.143,
+        "output": 3.24,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1647,16 +1646,16 @@
         "arkane"
       ],
       "default": {
-        "input": 0.269,
-        "cached": 0.067,
-        "output": 1.077,
+        "input": 0.286,
+        "cached": 0.071,
+        "output": 1.143,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.269,
-        "cached": 0.067,
-        "output": 1.077,
+        "input": 0.286,
+        "cached": 0.071,
+        "output": 1.143,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1698,20 +1697,20 @@
         "nebius_fast"
       ],
       "default": {
-        "input": 0.191,
-        "cached": 0.005,
-        "output": 0.573,
+        "input": 0.287,
+        "cached": 0.003,
+        "output": 0.43,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.191,
-        "cached": 0.005,
-        "output": 0.573,
+        "input": 0.287,
+        "cached": 0.003,
+        "output": 0.43,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
-      "quantization": null,
+      "quantization": "fp4",
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
@@ -1752,14 +1751,14 @@
       "default": {
         "input": 0.115,
         "cached": 0.003,
-        "output": 0.477,
+        "output": 0.478,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
         "input": 0.115,
         "cached": 0.003,
-        "output": 0.477,
+        "output": 0.478,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1851,16 +1850,16 @@
         "arkane"
       ],
       "default": {
-        "input": 0.916,
-        "cached": 0.027,
-        "output": 2.749,
+        "input": 0.953,
+        "cached": 0.029,
+        "output": 2.859,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.916,
-        "cached": 0.027,
-        "output": 2.749,
+        "input": 0.953,
+        "cached": 0.029,
+        "output": 2.859,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -1890,16 +1889,16 @@
         "arkane"
       ],
       "default": {
-        "input": 0.916,
-        "cached": 0.027,
-        "output": 2.749,
+        "input": 0.953,
+        "cached": 0.029,
+        "output": 2.859,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.916,
-        "cached": 0.027,
-        "output": 2.749,
+        "input": 0.953,
+        "cached": 0.029,
+        "output": 2.859,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2656,16 +2655,16 @@
         "berget"
       ],
       "default": {
-        "input": 0.2,
-        "cached": 0.2,
-        "output": 0.35,
+        "input": 0.21,
+        "cached": 0.21,
+        "output": 0.37,
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.2,
-        "cached": 0.2,
-        "output": 0.35,
+        "input": 0.21,
+        "cached": 0.21,
+        "output": 0.37,
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
@@ -2697,16 +2696,16 @@
         "berget"
       ],
       "default": {
-        "input": 0.2,
-        "cached": 0.2,
-        "output": 0.35,
+        "input": 0.21,
+        "cached": 0.21,
+        "output": 0.37,
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.2,
-        "cached": 0.2,
-        "output": 0.35,
+        "input": 0.21,
+        "cached": 0.21,
+        "output": 0.37,
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
@@ -2811,14 +2810,14 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.017,
         "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.017,
         "output": 0.334,
         "cachedFallback": false,
@@ -2865,16 +2864,16 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.477,
+        "input": 0.478,
         "cached": 0.143,
-        "output": 1.908,
+        "output": 1.91,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.477,
+        "input": 0.478,
         "cached": 0.143,
-        "output": 1.908,
+        "output": 1.91,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2917,14 +2916,14 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.017,
         "output": 0.334,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.017,
         "output": 0.334,
         "cachedFallback": false,
@@ -2951,23 +2950,27 @@
       },
       "providers": [
         "mistral",
-        "Nebius"
+        "Nebius",
+        "Tensorix",
+        "trustedtokens"
       ],
       "euProviders": [
         "mistral",
-        "Nebius"
+        "Nebius",
+        "Tensorix",
+        "trustedtokens"
       ],
       "default": {
-        "input": 1.283,
-        "cached": 0.238,
-        "output": 4.032,
+        "input": 1.334,
+        "cached": 0.248,
+        "output": 4.193,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 1.283,
-        "cached": 0.238,
-        "output": 4.032,
+        "input": 1.334,
+        "cached": 0.248,
+        "output": 4.193,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2992,23 +2995,27 @@
       },
       "providers": [
         "mistral",
-        "Nebius"
+        "Nebius",
+        "Tensorix",
+        "trustedtokens"
       ],
       "euProviders": [
         "mistral",
-        "Nebius"
+        "Nebius",
+        "Tensorix",
+        "trustedtokens"
       ],
       "default": {
-        "input": 1.283,
-        "cached": 0.238,
-        "output": 4.032,
+        "input": 1.334,
+        "cached": 0.248,
+        "output": 4.193,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 1.283,
-        "cached": 0.238,
-        "output": 4.032,
+        "input": 1.334,
+        "cached": 0.248,
+        "output": 4.193,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4472,7 +4479,7 @@
       "modelId": "hy4-flash:latest",
       "name": "hy4-flash:latest",
       "owner": "Tencent",
-      "description": "Hy4-flash is Tencent Hunyuan's efficient multimodal mixture-of-experts model for everyday productivity. It reads text and images and is tuned for document work, slides, deep search, simple frontend demos and computer use.",
+      "description": "Hy4.1 Flash is Tencent Hunyuan's updated multimodal mixture-of-experts model for everyday productivity. It improves on Hy4 Flash with stronger coding and overall task performance, reads text and images, and is tuned for document work, slides, deep search, simple frontend demos and computer use.",
       "releaseDate": null,
       "contextSize": 1048576,
       "capabilities": {
@@ -4501,7 +4508,46 @@
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
-      "quantization": null,
+      "quantization": "int4",
+      "priceNote": "Model-level minimum price published by Cortecs."
+    },
+    {
+      "key": "cortecs:hy4.1-flash",
+      "router": "cortecs",
+      "routerName": "Cortecs",
+      "modelId": "hy4.1-flash",
+      "name": "hy4.1-flash",
+      "owner": "Tencent",
+      "description": "Hy4.1 Flash is Tencent Hunyuan's updated multimodal mixture-of-experts model for everyday productivity. It improves on Hy4 Flash with stronger coding and overall task performance, reads text and images, and is tuned for document work, slides, deep search, simple frontend demos and computer use.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [
+        "trustedtokens"
+      ],
+      "euProviders": [
+        "trustedtokens"
+      ],
+      "default": {
+        "input": 0.3,
+        "cached": 0.06,
+        "output": 0.6,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "eu": {
+        "input": 0.3,
+        "cached": 0.06,
+        "output": 0.6,
+        "cachedFallback": false,
+        "nativeCurrency": "EUR"
+      },
+      "quantization": "int4",
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
@@ -4529,17 +4575,17 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.0,
-        "cached": 0.0,
-        "output": 0.0,
-        "cachedFallback": true,
+        "input": 0.071,
+        "cached": 0.014,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.0,
-        "cached": 0.0,
-        "output": 0.0,
-        "cachedFallback": true,
+        "input": 0.071,
+        "cached": 0.014,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "quantization": null,
@@ -4570,17 +4616,17 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.0,
-        "cached": 0.0,
-        "output": 0.0,
-        "cachedFallback": true,
+        "input": 0.071,
+        "cached": 0.014,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.0,
-        "cached": 0.0,
-        "output": 0.0,
-        "cachedFallback": true,
+        "input": 0.071,
+        "cached": 0.014,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "quantization": null,
@@ -4595,7 +4641,7 @@
       "owner": "Thinking Machines Lab",
       "description": "Inkling 2 Small is Thinking Machines Lab\u2019s open-weight multimodal MoE model, designed for agentic workflows, software engineering, and complex knowledge work.",
       "releaseDate": null,
-      "contextSize": 1048000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -4609,16 +4655,16 @@
         "Nebius"
       ],
       "default": {
-        "input": 0.275,
-        "cached": 0.055,
-        "output": 0.918,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 0.953,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.275,
-        "cached": 0.055,
-        "output": 0.918,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 0.953,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4634,7 +4680,7 @@
       "owner": "Thinking Machines Lab",
       "description": "Inkling 2 Small is Thinking Machines Lab\u2019s open-weight multimodal MoE model, designed for agentic workflows, software engineering, and complex knowledge work.",
       "releaseDate": null,
-      "contextSize": 1048000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -4648,16 +4694,16 @@
         "Nebius"
       ],
       "default": {
-        "input": 0.275,
-        "cached": 0.055,
-        "output": 0.918,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 0.953,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.275,
-        "cached": 0.055,
-        "output": 0.918,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 0.953,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4687,16 +4733,16 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.555,
+        "input": 0.544,
         "cached": 0.143,
-        "output": 3.254,
+        "output": 3.257,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.555,
+        "input": 0.544,
         "cached": 0.143,
-        "output": 3.254,
+        "output": 3.257,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4726,16 +4772,16 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.601,
+        "input": 0.602,
         "cached": 0.143,
-        "output": 3.34,
+        "output": 3.343,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.601,
+        "input": 0.602,
         "cached": 0.143,
-        "output": 3.34,
+        "output": 3.343,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4765,16 +4811,16 @@
         "Inceptron"
       ],
       "default": {
-        "input": 0.601,
+        "input": 0.602,
         "cached": 0.143,
-        "output": 3.34,
+        "output": 3.343,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.601,
+        "input": 0.602,
         "cached": 0.143,
-        "output": 3.34,
+        "output": 3.343,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4790,7 +4836,7 @@
       "owner": "Moonshot AI",
       "description": "Kimi K3 is a frontier open-weight multimodal model built for long-horizon reasoning, coding, and advanced agentic workflows.",
       "releaseDate": null,
-      "contextSize": 1024000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -4806,17 +4852,17 @@
         "arkane"
       ],
       "default": {
-        "input": 2.693,
-        "cached": 2.693,
-        "output": 13.464,
-        "cachedFallback": true,
+        "input": 2.859,
+        "cached": 0.286,
+        "output": 14.294,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 2.693,
-        "cached": 2.693,
-        "output": 13.464,
-        "cachedFallback": true,
+        "input": 2.859,
+        "cached": 0.286,
+        "output": 14.294,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "quantization": "fp4",
@@ -4849,16 +4895,16 @@
         "berget"
       ],
       "default": {
-        "input": 1.833,
-        "cached": 0.183,
-        "output": 9.164,
+        "input": 1.906,
+        "cached": 0.191,
+        "output": 9.529,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 1.833,
-        "cached": 0.183,
-        "output": 9.164,
+        "input": 1.906,
+        "cached": 0.191,
+        "output": 9.529,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -4892,16 +4938,16 @@
         "berget"
       ],
       "default": {
-        "input": 1.833,
-        "cached": 0.183,
-        "output": 9.164,
+        "input": 1.906,
+        "cached": 0.191,
+        "output": 9.529,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 1.833,
-        "cached": 0.183,
-        "output": 9.164,
+        "input": 1.906,
+        "cached": 0.191,
+        "output": 9.529,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -5205,7 +5251,7 @@
       "owner": "MiniMax AI",
       "description": "MiniMax M3 is a multimodal frontier model built for coding and agentic workflows, featuring ultra-long context and advanced tool-driven reasoning.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -5219,16 +5265,16 @@
         "arkane"
       ],
       "default": {
-        "input": 0.269,
-        "cached": 0.054,
-        "output": 1.077,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 1.143,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.269,
-        "cached": 0.054,
-        "output": 1.077,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 1.143,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -5244,7 +5290,7 @@
       "owner": "MiniMax AI",
       "description": "MiniMax M3.1 Flash - the speed-optimized model, delivering low-latency, cost-efficient inference while preserving strong reasoning, coding, and long-context handling for high-volume workloads.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -5258,16 +5304,16 @@
         "arkane"
       ],
       "default": {
-        "input": 0.137,
+        "input": 0.143,
         "cached": 0.014,
-        "output": 0.55,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.137,
+        "input": 0.143,
         "cached": 0.014,
-        "output": 0.55,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -5283,7 +5329,7 @@
       "owner": "MiniMax AI",
       "description": "MiniMax M3.1 Flash - the speed-optimized model, delivering low-latency, cost-efficient inference while preserving strong reasoning, coding, and long-context handling for high-volume workloads.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -5297,16 +5343,16 @@
         "arkane"
       ],
       "default": {
-        "input": 0.137,
+        "input": 0.143,
         "cached": 0.014,
-        "output": 0.55,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.137,
+        "input": 0.143,
         "cached": 0.014,
-        "output": 0.55,
+        "output": 0.572,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -5322,7 +5368,7 @@
       "owner": "MiniMax AI",
       "description": "MiniMax M3 is a multimodal frontier model built for coding and agentic workflows, featuring ultra-long context and advanced tool-driven reasoning.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -5336,16 +5382,16 @@
         "arkane"
       ],
       "default": {
-        "input": 0.269,
-        "cached": 0.054,
-        "output": 1.077,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 1.143,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.269,
-        "cached": 0.054,
-        "output": 1.077,
+        "input": 0.286,
+        "cached": 0.057,
+        "output": 1.143,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6128,16 +6174,16 @@
         "Nebius"
       ],
       "default": {
-        "input": 0.055,
-        "cached": 0.027,
-        "output": 0.22,
+        "input": 0.057,
+        "cached": 0.029,
+        "output": 0.229,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.055,
-        "cached": 0.027,
-        "output": 0.22,
+        "input": 0.057,
+        "cached": 0.029,
+        "output": 0.229,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6184,7 +6230,7 @@
       "owner": "NVIDIA",
       "description": "Nemotron 3.5 Super VL is an open-weight vision-language model built for long-context reasoning, autonomous agents, coding, and multimodal understanding.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -6200,16 +6246,16 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.183,
-        "cached": 0.037,
-        "output": 0.458,
+        "input": 0.15,
+        "cached": 0.02,
+        "output": 0.5,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.183,
-        "cached": 0.037,
-        "output": 0.458,
+        "input": 0.15,
+        "cached": 0.02,
+        "output": 0.5,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6239,16 +6285,16 @@
         "Nebius"
       ],
       "default": {
-        "input": 0.055,
-        "cached": 0.027,
-        "output": 0.22,
+        "input": 0.057,
+        "cached": 0.029,
+        "output": 0.229,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.055,
-        "cached": 0.027,
-        "output": 0.22,
+        "input": 0.057,
+        "cached": 0.029,
+        "output": 0.229,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6264,7 +6310,7 @@
       "owner": "NVIDIA",
       "description": "Nemotron 3.5 Super VL is an open-weight vision-language model built for long-context reasoning, autonomous agents, coding, and multimodal understanding.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -6280,16 +6326,16 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.183,
-        "cached": 0.037,
-        "output": 0.458,
+        "input": 0.15,
+        "cached": 0.02,
+        "output": 0.5,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.183,
-        "cached": 0.037,
-        "output": 0.458,
+        "input": 0.15,
+        "cached": 0.02,
+        "output": 0.5,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6715,16 +6761,16 @@
         "substrate"
       ],
       "default": {
-        "input": 0.137,
+        "input": 0.138,
         "cached": 0.034,
-        "output": 1.431,
+        "output": 1.433,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.137,
+        "input": 0.138,
         "cached": 0.034,
-        "output": 1.431,
+        "output": 1.433,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6754,16 +6800,16 @@
         "substrate"
       ],
       "default": {
-        "input": 0.137,
+        "input": 0.138,
         "cached": 0.034,
-        "output": 1.431,
+        "output": 1.433,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.137,
+        "input": 0.138,
         "cached": 0.034,
-        "output": 1.431,
+        "output": 1.433,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -6921,7 +6967,7 @@
       "owner": "Alibaba",
       "description": "Qwen3.8 27B is a compact open-weight multimodal model optimized for efficient reasoning, coding, and agentic workflows on local hardware.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -6949,14 +6995,14 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.038,
         "output": 0.382,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.038,
         "output": 0.382,
         "cachedFallback": false,
@@ -6974,7 +7020,7 @@
       "owner": "Alibaba",
       "description": "Qwen3-30B-A3B-Instruct-2507 is an advanced Mixture-of-Experts model optimized for reasoning, coding, and multilingual instruction following.",
       "releaseDate": null,
-      "contextSize": 262000,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": false,
         "tools": true,
@@ -6988,17 +7034,17 @@
         "Nebius"
       ],
       "default": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
+        "input": 0.095,
+        "cached": 0.095,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
+        "input": 0.095,
+        "cached": 0.095,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "quantization": null,
@@ -7116,7 +7162,7 @@
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
-      "quantization": "fp4",
+      "quantization": null,
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
@@ -7157,7 +7203,7 @@
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
-      "quantization": null,
+      "quantization": "int4",
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
@@ -7471,7 +7517,7 @@
       "owner": "Alibaba",
       "description": "Qwen3-30B-A3B-Instruct-2507 is an advanced Mixture-of-Experts model optimized for reasoning, coding, and multilingual instruction following.",
       "releaseDate": null,
-      "contextSize": 262000,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": false,
         "tools": true,
@@ -7485,17 +7531,17 @@
         "Nebius"
       ],
       "default": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
+        "input": 0.095,
+        "cached": 0.095,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.089,
-        "cached": 0.089,
-        "output": 0.268,
-        "cachedFallback": true,
+        "input": 0.095,
+        "cached": 0.095,
+        "output": 0.286,
+        "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "quantization": null,
@@ -7673,7 +7719,7 @@
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
-      "quantization": "fp4",
+      "quantization": null,
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
@@ -7714,7 +7760,7 @@
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
-      "quantization": null,
+      "quantization": "int4",
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
@@ -7753,7 +7799,7 @@
         "cachedFallback": true,
         "nativeCurrency": "EUR"
       },
-      "quantization": "fp4",
+      "quantization": null,
       "priceNote": "Model-level minimum price published by Cortecs."
     },
     {
@@ -7806,7 +7852,7 @@
       "owner": "Alibaba",
       "description": "Qwen3.8 27B is a compact open-weight multimodal model optimized for efficient reasoning, coding, and agentic workflows on local hardware.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -7834,14 +7880,14 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.038,
         "output": 0.382,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.095,
+        "input": 0.096,
         "cached": 0.038,
         "output": 0.382,
         "cachedFallback": false,
