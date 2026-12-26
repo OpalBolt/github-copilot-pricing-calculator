@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:59:53.824466+00:00",
+  "generatedAt": "2026-12-26T12:21:54.599313+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-12-11",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-12-12",
     "observationDate": "2026-12-24",
     "usdPerEur": 1.0695
   },
@@ -15,7 +15,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "id": "cortecs",
       "nativeCurrency": "EUR",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -24,7 +24,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "id": "eurouter",
       "nativeCurrency": "mixed",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -33,7 +33,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "id": "openrouter",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -42,7 +42,7 @@
       "source": "https://opencode.ai/zen/v1/models",
       "id": "opencode",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -51,7 +51,7 @@
       "source": "https://api.deepinfra.com/v1/models",
       "nativeCurrency": "USD",
       "id": "deepinfra",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -60,7 +60,7 @@
       "source": "https://api.novita.ai/v3/openai/models",
       "nativeCurrency": "USD",
       "id": "novita",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -69,7 +69,7 @@
       "source": "https://router.requesty.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "requesty",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -78,7 +78,7 @@
       "source": "https://ai-gateway.vercel.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "vercel-gateway",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -87,7 +87,7 @@
       "source": "https://api.kilo.ai/api/gateway/models",
       "nativeCurrency": "USD",
       "id": "kilo",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -96,7 +96,7 @@
       "source": "https://nano-gpt.com/api/v1/models?detailed=true",
       "nativeCurrency": "USD",
       "id": "nano-gpt",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -105,7 +105,7 @@
       "source": "https://llm.chutes.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "chutes",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -114,7 +114,7 @@
       "source": "https://api.llmgateway.io/v1/models",
       "nativeCurrency": "USD",
       "id": "llmgateway",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -123,7 +123,7 @@
       "source": "https://api.aiand.com/v1/models",
       "nativeCurrency": "USD",
       "id": "aiand",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -132,7 +132,7 @@
       "source": "https://api.aimlapi.com/v1/models?include=pricing,modalities",
       "nativeCurrency": "USD",
       "id": "aimlapi",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -141,7 +141,7 @@
       "source": "https://api.ambient.xyz/v1/models",
       "nativeCurrency": "USD",
       "id": "ambient",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -150,7 +150,7 @@
       "source": "https://www.crossmodel.ai/api/models",
       "nativeCurrency": "USD",
       "id": "crossmodel",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -159,7 +159,7 @@
       "source": "https://api.edenai.run/v3/models",
       "nativeCurrency": "USD",
       "id": "edenai",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -168,7 +168,7 @@
       "source": "https://api.empiriolabs.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "empiriolabs",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -177,7 +177,7 @@
       "source": "https://api.engy.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "engy",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -186,7 +186,7 @@
       "source": "https://api.friendli.ai/serverless/v1/models",
       "nativeCurrency": "USD",
       "id": "friendli",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -195,7 +195,7 @@
       "source": "https://hyper.charm.land/v1/models",
       "nativeCurrency": "USD",
       "id": "hyper",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -204,7 +204,7 @@
       "source": "https://api.inceptron.io/v1/models",
       "nativeCurrency": "USD",
       "id": "inceptron",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -213,7 +213,7 @@
       "source": "https://cloud-api.near.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "nearai",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -222,7 +222,7 @@
       "source": "https://api.ofox.ai/v2/models/catalog?include=provider_price&limit=500",
       "nativeCurrency": "USD",
       "id": "ofox",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -231,7 +231,7 @@
       "source": "https://api.fastino.ai/v1/models",
       "nativeCurrency": "USD",
       "id": "pioneer",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -240,7 +240,7 @@
       "source": "https://api.pinference.ai/api/v1/models",
       "nativeCurrency": "USD",
       "id": "prime",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -249,7 +249,7 @@
       "source": "https://inference.tinfoil.sh/v1/models",
       "nativeCurrency": "USD",
       "id": "tinfoil",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -258,7 +258,7 @@
       "source": "https://api.venice.ai/api/v1/models?type=text",
       "nativeCurrency": "USD",
       "id": "venice",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -267,7 +267,7 @@
       "sellerKind": "first-party",
       "id": "deepseek-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -276,7 +276,7 @@
       "sellerKind": "first-party",
       "id": "zai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -285,7 +285,7 @@
       "sellerKind": "first-party",
       "id": "claude-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -294,7 +294,7 @@
       "sellerKind": "first-party",
       "id": "openai-direct",
       "nativeCurrency": "USD",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     },
     {
@@ -303,7 +303,7 @@
       "source": "https://docs.x.ai/developers/pricing.md",
       "nativeCurrency": "USD",
       "id": "xai",
-      "fetchedAt": "2026-12-25T12:59:53.824466+00:00",
+      "fetchedAt": "2026-12-26T12:21:54.599313+00:00",
       "stale": false
     }
   ],
@@ -815,37 +815,6 @@
       "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
     },
     {
-      "key": "aimlapi:aimlapi/ergo-1.0-uncensored",
-      "seller": "aimlapi",
-      "sellerName": "AI/ML API",
-      "modelId": "aimlapi/ergo-1.0-uncensored",
-      "name": "Ergo 1.0 Uncensored",
-      "creator": "Amazon",
-      "description": "Ergo 1.0 is Amazon's open-weight mixture-of-experts model for coding agents: 1.1T total and 55B active parameters, with a 1M-token context. This build has the refusal behavior removed by editing attention weights only; the experts are Amazon's, unchanged. Its author reports 2 refusals in 100 held-out harmful prompts, against 100 for the base model. It reasons before answering on some prompts and supports tool calls. Output is not moderated, so the caller keeps the only review.",
-      "releaseDate": null,
-      "contextSize": 1000000,
-      "capabilities": {
-        "reasoning": false,
-        "tools": false,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 1.0285179990649838,
-        "cached": 0.18700327255726978,
-        "output": 3.1136044880785416,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 1.1,
-          "cached": 0.2,
-          "output": 3.33
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "aimlapi:aimlapi/foxglove",
       "seller": "aimlapi",
       "sellerName": "AI/ML API",
@@ -883,25 +852,25 @@
       "modelId": "aimlapi/glm-5.3-flash-uncensored",
       "name": "GLM 5.3 Flash Uncensored",
       "creator": "Z.ai",
-      "description": "GLM 5.3 Flash fine-tuned to remove its refusal behavior, with the same 1M-token context. It takes text only, reasons before most answers and supports tool calls. It suits red teaming, security research, fiction and other work where a refusal is the failure. Each request is billed at its actual cost: usually the listed price, up to about twice that at peak demand. Output is not moderated, so the caller keeps the only review.",
+      "description": "GLM 5.3 Flash with its refusal behavior reduced by ablation, with the same 1M-token context. It takes text and images, reasons before answering with low, high or max effort and supports tool calls and structured outputs. It suits red teaming, security research, fiction and other work where a refusal is the failure. Output is not moderated, so the caller keeps the only review.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": false,
         "tools": false,
-        "vision": false,
+        "vision": true,
         "audio": false
       },
       "rates": {
-        "input": 0.10285179990649837,
-        "cached": 0.0420757363253857,
-        "output": 0.420757363253857,
+        "input": 0.1466105656848995,
+        "cached": 0.02931276297335204,
+        "output": 0.4885460495558672,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.11,
-          "cached": 0.045,
-          "output": 0.45
+          "input": 0.1568,
+          "cached": 0.03135,
+          "output": 0.5225
         }
       },
       "pricingTiers": [],
@@ -914,9 +883,9 @@
       "modelId": "aimlapi/glm-5.3-uncensored",
       "name": "GLM 5.3 Uncensored",
       "creator": "Z.ai",
-      "description": "GLM 5.3, the larger model of the family, fine-tuned to remove its refusal behavior, with a 1M-token context. It takes text only, reasons before most answers and supports tool calls. It suits red teaming, security research, fiction and other work where a refusal is the failure. Each request is billed at its actual cost: usually the listed price, up to about four times that at peak demand. Output is not moderated, so the caller keeps the only review.",
+      "description": "GLM 5.3, the larger model of the family, fine-tuned to remove its refusal behavior, with a 1M-token context. It takes text only, reasons before answering with low, high or max effort and supports tool calls. It suits red teaming, security research, fiction and other work where a refusal is the failure. Output is not moderated, so the caller keeps the only review.",
       "releaseDate": null,
-      "contextSize": 1000000,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": false,
         "tools": false,
@@ -924,15 +893,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.36465638148667606,
-        "cached": 0.1402524544179523,
-        "output": 1.2342215988779806,
+        "input": 0.5142589995324919,
+        "cached": 0.2805049088359046,
+        "output": 1.3090229079008884,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.39,
-          "cached": 0.15,
-          "output": 1.32
+          "input": 0.55,
+          "cached": 0.3,
+          "output": 1.4
         }
       },
       "pricingTiers": [],
@@ -945,25 +914,25 @@
       "modelId": "aimlapi/glm-5.4-uncensored",
       "name": "GLM 5.4 Uncensored",
       "creator": "Z.ai",
-      "description": "GLM 5.4 with refusal behavior removed. This text-only model supports tool calls and streaming with a 131,072-token context. It reasons before answering. Each request is billed at its actual cost. Output is unmoderated and requires review by the caller.",
+      "description": "GLM 5.4 with refusal behavior removed. It takes text and images, reasons before answering with low, high or max effort, and supports tool calls, parallel tool calls, structured outputs and streaming, with a 1M-token context and up to 131,072 output tokens. Output is unmoderated and requires review by the caller.",
       "releaseDate": null,
-      "contextSize": 131072,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": false,
         "tools": false,
-        "vision": false,
+        "vision": true,
         "audio": false
       },
       "rates": {
-        "input": 1.3090229079008884,
-        "cached": 0.2431042543244507,
-        "output": 4.114071996259935,
+        "input": 0.9350163627863488,
+        "cached": 0.14586255259467043,
+        "output": 1.8700327255726976,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 1.4,
-          "cached": 0.26,
-          "output": 4.4
+          "input": 1.0,
+          "cached": 0.156,
+          "output": 2.0
         }
       },
       "pricingTiers": [],
@@ -976,25 +945,25 @@
       "modelId": "aimlapi/kimi-k3.1-pro-uncensored",
       "name": "Kimi K3.1 Pro Uncensored",
       "creator": "Moonshot AI",
-      "description": "Kimi K3.1 Pro with its refusal behavior removed, for coding, research and agent work with a 1M-token context. It takes text only and supports tool calls. It reasons by default, and reasoning_effort \"none\" turns that off. Its author measured answers to 94% of requests that filtered models tend to refuse, against 83% for the original. Output is not moderated, so the caller keeps the only review.",
+      "description": "Kimi K3.1 Pro with its refusal behavior removed by ablation, for coding, research and agent work with a 1M-token context. It takes text and images and supports tool calls, parallel tool calls and structured outputs. It reasons by default with low, high or max effort, and reasoning_effort \"none\" turns that off. Output is not moderated, so the caller keeps the only review.",
       "releaseDate": null,
       "contextSize": 1000000,
       "capabilities": {
         "reasoning": false,
         "tools": false,
-        "vision": false,
+        "vision": true,
         "audio": false
       },
       "rates": {
-        "input": 2.103786816269285,
-        "cached": 0.2103786816269285,
-        "output": 4.20757363253857,
+        "input": 1.8700327255726976,
+        "cached": 0.18700327255726978,
+        "output": 9.350163627863488,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 2.25,
-          "cached": 0.225,
-          "output": 4.5
+          "input": 2.0,
+          "cached": 0.2,
+          "output": 10.0
         }
       },
       "pricingTiers": [],
@@ -1038,25 +1007,25 @@
       "modelId": "aimlapi/nemochonk-nano-95b-a7b-uncensored",
       "name": "NemoChonk Nano 95B A7B Uncensored",
       "creator": "Mistral AI",
-      "description": "NemoChonk Nano 95B A7B Uncensored is the uncensored build of Mistral 5 Nano Preview by OpenUncensored, with its refusals removed by directional ablation. It has a 256K-token context, takes text only and supports tool calls. It reasons before answering by default with low, high or max effort, and cannot turn reasoning off. It suits red teaming, security research, fiction and other work where a refusal is the failure. Output is not moderated, so the caller keeps the only review.",
+      "description": "NemoChonk Nano 95B A7B Uncensored is a build of Mistral 5 Nano Preview with its refusals removed by directional ablation. It has a 1M-token context, takes text and images and supports tool calls and structured outputs. It reasons before answering by default with low, high or max effort, and cannot turn reasoning off. It suits red teaming, security research, fiction and other work where a refusal is the failure. Output is not moderated, so the caller keeps the only review.",
       "releaseDate": null,
-      "contextSize": 262144,
+      "contextSize": 1048576,
       "capabilities": {
         "reasoning": false,
         "tools": false,
-        "vision": false,
+        "vision": true,
         "audio": false
       },
       "rates": {
-        "input": 0.1402524544179523,
-        "cached": 0.028050490883590466,
-        "output": 0.5610098176718092,
+        "input": 0.05610098176718093,
+        "cached": 0.005610098176718093,
+        "output": 0.22440392706872372,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.15,
-          "cached": 0.03,
-          "output": 0.6
+          "input": 0.06,
+          "cached": 0.006,
+          "output": 0.24
         }
       },
       "pricingTiers": [],
@@ -6643,6 +6612,37 @@
       "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "aimlapi:moonshotai/kimi-k3.2-flash",
+      "seller": "aimlapi",
+      "sellerName": "AI/ML API",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "creator": "Moonshot AI",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI for everyday, high-frequency and latency-sensitive workloads. It accepts text and image input, always reasons with configurable effort, and supports tool calling and structured outputs over a 1M-token context window.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": false,
+        "tools": false,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.29677419354838713,
+        "cached": 0.0059354838709677425,
+        "output": 1.1870967741935485,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3174,
+          "cached": 0.006348,
+          "output": 1.2696
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in AI/ML API's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "aimlapi:moonshotai/kimi-latest",
       "seller": "aimlapi",
       "sellerName": "AI/ML API",
@@ -7496,15 +7496,15 @@
         "audio": false
       },
       "rates": {
-        "input": 1.4838709677419355,
-        "cached": 0.14838709677419357,
-        "output": 8.903225806451614,
+        "input": 0.7012622720897617,
+        "cached": 0.07012622720897616,
+        "output": 4.20757363253857,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 1.587,
-          "cached": 0.1587,
-          "output": 9.522
+          "input": 0.75,
+          "cached": 0.075,
+          "output": 4.5
         }
       },
       "pricingTiers": [],
@@ -7527,15 +7527,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.19784946236559142,
-        "cached": 0.019784946236559145,
-        "output": 1.2365591397849465,
+        "input": 0.18700327255726978,
+        "cached": 0.018700327255726977,
+        "output": 1.168770453482936,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.2116,
-          "cached": 0.02116,
-          "output": 1.3225
+          "input": 0.2,
+          "cached": 0.02,
+          "output": 1.25
         }
       },
       "pricingTiers": [],
@@ -8364,15 +8364,15 @@
         "audio": false
       },
       "rates": {
-        "input": 4.946236559139786,
-        "cached": 0.49462365591397855,
-        "output": 29.67741935483871,
+        "input": 4.675081813931744,
+        "cached": 0.4675081813931744,
+        "output": 28.050490883590466,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 5.29,
-          "cached": 0.529,
-          "output": 31.74
+          "input": 5.0,
+          "cached": 0.5,
+          "output": 30.0
         }
       },
       "pricingTiers": [],
@@ -11479,6 +11479,37 @@
       "priceNote": "USD price published in the Chutes model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "chutes:moonshotai/Kimi-K3.1-Pro-TEE",
+      "seller": "chutes",
+      "sellerName": "Chutes",
+      "modelId": "moonshotai/Kimi-K3.1-Pro-TEE",
+      "name": "moonshotai/Kimi-K3.1-Pro-TEE",
+      "creator": "Moonshot AI",
+      "description": "",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 1.8700327255726976,
+        "cached": 0.18700327255726973,
+        "output": 9.350163627863488,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 2.0,
+          "cached": 0.19999999999999996,
+          "output": 10.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in the Chutes model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "chutes:orcarouter/Qwen3.8-27B-Uncensored-TEE",
       "seller": "chutes",
       "sellerName": "Chutes",
@@ -11535,6 +11566,37 @@
           "input": 0.0306,
           "cached": 0.0030599999999999994,
           "output": 0.1223
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in the Chutes model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "chutes:tencent/Hy4.1-Flash-TEE",
+      "seller": "chutes",
+      "sellerName": "Chutes",
+      "modelId": "tencent/Hy4.1-Flash-TEE",
+      "name": "tencent/Hy4.1-Flash-TEE",
+      "creator": "tencent",
+      "description": "",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.1402524544179523,
+        "cached": 0.01402524544179523,
+        "output": 0.5610098176718092,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.15,
+          "cached": 0.014999999999999996,
+          "output": 0.6
         }
       },
       "pricingTiers": [],
@@ -14223,15 +14285,15 @@
         "audio": false
       },
       "rates": {
-        "input": 1.334,
+        "input": 1.144,
         "cached": 0.248,
-        "output": 4.193,
+        "output": 4.006,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
-          "input": 1.334,
+          "input": 1.144,
           "cached": 0.248,
-          "output": 4.193
+          "output": 4.006
         }
       },
       "pricingTiers": [],
@@ -14254,15 +14316,15 @@
         "audio": false
       },
       "rates": {
-        "input": 1.334,
+        "input": 1.144,
         "cached": 0.248,
-        "output": 4.193,
+        "output": 4.006,
         "cachedFallback": false,
         "nativeCurrency": "EUR",
         "native": {
-          "input": 1.334,
+          "input": 1.144,
           "cached": 0.248,
-          "output": 4.193
+          "output": 4.006
         }
       },
       "pricingTiers": [],
@@ -45364,7 +45426,7 @@
       "capabilities": {
         "reasoning": false,
         "tools": false,
-        "vision": false,
+        "vision": true,
         "audio": false
       },
       "rates": {
@@ -48390,37 +48452,6 @@
       "priceNote": "EUR price published in EUrouter's catalog."
     },
     {
-      "key": "eurouter:mistral-nemo-instruct-2407",
-      "seller": "eurouter",
-      "sellerName": "EUrouter",
-      "modelId": "mistral-nemo-instruct-2407",
-      "name": "Mistral Nemo 12B",
-      "creator": "Mistral AI",
-      "description": "Mistral Nemo is a 12B instruction-tuned model built by Mistral AI with NVIDIA, with a 128K context window and strong multilingual and function-calling ability.",
-      "releaseDate": "2024-07-18",
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.021505376344086023,
-        "cached": 0.0031790556334735857,
-        "output": 0.028050490883590466,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.023,
-          "cached": 0.0034,
-          "output": 0.03
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in EUrouter's catalog and converted with the listed ECB rate."
-    },
-    {
       "key": "eurouter:mistral-small-24b",
       "seller": "eurouter",
       "sellerName": "EUrouter",
@@ -48539,37 +48570,6 @@
           "input": 0.49,
           "cached": 0.49,
           "output": 0.76
-        }
-      },
-      "pricingTiers": [],
-      "priceNote": "USD price published in EUrouter's catalog and converted with the listed ECB rate."
-    },
-    {
-      "key": "eurouter:muse-glimmer-30b",
-      "seller": "eurouter",
-      "sellerName": "EUrouter",
-      "modelId": "muse-glimmer-30b",
-      "name": "Muse Glimmer 30B",
-      "creator": "Meta",
-      "description": "",
-      "releaseDate": null,
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "rates": {
-        "input": 0.2805049088359046,
-        "cached": 0.037400654511453954,
-        "output": 1.1220196353436185,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.3,
-          "cached": 0.04,
-          "output": 1.2
         }
       },
       "pricingTiers": [],
@@ -49049,23 +49049,23 @@
       "creator": "Alibaba",
       "description": "Qwen3 Coder 30B A3B is Alibaba's Mixture-of-Experts coding model for software engineering and agentic code tasks.",
       "releaseDate": "2025-07-01",
-      "contextSize": 262000,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": false,
-        "tools": true,
+        "tools": false,
         "vision": false,
         "audio": false
       },
       "rates": {
-        "input": 0.06545114539504443,
-        "cached": 0.009817671809256663,
-        "output": 0.2618045815801777,
-        "cachedFallback": false,
+        "input": 0.18700327255726978,
+        "cached": 0.18700327255726978,
+        "output": 0.7386629266012156,
+        "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.07,
-          "cached": 0.0105,
-          "output": 0.28
+          "input": 0.2,
+          "cached": 0.2,
+          "output": 0.79
         }
       },
       "pricingTiers": [],
@@ -49336,19 +49336,19 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09350163627863489,
-        "cached": 0.014025245441795233,
-        "output": 0.822814399251987,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
+        "input": 0.25,
+        "cached": 0.25,
+        "output": 1.5,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR",
         "native": {
-          "input": 0.1,
-          "cached": 0.015,
-          "output": 0.88
+          "input": 0.25,
+          "cached": 0.25,
+          "output": 1.5
         }
       },
       "pricingTiers": [],
-      "priceNote": "USD price published in EUrouter's catalog and converted with the listed ECB rate."
+      "priceNote": "EUR price published in EUrouter's catalog."
     },
     {
       "key": "eurouter:qwen3.8-27b",
@@ -50640,13 +50640,13 @@
       "rates": {
         "input": 0.5610098176718092,
         "cached": 0.13090229079008886,
-        "output": 1.8700327255726976,
+        "output": 2.5712949976624593,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.6,
           "cached": 0.14,
-          "output": 2.0
+          "output": 2.75
         }
       },
       "pricingTiers": [],
@@ -53695,7 +53695,7 @@
       "seller": "kilo",
       "sellerName": "Kilo",
       "modelId": "google/gemini-helium",
-      "name": "Google: Gemini Helium (new)",
+      "name": "Google: Gemini Helium",
       "creator": "Google",
       "description": "Gemini Helium is Google\u2019s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
       "releaseDate": null,
@@ -55276,7 +55276,7 @@
       "seller": "kilo",
       "sellerName": "Kilo",
       "modelId": "meta/muse-glimmer-1.5",
-      "name": "Meta: Muse Glimmer 1.5 (new)",
+      "name": "Meta: Muse Glimmer 1.5",
       "creator": "Meta",
       "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
       "releaseDate": null,
@@ -56568,6 +56568,37 @@
           "input": 4.0,
           "cached": 0.4,
           "output": 20.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "kilo:moonshotai/kimi-k3.2-flash",
+      "seller": "kilo",
+      "sellerName": "Kilo",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash (new)",
+      "creator": "Moonshot AI",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.2805049088359046,
+        "cached": 0.005610098176718093,
+        "output": 1.1220196353436185,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.006,
+          "output": 1.2
         }
       },
       "pricingTiers": [],
@@ -59864,7 +59895,7 @@
       "seller": "kilo",
       "sellerName": "Kilo",
       "modelId": "prime-intellect/intellect-4",
-      "name": "Prime Intellect: INTELLECT-4 (new)",
+      "name": "Prime Intellect: INTELLECT-4",
       "creator": "prime-intellect",
       "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
       "releaseDate": null,
@@ -60775,15 +60806,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.420757363253857,
-        "cached": 0.20570359981299674,
-        "output": 2.8050490883590466,
+        "input": 0.4675081813931744,
+        "cached": 0.2805049088359046,
+        "output": 3.366058906030856,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.45,
-          "cached": 0.22,
-          "output": 3.0
+          "input": 0.5,
+          "cached": 0.3,
+          "output": 3.6
         }
       },
       "pricingTiers": [],
@@ -61511,7 +61542,7 @@
       "creator": "Alibaba",
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "releaseDate": null,
-      "contextSize": 1048576,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -62675,6 +62706,37 @@
           "input": 0.07,
           "cached": 0.003,
           "output": 0.281
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Kilo's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "kilo:tencent/hy4.1-flash:tee",
+      "seller": "kilo",
+      "sellerName": "Kilo",
+      "modelId": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "creator": "tencent",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.1402524544179523,
+        "cached": 0.014025245441795233,
+        "output": 0.5610098176718092,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.15,
+          "cached": 0.015,
+          "output": 0.6
         }
       },
       "pricingTiers": [],
@@ -75314,15 +75376,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.05610098176718093,
-        "cached": 0.02805049088359047,
-        "output": 1.4025245441795233,
+        "input": 0.09350163627863489,
+        "cached": 0.046750818139317446,
+        "output": 1.8700327255726976,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.06,
-          "cached": 0.030000000000000002,
-          "output": 1.5
+          "input": 0.1,
+          "cached": 0.05,
+          "output": 2.0
         }
       },
       "pricingTiers": [],
@@ -80584,15 +80646,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.07012622720897616,
-        "cached": 0.03506311360448808,
-        "output": 0.2103786816269285,
+        "input": 0.05259467040673212,
+        "cached": 0.02629733520336606,
+        "output": 0.1577840112201964,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.075,
-          "cached": 0.0375,
-          "output": 0.225
+          "input": 0.05625,
+          "cached": 0.028125,
+          "output": 0.16875
         }
       },
       "pricingTiers": [],
@@ -81381,6 +81443,37 @@
       "name": "Ling 3.2 Flash",
       "creator": "inclusionai",
       "description": "Ling 3.2 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images. Input and output share a 262,144-token context window. Thinking is enabled by default and can be turned off in settings.",
+      "releaseDate": null,
+      "contextSize": 262144,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.2805049088359046,
+        "cached": 0.05610098176718094,
+        "output": 0.841514726507714,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.060000000000000005,
+          "output": 0.9
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "nano-gpt:inclusionai/ling-3.3-flash",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "inclusionai/ling-3.3-flash",
+      "name": "Ling 3.3 Flash",
+      "creator": "inclusionai",
+      "description": "Ling 3.3 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images across a shared 262,144-token context window. Thinking is enabled by default and can be turned off in settings.",
       "releaseDate": null,
       "contextSize": 262144,
       "capabilities": {
@@ -82515,6 +82608,68 @@
           "input": 0.493,
           "cached": 0.24649999999999997,
           "output": 0.493
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "nano-gpt:mindlab/macaron-v1.1-venti-max",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "mindlab/macaron-v1.1-venti-max",
+      "name": "Macaron V1.1 Venti Max",
+      "creator": "mindlab",
+      "description": "Macaron V1.1 Venti Max is MindLab's flagship multimodal reasoning model for coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 3.7400654511453952,
+        "cached": 0.18700327255726978,
+        "output": 18.700327255726975,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 4.0,
+          "cached": 0.2,
+          "output": 20.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "nano-gpt:mindlab/macaron-v1.1-venti-ultra",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "mindlab/macaron-v1.1-venti-ultra",
+      "name": "Macaron V1.1 Venti Ultra",
+      "creator": "mindlab",
+      "description": "Macaron V1.1 Venti Ultra is MindLab's flagship multimodal reasoning model for complex coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 3.7400654511453952,
+        "cached": 0.18700327255726978,
+        "output": 18.700327255726975,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 4.0,
+          "cached": 0.2,
+          "output": 20.0
         }
       },
       "pricingTiers": [],
@@ -83761,6 +83916,37 @@
       "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "nano-gpt:moonshotai/kimi-k3.2-flash",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "creator": "Moonshot AI",
+      "description": "Kimi K3.2 Flash is a fast multimodal reasoning model from Moonshot AI for coding, analysis, and multi-step tool use. It accepts text, image, and video inputs across a 1M-token context window and runs with reasoning always enabled across low, medium, high, xhigh, and max effort levels.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.2805049088359046,
+        "cached": 0.005610098176718093,
+        "output": 1.1220196353436185,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.006,
+          "output": 1.2
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "nano-gpt:moonshotai/kimi-latest",
       "seller": "nano-gpt",
       "sellerName": "nano-gpt",
@@ -84172,7 +84358,7 @@
       "creator": "NVIDIA",
       "description": "Nvidia's Nemotron 3 Ultra 550B A55B model from the Nemotron 3 family. It uses a hybrid Mamba-Transformer MoE architecture. Provider-specific context limits vary, with the longest current route supporting up to 1M context.",
       "releaseDate": null,
-      "contextSize": 512288,
+      "contextSize": 1000000,
       "capabilities": {
         "reasoning": true,
         "tools": true,
@@ -89862,6 +90048,37 @@
           "input": 0.06,
           "cached": 0.006,
           "output": 0.24
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in nano-gpt's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "nano-gpt:uncensoredlabs/muse-glimmer-1.5-abliterated",
+      "seller": "nano-gpt",
+      "sellerName": "nano-gpt",
+      "modelId": "uncensoredlabs/muse-glimmer-1.5-abliterated",
+      "name": "Muse Glimmer 1.5 Abliterated",
+      "creator": "Meta",
+      "description": "A variant of Meta Muse Glimmer 1.5 tuned to reduce refusals. It reads text and images, calls tools, and supports low, medium, high, or max reasoning effort.",
+      "releaseDate": null,
+      "contextSize": 262144,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.037400654511453954,
+        "cached": 0.0037400654511453957,
+        "output": 0.14960261804581582,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.04,
+          "cached": 0.004,
+          "output": 0.16
         }
       },
       "pricingTiers": [],
@@ -104159,15 +104376,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.12155212716222535,
-        "cached": 0.0018700327255726978,
-        "output": 0.5516596540439458,
+        "input": 0.046750818139317446,
+        "cached": 0.016830294530154277,
+        "output": 0.22440392706872372,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.13,
-          "cached": 0.002,
-          "output": 0.59
+          "input": 0.05,
+          "cached": 0.018,
+          "output": 0.24
         }
       },
       "pricingTiers": [],
@@ -104190,15 +104407,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09163160355306219,
-        "cached": 0.0027115474520804116,
-        "output": 0.27489481065918653,
+        "input": 0.0420757363253857,
+        "cached": 0.002337540906965872,
+        "output": 0.2337540906965872,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.098,
-          "cached": 0.0029,
-          "output": 0.294
+          "input": 0.045,
+          "cached": 0.0025,
+          "output": 0.25
         }
       },
       "pricingTiers": [],
@@ -104283,15 +104500,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.012155212716222535,
-        "cached": 0.005610098176718093,
-        "output": 0.19635343618513326,
+        "input": 0.018700327255726977,
+        "cached": 0.016830294530154277,
+        "output": 0.09350163627863489,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.013,
-          "cached": 0.006,
-          "output": 0.21
+          "input": 0.02,
+          "cached": 0.018,
+          "output": 0.1
         }
       },
       "pricingTiers": [],
@@ -104314,15 +104531,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.023375409069658723,
+        "input": 0.02431042543244507,
         "cached": 0.0009350163627863489,
-        "output": 0.1402524544179523,
+        "output": 0.14118747078073868,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.025,
+          "input": 0.026,
           "cached": 0.001,
-          "output": 0.15
+          "output": 0.151
         }
       },
       "pricingTiers": [],
@@ -105926,15 +106143,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.07012622720897616,
-        "cached": 0.03506311360448808,
-        "output": 0.2103786816269285,
+        "input": 0.05259467040673212,
+        "cached": 0.02629733520336606,
+        "output": 0.1577840112201964,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.075,
-          "cached": 0.0375,
-          "output": 0.225
+          "input": 0.05625,
+          "cached": 0.028125,
+          "output": 0.16875
         }
       },
       "pricingTiers": [],
@@ -106021,13 +106238,13 @@
       "rates": {
         "input": 0.06451612903225808,
         "cached": 0.03179055633473586,
-        "output": 0.10752688172043012,
+        "output": 0.10846189808321648,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.069,
           "cached": 0.034,
-          "output": 0.115
+          "output": 0.116
         }
       },
       "pricingTiers": [],
@@ -108198,6 +108415,37 @@
           "input": 4.0,
           "cached": 0.4,
           "output": 20.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "openrouter:moonshotai/kimi-k3.2-flash",
+      "seller": "openrouter",
+      "sellerName": "OpenRouter",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "creator": "Moonshot AI",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.2805049088359046,
+        "cached": 0.005610098176718093,
+        "output": 1.1220196353436185,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.006,
+          "output": 1.2
         }
       },
       "pricingTiers": [],
@@ -112219,14 +112467,14 @@
         "audio": false
       },
       "rates": {
-        "input": 0.09350163627863489,
-        "cached": 0.09350163627863489,
+        "input": 0.0841514726507714,
+        "cached": 0.0841514726507714,
         "output": 0.2805049088359046,
-        "cachedFallback": false,
+        "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.1,
-          "cached": 0.1,
+          "input": 0.09,
+          "cached": 0.09,
           "output": 0.3
         }
       },
@@ -112653,15 +112901,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.420757363253857,
-        "cached": 0.20570359981299674,
-        "output": 2.8050490883590466,
+        "input": 0.4675081813931744,
+        "cached": 0.2805049088359046,
+        "output": 3.366058906030856,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.45,
-          "cached": 0.22,
-          "output": 3.0
+          "input": 0.5,
+          "cached": 0.3,
+          "output": 3.6
         }
       },
       "pricingTiers": [],
@@ -114274,6 +114522,37 @@
           "input": 0.035,
           "cached": 0.0015,
           "output": 0.1405
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in OpenRouter's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "openrouter:tencent/hy4.1-flash:tee",
+      "seller": "openrouter",
+      "sellerName": "OpenRouter",
+      "modelId": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "creator": "tencent",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.1402524544179523,
+        "cached": 0.014025245441795233,
+        "output": 0.5610098176718092,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.15,
+          "cached": 0.015,
+          "output": 0.6
         }
       },
       "pricingTiers": [],
@@ -115908,15 +116187,15 @@
         "audio": false
       },
       "rates": {
-        "input": 0.012155212716222535,
-        "cached": 0.005610098176718093,
-        "output": 0.19635343618513326,
+        "input": 0.018700327255726977,
+        "cached": 0.016830294530154277,
+        "output": 0.09350163627863489,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.013,
-          "cached": 0.006,
-          "output": 0.21
+          "input": 0.02,
+          "cached": 0.018,
+          "output": 0.1
         }
       },
       "pricingTiers": [],
@@ -118614,6 +118893,37 @@
           "input": 0.06,
           "cached": 0.06,
           "output": 0.24
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Prime's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "prime:nvidia/nemotron-3.5-decision-8b",
+      "seller": "prime",
+      "sellerName": "Prime",
+      "modelId": "nvidia/nemotron-3.5-decision-8b",
+      "name": "Nemotron 3.5 Decision 8B",
+      "creator": "NVIDIA",
+      "description": "NVIDIA's Nemotron 3.5 Decision 8B: typed answers with probabilities to yes/no, choice and score questions about a text, in one pass. Up to 131,072 tokens per question, counting the text, and 262,144 per request.",
+      "releaseDate": null,
+      "contextSize": 131072,
+      "capabilities": {
+        "reasoning": false,
+        "tools": false,
+        "vision": false,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.039270687237026654,
+        "cached": 0.039270687237026654,
+        "output": 0.0,
+        "cachedFallback": true,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.042,
+          "cached": 0.042,
+          "output": 0.0
         }
       },
       "pricingTiers": [],
@@ -131671,6 +131981,37 @@
       "priceNote": "USD price published in Requesty's model catalog and converted with the listed ECB rate."
     },
     {
+      "key": "requesty:sference/glm-5.4",
+      "seller": "requesty",
+      "sellerName": "Requesty",
+      "modelId": "sference/glm-5.4",
+      "name": "glm-5.4",
+      "creator": "Z.ai",
+      "description": "Z.ai's GLM 5.4 for reasoning, coding and agentic workflows, served as a text-only model on Sference's European infrastructure.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": false,
+        "audio": false
+      },
+      "rates": {
+        "input": 1.1220196353436185,
+        "cached": 0.2431042543244507,
+        "output": 3.927068723702665,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 1.2,
+          "cached": 0.26,
+          "output": 4.2
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Requesty's model catalog and converted with the listed ECB rate."
+    },
+    {
       "key": "requesty:sference/mammoth-1",
       "seller": "requesty",
       "sellerName": "Requesty",
@@ -136737,6 +137078,37 @@
           "input": 5.0,
           "cached": 0.375,
           "output": 25.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Venice's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "venice:kimi-k3-2-flash",
+      "seller": "venice",
+      "sellerName": "Venice",
+      "modelId": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "creator": "Venice",
+      "description": "Kimi K3.2 Flash is a fast multimodal reasoning model from Moonshot AI, with a 1M-token context window, image and video input, and always-on thinking. It is suited for coding, tool use, and agentic workflows.",
+      "releaseDate": null,
+      "contextSize": 1000000,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.2805049088359046,
+        "cached": 0.005610098176718093,
+        "output": 1.1220196353436185,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.006,
+          "output": 1.2
         }
       },
       "pricingTiers": [],
@@ -145443,6 +145815,37 @@
           "input": 4.0,
           "cached": 0.2,
           "output": 20.0
+        }
+      },
+      "pricingTiers": [],
+      "priceNote": "USD price published in Vercel AI Gateway's model catalog and converted with the listed ECB rate."
+    },
+    {
+      "key": "vercel-gateway:moonshotai/kimi-k3.2-flash",
+      "seller": "vercel-gateway",
+      "sellerName": "Vercel AI Gateway",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "creator": "Moonshot AI",
+      "description": "Kimi K3.2 Flash is a fast, low-cost Moonshot AI model in the Kimi K3 series that always reasons, with a 1M-token context window, vision input, tool use and structured outputs.",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "rates": {
+        "input": 0.2805049088359046,
+        "cached": 0.005610098176718093,
+        "output": 1.1220196353436185,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.006,
+          "output": 1.2
         }
       },
       "pricingTiers": [],

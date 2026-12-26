@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T12:59:31.285164+00:00",
+  "generatedAt": "2026-12-26T12:21:35.514427+00:00",
   "currency": "EUR",
   "exchangeRate": {
     "series": "EXR.D.USD.EUR.SP00.A",
-    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-12-11",
+    "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata&startPeriod=2026-12-12",
     "observationDate": "2026-12-24",
     "usdPerEur": 1.0695
   },
@@ -14,7 +14,7 @@
       "source": "https://api.cortecs.ai/v1/models?extended=true&currency=EUR",
       "euClaim": "EU catalog: providers based and regulated within the EU.",
       "id": "cortecs",
-      "fetchedAt": "2026-12-25T12:59:31.285164+00:00",
+      "fetchedAt": "2026-12-26T12:21:35.514427+00:00",
       "stale": false
     },
     {
@@ -22,7 +22,7 @@
       "source": "https://api.eurouter.ai/api/v1/models",
       "euClaim": "EU handling is EUrouter's baseline routing guarantee.",
       "id": "eurouter",
-      "fetchedAt": "2026-12-25T12:59:31.285164+00:00",
+      "fetchedAt": "2026-12-26T12:21:35.514427+00:00",
       "stale": false
     },
     {
@@ -30,7 +30,7 @@
       "source": "https://openrouter.ai/api/v1/models",
       "euClaim": "EU regional routing; Business or Enterprise plan required.",
       "id": "openrouter",
-      "fetchedAt": "2026-12-25T12:59:31.285164+00:00",
+      "fetchedAt": "2026-12-26T12:21:35.514427+00:00",
       "stale": false
     },
     {
@@ -39,7 +39,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "deepseek-direct",
-      "fetchedAt": "2026-12-25T12:59:31.285164+00:00",
+      "fetchedAt": "2026-12-26T12:21:35.514427+00:00",
       "stale": false
     },
     {
@@ -48,7 +48,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "zai-direct",
-      "fetchedAt": "2026-12-25T12:59:31.285164+00:00",
+      "fetchedAt": "2026-12-26T12:21:35.514427+00:00",
       "stale": false
     },
     {
@@ -58,7 +58,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "claude-direct",
-      "fetchedAt": "2026-12-25T12:59:31.285164+00:00",
+      "fetchedAt": "2026-12-26T12:21:35.514427+00:00",
       "stale": false
     },
     {
@@ -68,7 +68,7 @@
       "kind": "direct",
       "euClaim": "Direct API baseline; no router or EU routing mode.",
       "id": "openai-direct",
-      "fetchedAt": "2026-12-25T12:59:31.285164+00:00",
+      "fetchedAt": "2026-12-26T12:21:35.514427+00:00",
       "stale": false
     }
   ],
@@ -2951,9 +2951,9 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 1.143,
+        "input": 1.144,
         "cached": 0.248,
-        "output": 4.002,
+        "output": 4.006,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -2997,9 +2997,9 @@
         "trustedtokens"
       ],
       "default": {
-        "input": 1.143,
+        "input": 1.144,
         "cached": 0.248,
-        "output": 4.002,
+        "output": 4.006,
         "cachedFallback": false,
         "nativeCurrency": "EUR"
       },
@@ -10212,8 +10212,8 @@
         "Tensorix",
         "Entrim",
         "Melious",
-        "Inceptron",
         "Nebul",
+        "Inceptron",
         "Scaleway",
         "GreenPT",
         "Lyceum Technology GmbH",
@@ -10225,8 +10225,8 @@
         "Tensorix",
         "Entrim",
         "Melious",
-        "Inceptron",
         "Nebul",
+        "Inceptron",
         "Scaleway",
         "GreenPT",
         "Lyceum Technology GmbH",
@@ -10345,17 +10345,17 @@
       },
       "providers": [
         "GreenPT",
-        "Lyceum Technology GmbH",
         "Sference",
         "Tensorix",
+        "Lyceum Technology GmbH",
         "Verda",
         "Mistral AI"
       ],
       "euProviders": [
         "GreenPT",
-        "Lyceum Technology GmbH",
         "Sference",
         "Tensorix",
+        "Lyceum Technology GmbH",
         "Verda",
         "Mistral AI"
       ],
@@ -12548,55 +12548,6 @@
       "priceNote": "EUR Router Price published by EUrouter."
     },
     {
-      "key": "eurouter:mistral-nemo-instruct-2407",
-      "router": "eurouter",
-      "routerName": "EUrouter",
-      "modelId": "mistral-nemo-instruct-2407",
-      "name": "Mistral Nemo 12B",
-      "owner": "Mistral AI",
-      "description": "Mistral Nemo is a 12B instruction-tuned model built by Mistral AI with NVIDIA, with a 128K context window and strong multilingual and function-calling ability.",
-      "releaseDate": "2024-07-18",
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": false,
-        "audio": false
-      },
-      "providers": [
-        "FlexAI"
-      ],
-      "euProviders": [
-        "FlexAI"
-      ],
-      "default": {
-        "input": 0.021505376344086023,
-        "cached": 0.0031790556334735857,
-        "output": 0.028050490883590466,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.023,
-          "cached": 0.0034,
-          "output": 0.03
-        }
-      },
-      "eu": {
-        "input": 0.021505376344086023,
-        "cached": 0.0031790556334735857,
-        "output": 0.028050490883590466,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.023,
-          "cached": 0.0034,
-          "output": 0.03
-        }
-      },
-      "quantization": null,
-      "priceNote": "USD Router Price published by EUrouter and converted with the listed ECB rate."
-    },
-    {
       "key": "eurouter:mistral-small-24b",
       "router": "eurouter",
       "routerName": "EUrouter",
@@ -12787,55 +12738,6 @@
           "input": 0.49,
           "cached": 0.49,
           "output": 0.76
-        }
-      },
-      "quantization": null,
-      "priceNote": "USD Router Price published by EUrouter and converted with the listed ECB rate."
-    },
-    {
-      "key": "eurouter:muse-glimmer-30b",
-      "router": "eurouter",
-      "routerName": "EUrouter",
-      "modelId": "muse-glimmer-30b",
-      "name": "Muse Glimmer 30B",
-      "owner": "Meta",
-      "description": "",
-      "releaseDate": null,
-      "contextSize": 131072,
-      "capabilities": {
-        "reasoning": false,
-        "tools": true,
-        "vision": true,
-        "audio": false
-      },
-      "providers": [
-        "FlexAI"
-      ],
-      "euProviders": [
-        "FlexAI"
-      ],
-      "default": {
-        "input": 0.2805049088359046,
-        "cached": 0.037400654511453954,
-        "output": 1.1220196353436185,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.3,
-          "cached": 0.04,
-          "output": 1.2
-        }
-      },
-      "eu": {
-        "input": 0.2805049088359046,
-        "cached": 0.037400654511453954,
-        "output": 1.1220196353436185,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.3,
-          "cached": 0.04,
-          "output": 1.2
         }
       },
       "quantization": null,
@@ -13531,43 +13433,41 @@
       "owner": "Alibaba",
       "description": "Qwen3 Coder 30B A3B is Alibaba's Mixture-of-Experts coding model for software engineering and agentic code tasks.",
       "releaseDate": "2025-07-01",
-      "contextSize": 262000,
+      "contextSize": 262144,
       "capabilities": {
         "reasoning": false,
-        "tools": true,
+        "tools": false,
         "vision": false,
         "audio": false
       },
       "providers": [
-        "AWS Bedrock",
-        "FlexAI"
+        "AWS Bedrock"
       ],
       "euProviders": [
-        "AWS Bedrock",
-        "FlexAI"
+        "AWS Bedrock"
       ],
       "default": {
-        "input": 0.06545114539504443,
-        "cached": 0.009817671809256663,
-        "output": 0.2618045815801777,
-        "cachedFallback": false,
+        "input": 0.18700327255726978,
+        "cached": 0.18700327255726978,
+        "output": 0.7386629266012156,
+        "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.07,
-          "cached": 0.0105,
-          "output": 0.28
+          "input": 0.2,
+          "cached": 0.2,
+          "output": 0.79
         }
       },
       "eu": {
-        "input": 0.06545114539504443,
-        "cached": 0.009817671809256663,
-        "output": 0.2618045815801777,
-        "cachedFallback": false,
+        "input": 0.18700327255726978,
+        "cached": 0.18700327255726978,
+        "output": 0.7386629266012156,
+        "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.07,
-          "cached": 0.0105,
-          "output": 0.28
+          "input": 0.2,
+          "cached": 0.2,
+          "output": 0.79
         }
       },
       "quantization": null,
@@ -13969,40 +13869,28 @@
       },
       "providers": [
         "Scaleway",
-        "FlexAI",
         "GreenPT"
       ],
       "euProviders": [
         "Scaleway",
-        "FlexAI",
         "GreenPT"
       ],
       "default": {
-        "input": 0.09350163627863489,
-        "cached": 0.014025245441795233,
-        "output": 0.822814399251987,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.1,
-          "cached": 0.015,
-          "output": 0.88
-        }
+        "input": 0.25,
+        "cached": 0.25,
+        "output": 1.5,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
       },
       "eu": {
-        "input": 0.09350163627863489,
-        "cached": 0.014025245441795233,
-        "output": 0.822814399251987,
-        "cachedFallback": false,
-        "nativeCurrency": "USD",
-        "native": {
-          "input": 0.1,
-          "cached": 0.015,
-          "output": 0.88
-        }
+        "input": 0.25,
+        "cached": 0.25,
+        "output": 1.5,
+        "cachedFallback": true,
+        "nativeCurrency": "EUR"
       },
       "quantization": null,
-      "priceNote": "USD Router Price published by EUrouter and converted with the listed ECB rate."
+      "priceNote": "EUR Router Price published by EUrouter."
     },
     {
       "key": "eurouter:qwen3.8-27b",
@@ -17728,15 +17616,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.12155212716222535,
-        "cached": 0.0018700327255726978,
-        "output": 0.5516596540439458,
+        "input": 0.046750818139317446,
+        "cached": 0.016830294530154277,
+        "output": 0.22440392706872372,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.13,
-          "cached": 0.002,
-          "output": 0.59
+          "input": 0.05,
+          "cached": 0.018,
+          "output": 0.24
         }
       },
       "eu": null,
@@ -17763,15 +17651,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.09163160355306219,
-        "cached": 0.0027115474520804116,
-        "output": 0.27489481065918653,
+        "input": 0.0420757363253857,
+        "cached": 0.002337540906965872,
+        "output": 0.2337540906965872,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.098,
-          "cached": 0.0029,
-          "output": 0.294
+          "input": 0.045,
+          "cached": 0.0025,
+          "output": 0.25
         }
       },
       "eu": {
@@ -17879,15 +17767,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.012155212716222535,
-        "cached": 0.005610098176718093,
-        "output": 0.19635343618513326,
+        "input": 0.018700327255726977,
+        "cached": 0.016830294530154277,
+        "output": 0.09350163627863489,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.013,
-          "cached": 0.006,
-          "output": 0.21
+          "input": 0.02,
+          "cached": 0.018,
+          "output": 0.1
         }
       },
       "eu": {
@@ -17925,15 +17813,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.023375409069658723,
+        "input": 0.02431042543244507,
         "cached": 0.0009350163627863489,
-        "output": 0.1402524544179523,
+        "output": 0.14118747078073868,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.025,
+          "input": 0.026,
           "cached": 0.001,
-          "output": 0.15
+          "output": 0.151
         }
       },
       "eu": null,
@@ -19811,15 +19699,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.07012622720897616,
-        "cached": 0.03506311360448808,
-        "output": 0.2103786816269285,
+        "input": 0.05259467040673212,
+        "cached": 0.02629733520336606,
+        "output": 0.1577840112201964,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.075,
-          "cached": 0.0375,
-          "output": 0.225
+          "input": 0.05625,
+          "cached": 0.028125,
+          "output": 0.16875
         }
       },
       "eu": null,
@@ -19918,13 +19806,13 @@
       "default": {
         "input": 0.06451612903225808,
         "cached": 0.03179055633473586,
-        "output": 0.10752688172043012,
+        "output": 0.10846189808321648,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
           "input": 0.069,
           "cached": 0.034,
-          "output": 0.115
+          "output": 0.116
         }
       },
       "eu": null,
@@ -22529,6 +22417,41 @@
           "input": 4.0,
           "cached": 0.4,
           "output": 20.0
+        }
+      },
+      "eu": null,
+      "quantization": null,
+      "euPlan": "Business or Enterprise",
+      "priceNote": "USD Router Price converted with the listed ECB rate."
+    },
+    {
+      "key": "openrouter:moonshotai/kimi-k3.2-flash",
+      "router": "openrouter",
+      "routerName": "OpenRouter",
+      "modelId": "moonshotai/kimi-k3.2-flash",
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "owner": "Moonshot AI",
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [],
+      "euProviders": [],
+      "default": {
+        "input": 0.2805049088359046,
+        "cached": 0.005610098176718093,
+        "output": 1.1220196353436185,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.3,
+          "cached": 0.006,
+          "output": 1.2
         }
       },
       "eu": null,
@@ -27411,14 +27334,14 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.09350163627863489,
-        "cached": 0.09350163627863489,
+        "input": 0.0841514726507714,
+        "cached": 0.0841514726507714,
         "output": 0.2805049088359046,
-        "cachedFallback": false,
+        "cachedFallback": true,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.1,
-          "cached": 0.1,
+          "input": 0.09,
+          "cached": 0.09,
           "output": 0.3
         }
       },
@@ -27901,15 +27824,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.420757363253857,
-        "cached": 0.20570359981299674,
-        "output": 2.8050490883590466,
+        "input": 0.4675081813931744,
+        "cached": 0.2805049088359046,
+        "output": 3.366058906030856,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.45,
-          "cached": 0.22,
-          "output": 3.0
+          "input": 0.5,
+          "cached": 0.3,
+          "output": 3.6
         }
       },
       "eu": null,
@@ -29730,6 +29653,41 @@
           "input": 0.035,
           "cached": 0.0015,
           "output": 0.1405
+        }
+      },
+      "eu": null,
+      "quantization": null,
+      "euPlan": "Business or Enterprise",
+      "priceNote": "USD Router Price converted with the listed ECB rate."
+    },
+    {
+      "key": "openrouter:tencent/hy4.1-flash:tee",
+      "router": "openrouter",
+      "routerName": "OpenRouter",
+      "modelId": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "owner": "tencent",
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "releaseDate": null,
+      "contextSize": 1048576,
+      "capabilities": {
+        "reasoning": true,
+        "tools": true,
+        "vision": true,
+        "audio": false
+      },
+      "providers": [],
+      "euProviders": [],
+      "default": {
+        "input": 0.1402524544179523,
+        "cached": 0.014025245441795233,
+        "output": 0.5610098176718092,
+        "cachedFallback": false,
+        "nativeCurrency": "USD",
+        "native": {
+          "input": 0.15,
+          "cached": 0.015,
+          "output": 0.6
         }
       },
       "eu": null,
@@ -31598,15 +31556,15 @@
       "providers": [],
       "euProviders": [],
       "default": {
-        "input": 0.012155212716222535,
-        "cached": 0.005610098176718093,
-        "output": 0.19635343618513326,
+        "input": 0.018700327255726977,
+        "cached": 0.016830294530154277,
+        "output": 0.09350163627863489,
         "cachedFallback": false,
         "nativeCurrency": "USD",
         "native": {
-          "input": 0.013,
-          "cached": 0.006,
-          "output": 0.21
+          "input": 0.02,
+          "cached": 0.018,
+          "output": 0.1
         }
       },
       "eu": null,
